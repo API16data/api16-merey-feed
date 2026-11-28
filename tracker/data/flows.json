@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T23:51:52Z",
+ "updated": "2026-11-28T22:21:09Z",
  "method": "Voyages from Venezuelan crude terminals to U.S. refining ports by large tankers (Global Fishing Watch port visits + API16 AIS). Volumes are estimates (+-20%) from draught or typical loads, checked each month against EIA and U.S. customs.",
  "attribution": "Port visits: Powered by Global Fishing Watch.",
  "months": [
@@ -203,24 +203,102 @@
   },
   {
    "month": "2026-11",
-   "high_n": 16,
-   "high_kbbl": 9477,
+   "high_n": 19,
+   "high_kbbl": 10963,
    "possible_n": 3,
    "possible_kbbl": 1200,
-   "high_kbd": 316,
-   "with_possible_kbd": 356,
+   "high_kbd": 365,
+   "with_possible_kbd": 405,
    "eia_monthly_kbd": null,
    "eia_weekly_kbd": 532,
    "customs_kbd": null,
    "official_kbd": 532,
-   "coverage": 0.59,
-   "coverage_with_possible": 0.67,
+   "coverage": 0.69,
+   "coverage_with_possible": 0.76,
    "complete": false,
    "usd_per_bbl": null,
    "high_value_usd": null
   }
  ],
  "voyages": [
+  {
+   "vessel_id": "ce2b93c6a-ab62-062a-7c27-58a5494791b9",
+   "from_ll": [
+    10.2044,
+    -64.826
+   ],
+   "to_ll": [
+    27.7951,
+    -97.389
+   ],
+   "name": "CANOPUS VOYAGER",
+   "mmsi": "311000954",
+   "imo": "9897846",
+   "length_m": 227.40235333333337,
+   "gt": 55900.32666666667,
+   "from_port": "JOSE VENEZUELA",
+   "terminal": "Jose / Puerto La Cruz",
+   "left": "2026-11-11T18:20:22.000Z",
+   "to_port": "CORPUS CHRISTI",
+   "arrived": "2026-11-24T19:56:27.000Z",
+   "confidence": "high",
+   "est_kbbl": 650,
+   "est_low": 520,
+   "est_high": 780,
+   "method": "typical full load for the ship size"
+  },
+  {
+   "vessel_id": "f0cca7353-35ac-0506-4e48-81e368f8c72b",
+   "from_ll": [
+    10.2044,
+    -64.826
+   ],
+   "to_ll": [
+    29.4602,
+    -89.6243
+   ],
+   "name": "NAVE NEUTRINO",
+   "mmsi": "352004839",
+   "imo": "9971733",
+   "length_m": 233.23817333333335,
+   "gt": 60569.753333333334,
+   "from_port": "JOSE VENEZUELA",
+   "terminal": "Jose / Puerto La Cruz",
+   "left": "2026-11-18T04:26:08.000Z",
+   "to_port": "STEUTSPASS",
+   "arrived": "2026-11-24T14:03:12.000Z",
+   "confidence": "high",
+   "est_kbbl": 406,
+   "est_low": 325,
+   "est_high": 487,
+   "method": "draught 9.4 m (API16 AIS)"
+  },
+  {
+   "vessel_id": "9af2deb58-8703-d559-4866-0eb50418c77b",
+   "from_ll": [
+    10.7677,
+    -71.5818
+   ],
+   "to_ll": [
+    29.395,
+    -93.6443
+   ],
+   "name": "IONIC ANAX",
+   "mmsi": "538007411",
+   "imo": "9802152",
+   "length_m": 234.43720666666675,
+   "gt": 63502,
+   "from_port": "PUERTO MIRANDA",
+   "terminal": "Lake Maracaibo",
+   "left": "2026-11-17T13:39:10.000Z",
+   "to_port": "PORT NECHES",
+   "arrived": "2026-11-24T08:24:23.000Z",
+   "confidence": "high",
+   "est_kbbl": 430,
+   "est_low": 344,
+   "est_high": 516,
+   "method": "draught 9.8 m (API16 AIS)"
+  },
   {
    "vessel_id": "7574a2d6b-b765-f6d1-7e1a-542585fc9c09",
    "from_ll": [
