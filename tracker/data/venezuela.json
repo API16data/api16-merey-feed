@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T12:54:15Z",
+ "updated": "2026-11-29T01:59:27Z",
  "note": "Probable links from public AIS, not confirmed cargoes.",
  "tankers": [
   {
@@ -9,8 +9,22 @@
    "length_m": 120,
    "why": "seen in Venezuelan / ABC waters",
    "last_zone": "Trinidad & Tobago",
-   "last_seen": "2026-11-28T12:54:15Z",
+   "last_seen": "2026-11-29T01:59:27Z",
    "destination": "TT POS TO VI LIB",
+   "arrived_us_gulf": false,
+   "us_gulf_port": null,
+   "us_gulf_first_seen": null,
+   "est_cargo_kbbl": 300
+  },
+  {
+   "mmsi": 636025667,
+   "imo": 9426283,
+   "name": "ULYSSES I",
+   "length_m": 186,
+   "why": "seen in Venezuelan / ABC waters",
+   "last_zone": "Trinidad & Tobago",
+   "last_seen": "2026-11-29T01:59:27Z",
+   "destination": "BRITQ",
    "arrived_us_gulf": false,
    "us_gulf_port": null,
    "us_gulf_first_seen": null,
@@ -23,7 +37,7 @@
    "length_m": 250,
    "why": "AIS destination is a Venezuelan port",
    "last_zone": "Port Arthur / Beaumont / Sabine",
-   "last_seen": "2026-11-28T12:54:15Z",
+   "last_seen": "2026-11-29T01:59:27Z",
    "destination": "VEBJV>USPOA",
    "arrived_us_gulf": false,
    "us_gulf_port": null,
@@ -351,20 +365,6 @@
    "us_gulf_port": null,
    "us_gulf_first_seen": null,
    "est_cargo_kbbl": 500
-  },
-  {
-   "mmsi": 636025667,
-   "imo": 9426283,
-   "name": "ULYSSES I",
-   "length_m": 186,
-   "why": "seen in Venezuelan / ABC waters",
-   "last_zone": "Venezuelan waters (other)",
-   "last_seen": "2026-11-05T13:11:54Z",
-   "destination": "BRITQ",
-   "arrived_us_gulf": false,
-   "us_gulf_port": null,
-   "us_gulf_first_seen": null,
-   "est_cargo_kbbl": 300
   },
   {
    "mmsi": 538006696,
