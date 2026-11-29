@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:21:09Z",
+ "updated": "2026-11-29T22:24:38Z",
  "method": "Voyages from Venezuelan crude terminals to U.S. refining ports by large tankers (Global Fishing Watch port visits + API16 AIS). Volumes are estimates (+-20%) from draught or typical loads, checked each month against EIA and U.S. customs.",
  "attribution": "Port visits: Powered by Global Fishing Watch.",
  "months": [
@@ -203,24 +203,50 @@
   },
   {
    "month": "2026-11",
-   "high_n": 19,
-   "high_kbbl": 10963,
+   "high_n": 20,
+   "high_kbbl": 11543,
    "possible_n": 3,
    "possible_kbbl": 1200,
-   "high_kbd": 365,
-   "with_possible_kbd": 405,
+   "high_kbd": 385,
+   "with_possible_kbd": 425,
    "eia_monthly_kbd": null,
    "eia_weekly_kbd": 532,
    "customs_kbd": null,
    "official_kbd": 532,
-   "coverage": 0.69,
-   "coverage_with_possible": 0.76,
+   "coverage": 0.72,
+   "coverage_with_possible": 0.8,
    "complete": false,
    "usd_per_bbl": null,
    "high_value_usd": null
   }
  ],
  "voyages": [
+  {
+   "vessel_id": "ef0666b3e-e810-164f-946e-a4a48eeb249b",
+   "from_ll": [
+    10.2044,
+    -64.826
+   ],
+   "to_ll": [
+    29.4602,
+    -89.6243
+   ],
+   "name": "COBALT SUN",
+   "mmsi": "636019387",
+   "imo": "9814428",
+   "length_m": 229.6599893333333,
+   "gt": 60053.438266263045,
+   "from_port": "JOSE VENEZUELA",
+   "terminal": "Jose / Puerto La Cruz",
+   "left": "2026-11-18T01:57:27.000Z",
+   "to_port": "STEUTSPASS",
+   "arrived": "2026-11-24T20:36:28.000Z",
+   "confidence": "high",
+   "est_kbbl": 650,
+   "est_low": 520,
+   "est_high": 780,
+   "method": "typical full load for the ship size"
+  },
   {
    "vessel_id": "ce2b93c6a-ab62-062a-7c27-58a5494791b9",
    "from_ll": [
@@ -606,10 +632,10 @@
    "to_port": "PORT NECHES",
    "arrived": "2026-11-07T18:33:14.000Z",
    "confidence": "high",
-   "est_kbbl": 428,
-   "est_low": 342,
-   "est_high": 514,
-   "method": "draught 9.8 m (API16 AIS)"
+   "est_kbbl": 358,
+   "est_low": 286,
+   "est_high": 430,
+   "method": "typical Lake Maracaibo load (~9.4 m)"
   },
   {
    "vessel_id": "1d676edb2-25b8-1377-b53f-d3e7e54ba242",
