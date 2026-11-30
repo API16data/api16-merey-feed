@@ -1,7 +1,35 @@
 {
- "updated": "2026-11-29T10:15:05Z",
+ "updated": "2026-11-30T01:54:25Z",
  "note": "Probable links from public AIS, not confirmed cargoes.",
  "tankers": [
+  {
+   "mmsi": 538007411,
+   "imo": 9802152,
+   "name": "IONIC ANAX",
+   "length_m": 250,
+   "why": "AIS destination is a Venezuelan port",
+   "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
+   "last_seen": "2026-11-30T01:54:25Z",
+   "destination": "VEBJV>USPOA",
+   "arrived_us_gulf": false,
+   "us_gulf_port": null,
+   "us_gulf_first_seen": null,
+   "est_cargo_kbbl": 700
+  },
+  {
+   "mmsi": 229482000,
+   "imo": 9525182,
+   "name": "KENSINGTON LG",
+   "length_m": 99,
+   "why": "seen in Venezuelan / ABC waters",
+   "last_zone": "Venezuelan waters (other)",
+   "last_seen": "2026-11-30T01:54:25Z",
+   "destination": "GDSTG",
+   "arrived_us_gulf": false,
+   "us_gulf_port": null,
+   "us_gulf_first_seen": null,
+   "est_cargo_kbbl": 300
+  },
   {
    "mmsi": 636025667,
    "imo": 9426283,
@@ -15,20 +43,6 @@
    "us_gulf_port": null,
    "us_gulf_first_seen": null,
    "est_cargo_kbbl": 300
-  },
-  {
-   "mmsi": 538007411,
-   "imo": 9802152,
-   "name": "IONIC ANAX",
-   "length_m": 250,
-   "why": "AIS destination is a Venezuelan port",
-   "last_zone": "Port Arthur / Beaumont / Sabine",
-   "last_seen": "2026-11-29T10:15:05Z",
-   "destination": "VEBJV>USPOA",
-   "arrived_us_gulf": false,
-   "us_gulf_port": null,
-   "us_gulf_first_seen": null,
-   "est_cargo_kbbl": 700
   },
   {
    "mmsi": 538003828,

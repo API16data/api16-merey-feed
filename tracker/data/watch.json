@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T10:15:05Z",
+ "updated": "2026-11-30T01:54:25Z",
  "vessels": [
   {
    "mmsi": 538012456,
@@ -2715,11 +2715,11 @@
     "class": "ABS"
    },
    "seen_this_run": true,
-   "last_seen": "2026-11-29T10:15:05Z",
-   "last_zone": "Port Arthur / Beaumont / Sabine",
-   "lat": 29.8224,
-   "lon": -93.9559,
-   "status": "moored",
+   "last_seen": "2026-11-30T01:54:25Z",
+   "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
+   "lat": 29.2649,
+   "lon": -93.6522,
+   "status": "under way",
    "draught_m": 9,
    "destination": "VEBJV>USPOA",
    "visits": [
@@ -2760,6 +2760,14 @@
      "group": "USG",
      "first": "2026-11-26T19:34:32Z",
      "last": "2026-11-29T10:15:05Z",
+     "draught_m": 9,
+     "draught_first": 9
+    },
+    {
+     "zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
+     "group": "USG",
+     "first": "2026-11-30T01:54:25Z",
+     "last": "2026-11-30T01:54:25Z",
      "draught_m": 9,
      "draught_first": 9
     }
@@ -4004,6 +4012,16 @@
      "draught_m": 9,
      "dest": "VEBJV>USPOA",
      "zone": "Port Arthur / Beaumont / Sabine"
+    },
+    {
+     "t": "2026-11-30T02:33:54Z",
+     "lat": 29.2649,
+     "lon": -93.6522,
+     "kn": 11,
+     "status": "under way",
+     "draught_m": 9,
+     "dest": "VEBJV>USPOA",
+     "zone": "Sabine Pass anchorage (Port Arthur / Beaumont)"
     }
    ]
   },

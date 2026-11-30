@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T10:15:05Z",
+ "updated": "2026-11-30T01:54:25Z",
  "method": "Built only from public AIS. Each stage is evidence, not proof: free AIS misses ships near Venezuela, and draught is entered by the crew. Official checks (customs, EIA) are added in the Cargo Ledger.",
  "passports": [
   {
@@ -50,8 +50,8 @@
      "first": "2026-11-24T16:20:41Z"
     }
    ],
-   "last_seen": "2026-11-29T10:15:05Z",
-   "last_zone": "Port Arthur / Beaumont / Sabine",
+   "last_seen": "2026-11-30T01:54:25Z",
+   "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
    "stages": [
     {
      "stage": "Venezuelan origin",
@@ -1270,6 +1270,66 @@
      "done": true,
      "time": "2026-10-31T00:58:54Z",
      "detail": "Sabine Pass anchorage (Port Arthur / Beaumont)"
+    },
+    {
+     "stage": "Discharged",
+     "done": false,
+     "time": null,
+     "detail": "no draught drop seen yet"
+    }
+   ]
+  },
+  {
+   "id": "AIS-229482000-2026-11-30",
+   "mmsi": 229482000,
+   "imo": 9525182,
+   "name": "KENSINGTON LG",
+   "length_m": 99,
+   "status": "at origin",
+   "stages_done": 1,
+   "stages_total": 5,
+   "est_cargo_kbbl": null,
+   "est_cargo": null,
+   "partial_load": false,
+   "specs": null,
+   "destination_now": "GDSTG",
+   "destinations": [
+    {
+     "dest": "TTPTS",
+     "first": "2026-11-02T13:08:09Z"
+    },
+    {
+     "dest": "GDSTG",
+     "first": "2026-11-30T01:54:25Z"
+    }
+   ],
+   "last_seen": "2026-11-30T01:54:25Z",
+   "last_zone": "Venezuelan waters (other)",
+   "stages": [
+    {
+     "stage": "Venezuelan origin",
+     "done": true,
+     "partial": false,
+     "time": "2026-11-30T01:54:25Z",
+     "detail": "seen at Venezuelan waters (other)"
+    },
+    {
+     "stage": "Departed loaded",
+     "done": false,
+     "time": "2026-11-30T01:54:25Z",
+     "detail": "draught 5 m vs ~5.1 m laden mark"
+    },
+    {
+     "stage": "Crossed a Caribbean gate",
+     "done": false,
+     "time": null,
+     "detail": "not seen yet"
+    },
+    {
+     "stage": "Arrived at the U.S. Gulf",
+     "done": false,
+     "time": null,
+     "detail": "not seen yet"
     },
     {
      "stage": "Discharged",
