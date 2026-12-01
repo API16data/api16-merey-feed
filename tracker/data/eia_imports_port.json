@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T22:42:22Z",
+"updated": "2026-12-01T00:10:43Z",
 "source": "EIA API crude-oil-imports (EIA-814), origin Venezuela",
 "rows": [
 {
@@ -994,6 +994,62 @@
 "port": "Wilmington, DE",
 "kbbl": 925.0,
 "kbd": 29.8,
+"grades": "Heavy Sour"
+},
+{
+"period": "2026-09",
+"port": "Corpus Christi, TX",
+"kbbl": 2152.0,
+"kbd": 71.7,
+"grades": "Heavy Sour"
+},
+{
+"period": "2026-09",
+"port": "Freeport, TX",
+"kbbl": 2549.0,
+"kbd": 85.0,
+"grades": "Heavy Sour"
+},
+{
+"period": "2026-09",
+"port": "Gramercy, LA",
+"kbbl": 2562.0,
+"kbd": 85.4,
+"grades": "Heavy Sour"
+},
+{
+"period": "2026-09",
+"port": "Lake Charles, LA",
+"kbbl": 4120.0,
+"kbd": 137.3,
+"grades": "Heavy Sour"
+},
+{
+"period": "2026-09",
+"port": "New Orleans, LA",
+"kbbl": 887.0,
+"kbd": 29.6,
+"grades": "Heavy Sour"
+},
+{
+"period": "2026-09",
+"port": "Pascagoula, MS",
+"kbbl": 1983.0,
+"kbd": 66.1,
+"grades": "Heavy Sour"
+},
+{
+"period": "2026-09",
+"port": "Port Arthur, TX",
+"kbbl": 5342.0,
+"kbd": 178.1,
+"grades": "Heavy Sour, Heavy Sweet"
+},
+{
+"period": "2026-09",
+"port": "Wilmington, DE",
+"kbbl": 904.0,
+"kbd": 30.1,
 "grades": "Heavy Sour"
 }
 ]

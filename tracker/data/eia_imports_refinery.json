@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T22:42:22Z",
+"updated": "2026-12-01T00:10:43Z",
 "source": "EIA API crude-oil-imports (EIA-814), origin Venezuela",
 "rows": [
 {
@@ -1113,6 +1113,83 @@
 "refinery": "VALERO REFINING CO TEXAS LP / CORPUS CHRISTI / TX",
 "kbbl": 1022.0,
 "kbd": 33.0,
+"grades": "Heavy Sour"
+},
+{
+"period": "2026-09",
+"refinery": "CHALMETTE REFINING LLC / CHALMETTE / LA",
+"kbbl": 887.0,
+"kbd": 29.6,
+"grades": "Heavy Sour"
+},
+{
+"period": "2026-09",
+"refinery": "CHEVRON USA / PASCAGOULA / MS",
+"kbbl": 1983.0,
+"kbd": 66.1,
+"grades": "Heavy Sour"
+},
+{
+"period": "2026-09",
+"refinery": "CITGO PETROLEUM CORP / LAKE CHARLES REFINERY / LA",
+"kbbl": 3321.0,
+"kbd": 110.7,
+"grades": "Heavy Sour"
+},
+{
+"period": "2026-09",
+"refinery": "CITGO REFINING & CHEMICAL INC / CORPUS CHRISTI / TX",
+"kbbl": 1457.0,
+"kbd": 48.6,
+"grades": "Heavy Sour"
+},
+{
+"period": "2026-09",
+"refinery": "DELAWARE CITY REFINING CO LLC / DELAWARE CITY / DE",
+"kbbl": 904.0,
+"kbd": 30.1,
+"grades": "Heavy Sour"
+},
+{
+"period": "2026-09",
+"refinery": "MONT BELVIEU CAVERNS LLC / MONT BELVIEU CAVERNS LLC / TX",
+"kbbl": 1367.0,
+"kbd": 45.6,
+"grades": "Heavy Sour, Heavy Sweet"
+},
+{
+"period": "2026-09",
+"refinery": "PHILLIPS 66 / LAKE CHARLES / LA",
+"kbbl": 799.0,
+"kbd": 26.6,
+"grades": "Heavy Sour"
+},
+{
+"period": "2026-09",
+"refinery": "PHILLIPS 66 / SWEENY / TX",
+"kbbl": 2549.0,
+"kbd": 85.0,
+"grades": "Heavy Sour"
+},
+{
+"period": "2026-09",
+"refinery": "PREMCOR REFINING GROUP INC / PORT ARTHUR / TX",
+"kbbl": 4969.0,
+"kbd": 165.6,
+"grades": "Heavy Sour"
+},
+{
+"period": "2026-09",
+"refinery": "VALERO REFG NEW ORLEANS LLC / SAINT CHARLES / LA",
+"kbbl": 1568.0,
+"kbd": 52.3,
+"grades": "Heavy Sour"
+},
+{
+"period": "2026-09",
+"refinery": "VALERO REFINING CO TEXAS LP / CORPUS CHRISTI / TX",
+"kbbl": 695.0,
+"kbd": 23.2,
 "grades": "Heavy Sour"
 }
 ]
