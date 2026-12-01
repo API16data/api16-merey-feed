@@ -1,8 +1,1521 @@
 {
- "updated": "2026-11-29T22:17:03Z",
+ "updated": "2026-12-01T06:11:41Z",
  "attribution": "Powered by Global Fishing Watch (globalfishingwatch.org). CC BY-NC 4.0.",
  "method": "GFW port-visit events (satellite + terrestrial AIS, about 4 days behind real time). Visits inside Venezuelan terminal areas in the last 90 days; full port history (90 days) for those vessels and for API16's watchlist.",
  "ve_visits": [
+  {
+   "vessel_id": "08f88cc59-93d8-8364-fe8d-f39ebff765ce",
+   "name": "WHITE TIP IV",
+   "mmsi": "306001050",
+   "flag": "BES",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T22:34:47.000Z",
+   "end": "2026-11-27T23:46:35.000Z",
+   "hours": 1.1966666666666668,
+   "confidence": "3",
+   "port": "CARACAS BAY",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.0708,
+   "lon": -68.8623,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "962045cf8-8067-d2ec-962e-b03dc70351e8",
+   "name": "IVI",
+   "mmsi": "372228000",
+   "flag": "PAN",
+   "type": "bunker",
+   "start": "2026-11-27T21:42:06.000Z",
+   "end": "2026-11-27T22:34:05.000Z",
+   "hours": 0.8663888888888889,
+   "confidence": "3",
+   "port": "AMUAY",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 11.7717,
+   "lon": -70.315,
+   "area": "Paraguana: Amuay / Cardon"
+  },
+  {
+   "vessel_id": "7a9f9ae85-537a-5c5c-5a61-268d4fb2d98b",
+   "name": "NEGRA HIPOLITA",
+   "mmsi": "775048000",
+   "flag": "VEN",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T21:35:02.000Z",
+   "end": "2026-11-27T22:01:59.000Z",
+   "hours": 0.44916666666666666,
+   "confidence": "3",
+   "port": "PUNTA CARDON",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 11.6453,
+   "lon": -70.2791,
+   "area": "Paraguana: Amuay / Cardon"
+  },
+  {
+   "vessel_id": "8be7077cd-d67d-4ad8-6879-0cb076f073e8",
+   "name": "KATRIN",
+   "mmsi": "775991523",
+   "flag": "VEN",
+   "type": "insufficient_data",
+   "start": "2026-11-27T21:30:09.000Z",
+   "end": "2026-11-27T22:27:09.000Z",
+   "hours": 0.95,
+   "confidence": "3",
+   "port": "PUERTO LA CRUZ",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.2782,
+   "lon": -64.7248,
+   "area": "Jose / Puerto La Cruz"
+  },
+  {
+   "vessel_id": "36d383238-827a-5c80-4239-b6cf7910dffb",
+   "name": "EVEREST",
+   "mmsi": "374867000",
+   "flag": "PAN",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T21:16:01.000Z",
+   "end": "2026-11-27T21:58:02.000Z",
+   "hours": 0.7002777777777778,
+   "confidence": "3",
+   "port": "PUNTA GUARANAO",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 11.6704,
+   "lon": -70.2613,
+   "area": "Paraguana: Amuay / Cardon"
+  },
+  {
+   "vessel_id": "18ec5bc7b-bdf1-216d-c31b-ca8f53abb961",
+   "name": "PAGAZA",
+   "mmsi": "775996413",
+   "flag": "VEN",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T20:38:32.000Z",
+   "end": "2026-11-27T21:28:21.000Z",
+   "hours": 0.8302777777777778,
+   "confidence": "3",
+   "port": "PUERTO CABELLO",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.5227,
+   "lon": -67.9855,
+   "area": "El Palito / Puerto Cabello"
+  },
+  {
+   "vessel_id": "0d14e0b1f-f480-aea7-a74b-1913ee662f26",
+   "name": "TELESTO",
+   "mmsi": "511101917",
+   "flag": "PLW",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T20:04:58.000Z",
+   "end": "2026-11-27T21:41:28.000Z",
+   "hours": 1.6083333333333334,
+   "confidence": "3",
+   "port": "BULLENBAY",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.1953,
+   "lon": -69.0316,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "88f9ef4f5-571e-1734-a992-e93b55d94615",
+   "name": "KTK NC 6-L",
+   "mmsi": "306935960",
+   "flag": "BES",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T19:40:18.000Z",
+   "end": "2026-11-27T23:44:25.000Z",
+   "hours": 4.068611111111111,
+   "confidence": "4",
+   "port": "CUW-7",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.1472,
+   "lon": -69.0012,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "db2c5c549-963d-f064-554f-66693c79fb2b",
+   "name": "MANTA",
+   "mmsi": "306768000",
+   "flag": "BES",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T19:35:39.000Z",
+   "end": "2026-11-27T23:44:00.000Z",
+   "hours": 4.139166666666667,
+   "confidence": "4",
+   "port": "CUW-7",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.1472,
+   "lon": -69.0012,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "f4ef2d9de-ec4c-7396-6f12-2ffdbc9a1dc1",
+   "name": "TUG ALPES",
+   "mmsi": "352006534",
+   "flag": "PAN",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T19:17:19.000Z",
+   "end": "2026-11-27T21:59:28.000Z",
+   "hours": 2.7025,
+   "confidence": "3",
+   "port": "BAJO GRANDE",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.5091,
+   "lon": -71.6094,
+   "area": "Lake Maracaibo / Bajo Grande"
+  },
+  {
+   "vessel_id": "20d863cf9-9d27-ec9e-57e1-9e3ba20d2491",
+   "name": "DON ANDRES I",
+   "mmsi": "353252000",
+   "flag": "PAN",
+   "type": "cargo",
+   "start": "2026-11-27T19:07:10.000Z",
+   "end": "2026-11-27T19:25:48.000Z",
+   "hours": 0.31055555555555553,
+   "confidence": "3",
+   "port": "KRALENDIJK",
+   "port_flag": "BES",
+   "at_dock": true,
+   "lat": 12.1476,
+   "lon": -68.2776,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "c47b8b150-0246-c976-7c26-0fa27aa43c74",
+   "name": "BONA",
+   "mmsi": "636018042",
+   "flag": "LBR",
+   "type": "cargo",
+   "start": "2026-11-27T19:04:58.000Z",
+   "end": "2026-11-27T20:14:36.000Z",
+   "hours": 1.1605555555555556,
+   "confidence": "3",
+   "port": "PUERTO CABELLO",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.5323,
+   "lon": -67.9849,
+   "area": "El Palito / Puerto Cabello"
+  },
+  {
+   "vessel_id": "fc6bb697b-b2e0-78e6-4215-de1c0e7313b1",
+   "name": null,
+   "mmsi": "974019041",
+   "flag": null,
+   "type": "insufficient_data",
+   "start": "2026-11-27T17:50:49.000Z",
+   "end": "2026-11-27T21:50:49.000Z",
+   "hours": 4,
+   "confidence": "3",
+   "port": "PUERTO CABELLO",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.5148,
+   "lon": -68.033,
+   "area": "El Palito / Puerto Cabello"
+  },
+  {
+   "vessel_id": "db2c5c549-963d-f064-554f-66693c79fb2b",
+   "name": "MANTA",
+   "mmsi": "306768000",
+   "flag": "BES",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T17:35:59.000Z",
+   "end": "2026-11-27T19:32:44.000Z",
+   "hours": 1.9458333333333333,
+   "confidence": "4",
+   "port": "WILLEMSTAD",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.1088,
+   "lon": -68.9222,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "f3d2c7d73-33dd-9113-3ea6-517dab71aa48",
+   "name": "TZINI",
+   "mmsi": "229338000",
+   "flag": "MLT",
+   "type": "cargo",
+   "start": "2026-11-27T16:35:30.000Z",
+   "end": "2026-11-27T18:50:33.000Z",
+   "hours": 2.2508333333333335,
+   "confidence": "3",
+   "port": "PUERTO CABELLO",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.5323,
+   "lon": -67.9849,
+   "area": "El Palito / Puerto Cabello"
+  },
+  {
+   "vessel_id": "3d54ff546-64e0-f9c1-aed5-85825887b287",
+   "name": "TAMARE=,;=>;=,,?",
+   "mmsi": "775996281",
+   "flag": "VEN",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T16:26:42.000Z",
+   "end": "2026-11-27T17:22:21.000Z",
+   "hours": 0.9275,
+   "confidence": "3",
+   "port": "BAJO GRANDE",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.5478,
+   "lon": -71.5997,
+   "area": "Lake Maracaibo / Bajo Grande"
+  },
+  {
+   "vessel_id": "3cdfd835d-d2d3-6344-be53-3a7ac1ea0638",
+   "name": "UAL FORTITUDE",
+   "mmsi": "255806369",
+   "flag": "PRT",
+   "type": "cargo",
+   "start": "2026-11-27T16:25:47.000Z",
+   "end": "2026-11-27T17:04:26.000Z",
+   "hours": 0.6441666666666667,
+   "confidence": "3",
+   "port": "ORANJESTAD",
+   "port_flag": "ABW",
+   "at_dock": true,
+   "lat": 12.498,
+   "lon": -70.0173,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "88f9ef4f5-571e-1734-a992-e93b55d94615",
+   "name": "KTK NC 6-L",
+   "mmsi": "306935960",
+   "flag": "BES",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T16:22:14.000Z",
+   "end": "2026-11-27T19:36:19.000Z",
+   "hours": 3.234722222222222,
+   "confidence": "4",
+   "port": "CARACAS BAY",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.0708,
+   "lon": -68.8623,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "b14146469-9dce-97da-8c6a-7e3a098cb965",
+   "name": "LOS MONJES",
+   "mmsi": "775912000",
+   "flag": "VEN",
+   "type": "cargo",
+   "start": "2026-11-27T15:43:00.000Z",
+   "end": "2026-11-27T20:49:39.000Z",
+   "hours": 5.110833333333333,
+   "confidence": "3",
+   "port": "PUERTO CABELLO",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.5227,
+   "lon": -67.9855,
+   "area": "El Palito / Puerto Cabello"
+  },
+  {
+   "vessel_id": "b868688e7-75c3-8a78-c269-b79025b915f3",
+   "name": "VOLANS",
+   "mmsi": "314679000",
+   "flag": "BRB",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T15:40:42.000Z",
+   "end": "2026-11-27T17:54:34.000Z",
+   "hours": 2.2311111111111113,
+   "confidence": "3",
+   "port": "PUERTO MIRANDA",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.7677,
+   "lon": -71.5818,
+   "area": "Lake Maracaibo / Bajo Grande"
+  },
+  {
+   "vessel_id": "cad82b38f-f8df-d424-aaba-cdfb414aebda",
+   "name": "DON JULIO",
+   "mmsi": "775990595",
+   "flag": "VEN",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T15:26:02.000Z",
+   "end": "2026-11-27T19:56:02.000Z",
+   "hours": 4.5,
+   "confidence": "3",
+   "port": "VEN-64",
+   "port_flag": "VEN",
+   "at_dock": true,
+   "lat": 11.6976,
+   "lon": -70.2251,
+   "area": "Paraguana: Amuay / Cardon"
+  },
+  {
+   "vessel_id": "bdeb72617-7b8b-c720-9cc3-d2d3a5de2ab0",
+   "name": "UBC THESSALONIKI",
+   "mmsi": "210969000",
+   "flag": "CYP",
+   "type": "cargo",
+   "start": "2026-11-27T15:21:37.000Z",
+   "end": "2026-11-27T18:45:38.000Z",
+   "hours": 3.4002777777777777,
+   "confidence": "3",
+   "port": "PUERTO CABELLO",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.539,
+   "lon": -68.0032,
+   "area": "El Palito / Puerto Cabello"
+  },
+  {
+   "vessel_id": "381970732-20bd-18bf-e97a-c09ef450c2a4",
+   "name": "IONIC ANASSA",
+   "mmsi": "538006696",
+   "flag": "MHL",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T14:59:13.000Z",
+   "end": "2026-11-27T17:07:38.000Z",
+   "hours": 2.140277777777778,
+   "confidence": "3",
+   "port": "PUERTO MIRANDA",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.7677,
+   "lon": -71.5818,
+   "area": "Lake Maracaibo / Bajo Grande"
+  },
+  {
+   "vessel_id": "070f41e27-70c4-e35e-5ef2-d8cbf6a1e34d",
+   "name": "LINDA BARINAS",
+   "mmsi": "775994640",
+   "flag": "VEN",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T13:50:13.000Z",
+   "end": "2026-11-27T19:33:49.000Z",
+   "hours": 5.726666666666667,
+   "confidence": "3",
+   "port": "PUERTO CABELLO",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.5162,
+   "lon": -68.0503,
+   "area": "El Palito / Puerto Cabello"
+  },
+  {
+   "vessel_id": "d7fc3ceb2-2179-7e5b-f83b-3b3b669d4573",
+   "name": "MACUTO",
+   "mmsi": "775994660",
+   "flag": "VEN",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T13:49:44.000Z",
+   "end": "2026-11-27T19:32:53.000Z",
+   "hours": 5.719166666666666,
+   "confidence": "3",
+   "port": "PUERTO CABELLO",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.5162,
+   "lon": -68.0503,
+   "area": "El Palito / Puerto Cabello"
+  },
+  {
+   "vessel_id": "cdd5ae279-9167-e9bb-28ba-64616081893d",
+   "name": "MARIELA",
+   "mmsi": "370674000",
+   "flag": "PAN",
+   "type": "bunker",
+   "start": "2026-11-27T13:02:08.000Z",
+   "end": "2026-11-27T22:47:33.000Z",
+   "hours": 9.756944444444445,
+   "confidence": "3",
+   "port": "PUERTO MIRANDA",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.7677,
+   "lon": -71.5818,
+   "area": "Lake Maracaibo / Bajo Grande"
+  },
+  {
+   "vessel_id": "c8433b03a-a704-6ef4-0b5c-9c3fbe064516",
+   "name": "GENIUS HIGHWAY",
+   "mmsi": "311000102",
+   "flag": "BHS",
+   "type": "cargo",
+   "start": "2026-11-27T12:34:58.000Z",
+   "end": "2026-11-27T19:13:26.000Z",
+   "hours": 6.641111111111111,
+   "confidence": "4",
+   "port": "ORANJESTAD",
+   "port_flag": "ABW",
+   "at_dock": true,
+   "lat": 12.5232,
+   "lon": -70.0475,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "8c924737b-bce9-ab17-aa37-5c3ea0b501c6",
+   "name": "KTK MERO",
+   "mmsi": "352986207",
+   "flag": "PAN",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T12:34:45.000Z",
+   "end": "2026-11-27T23:02:34.000Z",
+   "hours": 10.463611111111112,
+   "confidence": "3",
+   "port": "WILLEMSTAD",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.1088,
+   "lon": -68.9222,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "bc6707a52-2083-56de-12de-606881cfb6ad",
+   "name": "OLA",
+   "mmsi": "306090000",
+   "flag": "BES",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T12:33:30.000Z",
+   "end": "2026-11-27T15:04:47.000Z",
+   "hours": 2.5213888888888887,
+   "confidence": "3",
+   "port": "WILLEMSTAD",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.1088,
+   "lon": -68.9222,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "88f9ef4f5-571e-1734-a992-e93b55d94615",
+   "name": "KTK NC 6-L",
+   "mmsi": "306935960",
+   "flag": "BES",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T12:33:30.000Z",
+   "end": "2026-11-27T16:17:44.000Z",
+   "hours": 3.737222222222222,
+   "confidence": "4",
+   "port": "WILLEMSTAD",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.1088,
+   "lon": -68.9222,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "db2c5c549-963d-f064-554f-66693c79fb2b",
+   "name": "MANTA",
+   "mmsi": "306768000",
+   "flag": "BES",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T12:33:28.000Z",
+   "end": "2026-11-27T17:33:02.000Z",
+   "hours": 4.9927777777777775,
+   "confidence": "4",
+   "port": "WILLEMSTAD",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.1088,
+   "lon": -68.9222,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "422f1d4e9-9407-f608-b431-01b81d074d16",
+   "name": "MSC SHRISTI",
+   "mmsi": "636020334",
+   "flag": "LBR",
+   "type": "cargo",
+   "start": "2026-11-27T12:32:08.000Z",
+   "end": "2026-11-27T13:42:18.000Z",
+   "hours": 1.1694444444444445,
+   "confidence": "3",
+   "port": "PUERTO CABELLO",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.5323,
+   "lon": -67.9849,
+   "area": "El Palito / Puerto Cabello"
+  },
+  {
+   "vessel_id": "a2a4bd328-8a57-abf3-299e-4bd51e3eb5b7",
+   "name": "WHITE TIP II",
+   "mmsi": "306099000",
+   "flag": "BES",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T11:53:07.000Z",
+   "end": "2026-11-27T18:29:46.000Z",
+   "hours": 6.610833333333333,
+   "confidence": "3",
+   "port": "CARACAS BAY",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.0708,
+   "lon": -68.8623,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "070f41e27-70c4-e35e-5ef2-d8cbf6a1e34d",
+   "name": "LINDA BARINAS",
+   "mmsi": "775994640",
+   "flag": "VEN",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T11:39:05.000Z",
+   "end": "2026-11-27T13:45:54.000Z",
+   "hours": 2.113611111111111,
+   "confidence": "4",
+   "port": "EL PALITO",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.4939,
+   "lon": -68.1219,
+   "area": "El Palito / Puerto Cabello"
+  },
+  {
+   "vessel_id": "e5693a4e3-3ff0-8b64-57df-e7c120e83472",
+   "name": "NAIGUATA",
+   "mmsi": "775994690",
+   "flag": "VEN",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T11:38:54.000Z",
+   "end": "2026-11-27T12:11:45.000Z",
+   "hours": 0.5475,
+   "confidence": "3",
+   "port": "GUANTA",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.2754,
+   "lon": -64.5709,
+   "area": "Jose / Puerto La Cruz"
+  },
+  {
+   "vessel_id": "d7fc3ceb2-2179-7e5b-f83b-3b3b669d4573",
+   "name": "MACUTO",
+   "mmsi": "775994660",
+   "flag": "VEN",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T11:36:32.000Z",
+   "end": "2026-11-27T13:45:24.000Z",
+   "hours": 2.147777777777778,
+   "confidence": "4",
+   "port": "EL PALITO",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.4939,
+   "lon": -68.1219,
+   "area": "El Palito / Puerto Cabello"
+  },
+  {
+   "vessel_id": "aa082b491-1227-6e5d-a3fe-2732d138ccb6",
+   "name": "LARKO",
+   "mmsi": "352001625",
+   "flag": "PAN",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T10:58:34.000Z",
+   "end": "2026-11-27T12:46:01.000Z",
+   "hours": 1.7908333333333333,
+   "confidence": "3",
+   "port": "EL PALITO",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.543,
+   "lon": -68.1341,
+   "area": "El Palito / Puerto Cabello"
+  },
+  {
+   "vessel_id": "08f88cc59-93d8-8364-fe8d-f39ebff765ce",
+   "name": "WHITE TIP IV",
+   "mmsi": "306001050",
+   "flag": "BES",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T10:01:16.000Z",
+   "end": "2026-11-27T22:26:37.000Z",
+   "hours": 12.4225,
+   "confidence": "4",
+   "port": "WILLEMSTAD",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.1047,
+   "lon": -68.9434,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "57df44c67-7622-bc32-104d-aef138431378",
+   "name": "CAQUETIO I",
+   "mmsi": "775136000",
+   "flag": "VEN",
+   "type": "cargo",
+   "start": "2026-11-27T09:52:15.000Z",
+   "end": "2026-11-27T22:26:18.000Z",
+   "hours": 12.5675,
+   "confidence": "4",
+   "port": "GUANTA",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.2754,
+   "lon": -64.5709,
+   "area": "Jose / Puerto La Cruz"
+  },
+  {
+   "vessel_id": "20088ee70-0bb3-e6e1-d9b2-b21d5d70a37a",
+   "name": "ELIAK",
+   "mmsi": "666840095",
+   "flag": "SOM",
+   "type": "inactive",
+   "start": "2026-11-27T09:36:53.000Z",
+   "end": "2026-11-27T12:12:12.000Z",
+   "hours": 2.5886111111111108,
+   "confidence": "3",
+   "port": "PUNTA GUARANAO",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 11.6704,
+   "lon": -70.2613,
+   "area": "Paraguana: Amuay / Cardon"
+  },
+  {
+   "vessel_id": "db2c5c549-963d-f064-554f-66693c79fb2b",
+   "name": "MANTA",
+   "mmsi": "306768000",
+   "flag": "BES",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T09:23:46.000Z",
+   "end": "2026-11-27T12:07:34.000Z",
+   "hours": 2.73,
+   "confidence": "4",
+   "port": "CARACAS BAY",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.0708,
+   "lon": -68.8623,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "88f9ef4f5-571e-1734-a992-e93b55d94615",
+   "name": "KTK NC 6-L",
+   "mmsi": "306935960",
+   "flag": "BES",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T09:22:53.000Z",
+   "end": "2026-11-27T12:08:30.000Z",
+   "hours": 2.7602777777777776,
+   "confidence": "4",
+   "port": "CARACAS BAY",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.0708,
+   "lon": -68.8623,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "bc6707a52-2083-56de-12de-606881cfb6ad",
+   "name": "OLA",
+   "mmsi": "306090000",
+   "flag": "BES",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T09:20:50.000Z",
+   "end": "2026-11-27T12:07:42.000Z",
+   "hours": 2.781111111111111,
+   "confidence": "4",
+   "port": "CARACAS BAY",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.0708,
+   "lon": -68.8623,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "8c924737b-bce9-ab17-aa37-5c3ea0b501c6",
+   "name": "KTK MERO",
+   "mmsi": "352986207",
+   "flag": "PAN",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T09:17:53.000Z",
+   "end": "2026-11-27T12:08:44.000Z",
+   "hours": 2.8475,
+   "confidence": "4",
+   "port": "CARACAS BAY",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.0708,
+   "lon": -68.8623,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "7ba541d94-4012-5811-6b5f-66b5a44c8d3e",
+   "name": "YAGUAREY",
+   "mmsi": "775991020",
+   "flag": "VEN",
+   "type": "cargo",
+   "start": "2026-11-27T08:01:53.000Z",
+   "end": "2026-11-27T08:44:04.000Z",
+   "hours": 0.7030555555555555,
+   "confidence": "3",
+   "port": "GUANTA",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.2754,
+   "lon": -64.5709,
+   "area": "Jose / Puerto La Cruz"
+  },
+  {
+   "vessel_id": "021ad5bd4-4c04-5433-be48-f45f34f0011b",
+   "name": "ADVANTAGE PORTOCERVO",
+   "mmsi": "538010650",
+   "flag": "MHL",
+   "type": "other_non_fishing",
+   "start": "2026-11-27T05:00:08.000Z",
+   "end": "2026-11-27T21:41:42.000Z",
+   "hours": 16.692777777777778,
+   "confidence": "3",
+   "port": "JOSE VENEZUELA",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.2044,
+   "lon": -64.826,
+   "area": "Jose / Puerto La Cruz"
+  },
+  {
+   "vessel_id": "2fd979713-3b90-a8e6-ad14-0c76d0481a7c",
+   "name": "ORCUN C",
+   "mmsi": "373732000",
+   "flag": "PAN",
+   "type": "cargo",
+   "start": "2026-11-27T04:05:30.000Z",
+   "end": "2026-11-27T11:48:45.000Z",
+   "hours": 7.720833333333333,
+   "confidence": "3",
+   "port": "PUERTO CABELLO",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.5323,
+   "lon": -67.9849,
+   "area": "El Palito / Puerto Cabello"
+  },
+  {
+   "vessel_id": "2fc13bbc1-1a04-3e96-ae8c-e108f8fd03e1",
+   "name": "CARIBBEAN STAR",
+   "mmsi": "212850000",
+   "flag": "CYP",
+   "type": "cargo",
+   "start": "2026-11-27T03:35:31.000Z",
+   "end": "2026-11-27T20:46:08.000Z",
+   "hours": 17.176944444444445,
+   "confidence": "4",
+   "port": "ORANJESTAD",
+   "port_flag": "ABW",
+   "at_dock": true,
+   "lat": 12.498,
+   "lon": -70.0173,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "20d863cf9-9d27-ec9e-57e1-9e3ba20d2491",
+   "name": "DON ANDRES I",
+   "mmsi": "353252000",
+   "flag": "PAN",
+   "type": "cargo",
+   "start": "2026-11-27T03:08:48.000Z",
+   "end": "2026-11-27T14:52:21.000Z",
+   "hours": 11.725833333333334,
+   "confidence": "4",
+   "port": "WILLEMSTAD",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.1088,
+   "lon": -68.9222,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "f4ef2d9de-ec4c-7396-6f12-2ffdbc9a1dc1",
+   "name": "TUG ALPES",
+   "mmsi": "352006534",
+   "flag": "PAN",
+   "type": "other_non_fishing",
+   "start": "2026-11-26T23:18:39.000Z",
+   "end": "2026-11-27T18:31:19.000Z",
+   "hours": 19.211111111111112,
+   "confidence": "4",
+   "port": "PUERTO MIRANDA",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.7568,
+   "lon": -71.5701,
+   "area": "Lake Maracaibo / Bajo Grande"
+  },
+  {
+   "vessel_id": "469849e17-7dd0-8fcc-e0c3-6960bbb3c8fb",
+   "name": "EL VICTORIOSO",
+   "mmsi": "357763000",
+   "flag": "PAN",
+   "type": "cargo",
+   "start": "2026-11-26T23:09:11.000Z",
+   "end": "2026-11-27T03:06:49.000Z",
+   "hours": 3.9605555555555556,
+   "confidence": "4",
+   "port": "GUANTA",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.2754,
+   "lon": -64.5709,
+   "area": "Jose / Puerto La Cruz"
+  },
+  {
+   "vessel_id": "bc6707a52-2083-56de-12de-606881cfb6ad",
+   "name": "OLA",
+   "mmsi": "306090000",
+   "flag": "BES",
+   "type": "other_non_fishing",
+   "start": "2026-11-26T22:51:02.000Z",
+   "end": "2026-11-27T09:15:59.000Z",
+   "hours": 10.415833333333333,
+   "confidence": "4",
+   "port": "WILLEMSTAD",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.1088,
+   "lon": -68.9222,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "d6e1c05b6-6a7b-8c2a-30e9-233be22f71dc",
+   "name": "TORM HELLERUP",
+   "mmsi": "219029327",
+   "flag": "DNK",
+   "type": "other_non_fishing",
+   "start": "2026-11-26T21:52:12.000Z",
+   "end": "2026-11-26T23:12:02.000Z",
+   "hours": 1.3305555555555555,
+   "confidence": "3",
+   "port": "JOSE VENEZUELA",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.2072,
+   "lon": -64.8081,
+   "area": "Jose / Puerto La Cruz"
+  },
+  {
+   "vessel_id": "db2c5c549-963d-f064-554f-66693c79fb2b",
+   "name": "MANTA",
+   "mmsi": "306768000",
+   "flag": "BES",
+   "type": "other_non_fishing",
+   "start": "2026-11-26T21:09:01.000Z",
+   "end": "2026-11-27T09:19:03.000Z",
+   "hours": 12.167222222222222,
+   "confidence": "4",
+   "port": "WILLEMSTAD",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.1088,
+   "lon": -68.9222,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "d67f6f6af-fb9d-44b7-04b5-7553e074eb63",
+   "name": "EASTERN LOTUS",
+   "mmsi": "577742000",
+   "flag": "VUT",
+   "type": "cargo",
+   "start": "2026-11-26T21:01:43.000Z",
+   "end": "2026-11-27T00:04:36.000Z",
+   "hours": 3.0480555555555555,
+   "confidence": "3",
+   "port": "PUERTO CABELLO",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.5471,
+   "lon": -68.0387,
+   "area": "El Palito / Puerto Cabello"
+  },
+  {
+   "vessel_id": "02b930d53-370e-c34b-2a97-2c19e3f53aca",
+   "name": "MARIA CHIQUINQUIRA",
+   "mmsi": "775998734",
+   "flag": "VEN",
+   "type": "insufficient_data",
+   "start": "2026-11-26T20:58:31.000Z",
+   "end": "2026-11-27T00:58:31.000Z",
+   "hours": 4,
+   "confidence": "3",
+   "port": "BAJO GRANDE",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.5217,
+   "lon": -71.6015,
+   "area": "Lake Maracaibo / Bajo Grande"
+  },
+  {
+   "vessel_id": "7a10d72fe-e5f1-ea99-4f50-03b4fd30d5fe",
+   "name": "HERMANO MIRLO",
+   "mmsi": "373038000",
+   "flag": "PAN",
+   "type": "cargo",
+   "start": "2026-11-26T20:55:02.000Z",
+   "end": "2026-11-27T15:28:28.000Z",
+   "hours": 18.557222222222222,
+   "confidence": "3",
+   "port": "WILLEMSTAD",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.1039,
+   "lon": -68.9408,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "20d863cf9-9d27-ec9e-57e1-9e3ba20d2491",
+   "name": "DON ANDRES I",
+   "mmsi": "353252000",
+   "flag": "PAN",
+   "type": "cargo",
+   "start": "2026-11-26T20:30:36.000Z",
+   "end": "2026-11-26T23:07:58.000Z",
+   "hours": 2.622777777777778,
+   "confidence": "4",
+   "port": "KRALENDIJK",
+   "port_flag": "BES",
+   "at_dock": true,
+   "lat": 12.1476,
+   "lon": -68.2776,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "8a1640f2e-ef6c-5ae1-b367-25c9788d2555",
+   "name": "STEF",
+   "mmsi": "352001792",
+   "flag": "PAN",
+   "type": "other_non_fishing",
+   "start": "2026-11-26T20:16:39.000Z",
+   "end": "2026-11-26T21:39:18.000Z",
+   "hours": 1.3775,
+   "confidence": "3",
+   "port": "VE JOT",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.1898,
+   "lon": -64.8322,
+   "area": "Jose / Puerto La Cruz"
+  },
+  {
+   "vessel_id": "366be7bc2-2824-51b5-a2d3-79416d9b9253",
+   "name": "MAYFLOWER II",
+   "mmsi": "352006427",
+   "flag": "PAN",
+   "type": "cargo",
+   "start": "2026-11-26T20:00:17.000Z",
+   "end": "2026-11-26T20:28:28.000Z",
+   "hours": 0.4697222222222222,
+   "confidence": "3",
+   "port": "KRALENDIJK",
+   "port_flag": "BES",
+   "at_dock": true,
+   "lat": 12.1476,
+   "lon": -68.2776,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "070f41e27-70c4-e35e-5ef2-d8cbf6a1e34d",
+   "name": "LINDA BARINAS",
+   "mmsi": "775994640",
+   "flag": "VEN",
+   "type": "other_non_fishing",
+   "start": "2026-11-26T19:13:26.000Z",
+   "end": "2026-11-27T11:34:35.000Z",
+   "hours": 16.3525,
+   "confidence": "4",
+   "port": "PUERTO CABELLO",
+   "port_flag": "VEN",
+   "at_dock": true,
+   "lat": 10.4865,
+   "lon": -67.9849,
+   "area": "El Palito / Puerto Cabello"
+  },
+  {
+   "vessel_id": "ef581ba8b-b63d-4b1e-d5ec-1260836b8dd7",
+   "name": "DONA LUISA I",
+   "mmsi": "353380000",
+   "flag": "PAN",
+   "type": "cargo",
+   "start": "2026-11-26T18:44:21.000Z",
+   "end": "2026-11-27T00:27:32.000Z",
+   "hours": 5.719722222222222,
+   "confidence": "3",
+   "port": "ARUBA",
+   "port_flag": "ABW",
+   "at_dock": true,
+   "lat": 12.479,
+   "lon": -69.9963,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "db2c5c549-963d-f064-554f-66693c79fb2b",
+   "name": "MANTA",
+   "mmsi": "306768000",
+   "flag": "BES",
+   "type": "other_non_fishing",
+   "start": "2026-11-26T16:14:16.000Z",
+   "end": "2026-11-26T21:06:20.000Z",
+   "hours": 4.8677777777777775,
+   "confidence": "4",
+   "port": "WILLEMSTAD",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.1047,
+   "lon": -68.9434,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "a19c2218f-f070-bf4c-17fa-86e6c892c660",
+   "name": "CHENG HE",
+   "mmsi": "414522000",
+   "flag": "CHN",
+   "type": "cargo",
+   "start": "2026-11-26T14:02:40.000Z",
+   "end": "2026-11-26T16:58:57.000Z",
+   "hours": 2.9380555555555556,
+   "confidence": "3",
+   "port": "PUERTO CABELLO",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.539,
+   "lon": -68.0032,
+   "area": "El Palito / Puerto Cabello"
+  },
+  {
+   "vessel_id": "6099861ed-d7c6-2cc1-b4c9-a7648ec20b48",
+   "name": "ALBARO",
+   "mmsi": "538009651",
+   "flag": "MHL",
+   "type": "other_non_fishing",
+   "start": "2026-11-26T14:01:31.000Z",
+   "end": "2026-11-26T14:51:52.000Z",
+   "hours": 0.8391666666666666,
+   "confidence": "3",
+   "port": "BULLENBAY",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.1953,
+   "lon": -69.0316,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "165a19c3f-f89a-165c-ced3-77968ceb19cb",
+   "name": "LIMA II",
+   "mmsi": "306147000",
+   "flag": "BES",
+   "type": "other_non_fishing",
+   "start": "2026-11-26T13:34:25.000Z",
+   "end": "2026-11-26T16:27:31.000Z",
+   "hours": 2.885,
+   "confidence": "4",
+   "port": "CUW-7",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.1472,
+   "lon": -69.0012,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "662f37a16-6082-b847-4166-6dc194f0e5ed",
+   "name": "DONA MONICA I",
+   "mmsi": "775990978",
+   "flag": "VEN",
+   "type": "cargo",
+   "start": "2026-11-26T13:21:59.000Z",
+   "end": "2026-11-27T00:51:01.000Z",
+   "hours": 11.483888888888888,
+   "confidence": "4",
+   "port": "KRALENDIJK",
+   "port_flag": "BES",
+   "at_dock": true,
+   "lat": 12.1476,
+   "lon": -68.2776,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "d7fc3ceb2-2179-7e5b-f83b-3b3b669d4573",
+   "name": "MACUTO",
+   "mmsi": "775994660",
+   "flag": "VEN",
+   "type": "other_non_fishing",
+   "start": "2026-11-26T12:55:04.000Z",
+   "end": "2026-11-27T11:31:21.000Z",
+   "hours": 22.60472222222222,
+   "confidence": "4",
+   "port": "PUERTO CABELLO",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.5162,
+   "lon": -68.0503,
+   "area": "El Palito / Puerto Cabello"
+  },
+  {
+   "vessel_id": "65303d688-8ca0-626c-f7cd-ee3f6f5e05be",
+   "name": "PIRITU",
+   "mmsi": "775994720",
+   "flag": "VEN",
+   "type": "other_non_fishing",
+   "start": "2026-11-26T12:52:34.000Z",
+   "end": "2026-11-27T18:15:31.000Z",
+   "hours": 29.3825,
+   "confidence": "3",
+   "port": "PUERTO CABELLO",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.5162,
+   "lon": -68.0503,
+   "area": "El Palito / Puerto Cabello"
+  },
+  {
+   "vessel_id": "dc8570d09-9fe6-c0a5-32a7-9af93e7049ff",
+   "name": "BARRACUDA I",
+   "mmsi": "775992863",
+   "flag": "VEN",
+   "type": "inactive",
+   "start": "2026-11-26T12:43:02.000Z",
+   "end": "2026-11-27T10:33:46.000Z",
+   "hours": 21.845555555555556,
+   "confidence": "2",
+   "port": "PUERTO CABELLO",
+   "port_flag": "VEN",
+   "at_dock": true,
+   "lat": 10.4823,
+   "lon": -68.008,
+   "area": "El Palito / Puerto Cabello"
+  },
+  {
+   "vessel_id": "afab80c33-326b-e86e-c10f-8ea440891a77",
+   "name": "EL ORIENTAL",
+   "mmsi": "775146000",
+   "flag": "VEN",
+   "type": "other_non_fishing",
+   "start": "2026-11-26T12:07:20.000Z",
+   "end": "2026-11-27T18:15:25.000Z",
+   "hours": 30.134722222222223,
+   "confidence": "3",
+   "port": "PUERTO CABELLO",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.5162,
+   "lon": -68.0503,
+   "area": "El Palito / Puerto Cabello"
+  },
+  {
+   "vessel_id": "a549f1940-0eb3-3c29-ac91-3bc37aa78732",
+   "name": "CARNIVAL HORIZON",
+   "mmsi": "370039000",
+   "flag": "PAN",
+   "type": "cargo",
+   "start": "2026-11-26T11:59:58.000Z",
+   "end": "2026-11-26T22:21:51.000Z",
+   "hours": 10.364722222222222,
+   "confidence": "4",
+   "port": "WILLEMSTAD",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.1047,
+   "lon": -68.9434,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "88f9ef4f5-571e-1734-a992-e93b55d94615",
+   "name": "KTK NC 6-L",
+   "mmsi": "306935960",
+   "flag": "BES",
+   "type": "other_non_fishing",
+   "start": "2026-11-26T11:59:25.000Z",
+   "end": "2026-11-27T09:17:52.000Z",
+   "hours": 21.3075,
+   "confidence": "4",
+   "port": "WILLEMSTAD",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.1047,
+   "lon": -68.9434,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "fc556a380-023d-92d7-c1dc-0a8fc75def2e",
+   "name": "CARIBBEAN VOYAGER",
+   "mmsi": "311000864",
+   "flag": "BHS",
+   "type": "other_non_fishing",
+   "start": "2026-11-26T11:53:06.000Z",
+   "end": "2026-11-27T12:24:55.000Z",
+   "hours": 24.530277777777776,
+   "confidence": "3",
+   "port": "PUERTO MIRANDA",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.7568,
+   "lon": -71.5701,
+   "area": "Lake Maracaibo / Bajo Grande"
+  },
+  {
+   "vessel_id": "ffa44466c-cb31-1fd4-d6a2-d9b1cccfd9b3",
+   "name": "SABANETA",
+   "mmsi": "376032000",
+   "flag": "VCT",
+   "type": "other_non_fishing",
+   "start": "2026-11-26T11:24:46.000Z",
+   "end": "2026-11-27T18:39:03.000Z",
+   "hours": 31.238055555555555,
+   "confidence": "3",
+   "port": "BAJO GRANDE",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.5091,
+   "lon": -71.6094,
+   "area": "Lake Maracaibo / Bajo Grande"
+  },
+  {
+   "vessel_id": "e9943ea91-1d73-23fe-bfd4-5113e95d79c2",
+   "name": "MORNING CONCERT",
+   "mmsi": "441866000",
+   "flag": "KOR",
+   "type": "cargo",
+   "start": "2026-11-26T10:46:57.000Z",
+   "end": "2026-11-26T18:37:45.000Z",
+   "hours": 7.846666666666667,
+   "confidence": "4",
+   "port": "ORANJESTAD",
+   "port_flag": "ABW",
+   "at_dock": true,
+   "lat": 12.5092,
+   "lon": -70.0337,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "70667b3c4-4ac9-27f1-6e59-97757684cfd1",
+   "name": "PRUDENT WARRIOR",
+   "mmsi": "241485000",
+   "flag": "GRC",
+   "type": "other_non_fishing",
+   "start": "2026-11-26T10:42:13.000Z",
+   "end": "2026-11-27T14:59:21.000Z",
+   "hours": 28.285555555555554,
+   "confidence": "3",
+   "port": "JOSE",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.2073,
+   "lon": -64.7959,
+   "area": "Jose / Puerto La Cruz"
+  },
+  {
+   "vessel_id": "57df44c67-7622-bc32-104d-aef138431378",
+   "name": "CAQUETIO I",
+   "mmsi": "775136000",
+   "flag": "VEN",
+   "type": "cargo",
+   "start": "2026-11-26T10:29:39.000Z",
+   "end": "2026-11-26T22:01:30.000Z",
+   "hours": 11.530833333333334,
+   "confidence": "4",
+   "port": "GUANTA",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.2754,
+   "lon": -64.5709,
+   "area": "Jose / Puerto La Cruz"
+  },
+  {
+   "vessel_id": "4da1cf2ee-e2b4-f836-531b-832d30ab6e08",
+   "name": "MIGUELANGEL",
+   "mmsi": "775993287",
+   "flag": "VEN",
+   "type": "other_non_fishing",
+   "start": "2026-11-26T09:44:34.000Z",
+   "end": "2026-11-27T10:36:44.000Z",
+   "hours": 24.869444444444444,
+   "confidence": "3",
+   "port": "ORANJESTAD",
+   "port_flag": "ABW",
+   "at_dock": true,
+   "lat": 12.498,
+   "lon": -70.0173,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "afab80c33-326b-e86e-c10f-8ea440891a77",
+   "name": "EL ORIENTAL",
+   "mmsi": "775146000",
+   "flag": "VEN",
+   "type": "other_non_fishing",
+   "start": "2026-11-26T08:02:50.000Z",
+   "end": "2026-11-26T12:02:19.000Z",
+   "hours": 3.991388888888889,
+   "confidence": "4",
+   "port": "EL PALITO",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.4939,
+   "lon": -68.1219,
+   "area": "El Palito / Puerto Cabello"
+  },
+  {
+   "vessel_id": "d7fc3ceb2-2179-7e5b-f83b-3b3b669d4573",
+   "name": "MACUTO",
+   "mmsi": "775994660",
+   "flag": "VEN",
+   "type": "other_non_fishing",
+   "start": "2026-11-26T07:56:19.000Z",
+   "end": "2026-11-26T12:50:35.000Z",
+   "hours": 4.9044444444444455,
+   "confidence": "4",
+   "port": "EL PALITO",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.4939,
+   "lon": -68.1219,
+   "area": "El Palito / Puerto Cabello"
+  },
+  {
+   "vessel_id": "65303d688-8ca0-626c-f7cd-ee3f6f5e05be",
+   "name": "PIRITU",
+   "mmsi": "775994720",
+   "flag": "VEN",
+   "type": "other_non_fishing",
+   "start": "2026-11-26T07:52:42.000Z",
+   "end": "2026-11-26T12:48:24.000Z",
+   "hours": 4.928333333333334,
+   "confidence": "4",
+   "port": "EL PALITO",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.4939,
+   "lon": -68.1219,
+   "area": "El Palito / Puerto Cabello"
+  },
+  {
+   "vessel_id": "bc89fa57d-d04d-5ad9-3b18-4cd2a5aaab8c",
+   "name": "MELINA",
+   "mmsi": "775320000",
+   "flag": "VEN",
+   "type": "cargo",
+   "start": "2026-11-26T07:51:45.000Z",
+   "end": "2026-11-27T02:36:40.000Z",
+   "hours": 18.74861111111111,
+   "confidence": "4",
+   "port": "GUANTA",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.2754,
+   "lon": -64.5709,
+   "area": "Jose / Puerto La Cruz"
+  },
+  {
+   "vessel_id": "24930b8f1-1db2-7f76-275a-d8d48df68ef5",
+   "name": "FILIPPA",
+   "mmsi": "775088000",
+   "flag": "VEN",
+   "type": "other_non_fishing",
+   "start": "2026-11-26T05:30:23.000Z",
+   "end": "2026-11-26T19:49:41.000Z",
+   "hours": 14.321666666666667,
+   "confidence": "3",
+   "port": "PUNTA CARDON",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 11.6453,
+   "lon": -70.2791,
+   "area": "Paraguana: Amuay / Cardon"
+  },
+  {
+   "vessel_id": "20d863cf9-9d27-ec9e-57e1-9e3ba20d2491",
+   "name": "DON ANDRES I",
+   "mmsi": "353252000",
+   "flag": "PAN",
+   "type": "cargo",
+   "start": "2026-11-26T03:35:49.000Z",
+   "end": "2026-11-26T16:01:55.000Z",
+   "hours": 12.435,
+   "confidence": "4",
+   "port": "WILLEMSTAD",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.1088,
+   "lon": -68.9222,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "08f88cc59-93d8-8364-fe8d-f39ebff765ce",
+   "name": "WHITE TIP IV",
+   "mmsi": "306001050",
+   "flag": "BES",
+   "type": "other_non_fishing",
+   "start": "2026-11-26T03:30:05.000Z",
+   "end": "2026-11-27T01:10:08.000Z",
+   "hours": 21.6675,
+   "confidence": "4",
+   "port": "ORANJESTAD",
+   "port_flag": "ABW",
+   "at_dock": true,
+   "lat": 12.498,
+   "lon": -70.0173,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "a2a4bd328-8a57-abf3-299e-4bd51e3eb5b7",
+   "name": "WHITE TIP II",
+   "mmsi": "306099000",
+   "flag": "BES",
+   "type": "other_non_fishing",
+   "start": "2026-11-26T02:34:25.000Z",
+   "end": "2026-11-27T11:41:45.000Z",
+   "hours": 33.12222222222222,
+   "confidence": "4",
+   "port": "WILLEMSTAD",
+   "port_flag": "CUW",
+   "at_dock": true,
+   "lat": 12.1047,
+   "lon": -68.9434,
+   "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "6b3968905-5dcd-b768-c128-58d107ab0c47",
+   "name": "FRONT CHALLENGER",
+   "mmsi": "538007002",
+   "flag": "MHL",
+   "type": "other_non_fishing",
+   "start": "2026-11-26T01:11:33.000Z",
+   "end": "2026-11-26T22:23:47.000Z",
+   "hours": 21.20388888888889,
+   "confidence": "3",
+   "port": "VE JOT",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.1898,
+   "lon": -64.8322,
+   "area": "Jose / Puerto La Cruz"
+  },
+  {
+   "vessel_id": "469849e17-7dd0-8fcc-e0c3-6960bbb3c8fb",
+   "name": "EL VICTORIOSO",
+   "mmsi": "357763000",
+   "flag": "PAN",
+   "type": "cargo",
+   "start": "2026-11-26T00:52:39.000Z",
+   "end": "2026-11-26T04:24:38.000Z",
+   "hours": 3.5330555555555554,
+   "confidence": "4",
+   "port": "GUANTA",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.2754,
+   "lon": -64.5709,
+   "area": "Jose / Puerto La Cruz"
+  },
   {
    "vessel_id": "db2c5c549-963d-f064-554f-66693c79fb2b",
    "name": "MANTA",
@@ -10,15 +1523,32 @@
    "flag": "BES",
    "type": "other_non_fishing",
    "start": "2026-11-25T22:57:27.000Z",
-   "end": "2026-11-25T23:17:07.000Z",
-   "hours": 0.3277777777777778,
-   "confidence": "3",
+   "end": "2026-11-26T13:26:52.000Z",
+   "hours": 14.490277777777777,
+   "confidence": "4",
    "port": "WILLEMSTAD",
    "port_flag": "CUW",
    "at_dock": true,
    "lat": 12.1047,
    "lon": -68.9434,
    "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "f4ef2d9de-ec4c-7396-6f12-2ffdbc9a1dc1",
+   "name": "TUG ALPES",
+   "mmsi": "352006534",
+   "flag": "PAN",
+   "type": "other_non_fishing",
+   "start": "2026-11-25T22:52:19.000Z",
+   "end": "2026-11-26T19:56:56.000Z",
+   "hours": 21.076944444444443,
+   "confidence": "4",
+   "port": "PUERTO MIRANDA",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.7632,
+   "lon": -71.5795,
+   "area": "Lake Maracaibo / Bajo Grande"
   },
   {
    "vessel_id": "86daebe56-635a-cdfa-dd8e-9728cbd8599c",
@@ -53,6 +1583,23 @@
    "lat": 12.1476,
    "lon": -68.2776,
    "area": "Aruba / Curacao / Bonaire"
+  },
+  {
+   "vessel_id": "100ac2e89-9dbe-3d40-e50f-5fb8f575836d",
+   "name": "LA GRECIA",
+   "mmsi": "775990743",
+   "flag": "VEN",
+   "type": "insufficient_data",
+   "start": "2026-11-25T21:20:59.000Z",
+   "end": "2026-11-26T01:26:59.000Z",
+   "hours": 4.1,
+   "confidence": "3",
+   "port": "PTO LA CRUZ",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.2225,
+   "lon": -64.665,
+   "area": "Jose / Puerto La Cruz"
   },
   {
    "vessel_id": "db2c5c549-963d-f064-554f-66693c79fb2b",
@@ -129,9 +1676,9 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-11-25T17:54:24.000Z",
-   "end": "2026-11-25T18:37:31.000Z",
-   "hours": 0.7186111111111111,
-   "confidence": "3",
+   "end": "2026-11-26T16:15:44.000Z",
+   "hours": 22.355555555555554,
+   "confidence": "4",
    "port": "PUERTO CABELLO",
    "port_flag": "VEN",
    "at_dock": false,
@@ -146,9 +1693,9 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-11-25T17:46:31.000Z",
-   "end": "2026-11-25T22:07:32.000Z",
-   "hours": 4.3502777777777775,
-   "confidence": "3",
+   "end": "2026-11-27T07:03:37.000Z",
+   "hours": 37.285,
+   "confidence": "4",
    "port": "BAJO GRANDE",
    "port_flag": "VEN",
    "at_dock": false,
@@ -163,9 +1710,9 @@
    "flag": "VCT",
    "type": "other_non_fishing",
    "start": "2026-11-25T16:54:15.000Z",
-   "end": "2026-11-25T23:05:36.000Z",
-   "hours": 6.189166666666667,
-   "confidence": "3",
+   "end": "2026-11-27T18:36:31.000Z",
+   "hours": 49.70444444444445,
+   "confidence": "4",
    "port": "LA SALINA",
    "port_flag": "VEN",
    "at_dock": false,
@@ -180,9 +1727,9 @@
    "flag": "VCT",
    "type": "other_non_fishing",
    "start": "2026-11-25T16:18:25.000Z",
-   "end": "2026-11-25T22:18:47.000Z",
-   "hours": 6.006111111111111,
-   "confidence": "3",
+   "end": "2026-11-26T10:38:48.000Z",
+   "hours": 18.33972222222222,
+   "confidence": "4",
    "port": "LA SALINA",
    "port_flag": "VEN",
    "at_dock": false,
@@ -248,8 +1795,8 @@
    "flag": "ATG",
    "type": "cargo",
    "start": "2026-11-25T14:42:43.000Z",
-   "end": "2026-11-25T22:48:34.000Z",
-   "hours": 8.0975,
+   "end": "2026-11-26T01:52:53.000Z",
+   "hours": 11.169444444444444,
    "confidence": "3",
    "port": "PUERTO CABELLO",
    "port_flag": "VEN",
@@ -265,9 +1812,9 @@
    "flag": "PRT",
    "type": "cargo",
    "start": "2026-11-25T14:00:37.000Z",
-   "end": "2026-11-25T15:09:49.000Z",
-   "hours": 1.1533333333333333,
-   "confidence": "3",
+   "end": "2026-11-26T02:07:47.000Z",
+   "hours": 12.119444444444444,
+   "confidence": "4",
    "port": "BES-5",
    "port_flag": "BES",
    "at_dock": true,
@@ -299,9 +1846,9 @@
    "flag": "PAN",
    "type": "cargo",
    "start": "2026-11-25T11:46:13.000Z",
-   "end": "2026-11-25T12:13:44.000Z",
-   "hours": 0.45861111111111114,
-   "confidence": "3",
+   "end": "2026-11-26T01:09:48.000Z",
+   "hours": 13.393055555555556,
+   "confidence": "4",
    "port": "KRALENDIJK",
    "port_flag": "BES",
    "at_dock": true,
@@ -333,8 +1880,8 @@
    "flag": "PAN",
    "type": "bunker",
    "start": "2026-11-25T10:35:16.000Z",
-   "end": "2026-11-25T12:09:25.000Z",
-   "hours": 1.5691666666666666,
+   "end": "2026-11-26T20:58:19.000Z",
+   "hours": 34.384166666666665,
    "confidence": "3",
    "port": "PUNTA CARDON",
    "port_flag": "VEN",
@@ -350,8 +1897,8 @@
    "flag": "PAN",
    "type": "cargo",
    "start": "2026-11-25T10:11:34.000Z",
-   "end": "2026-11-25T17:05:40.000Z",
-   "hours": 6.9016666666666655,
+   "end": "2026-11-27T17:18:19.000Z",
+   "hours": 55.1125,
    "confidence": "3",
    "port": "PUERTO CABELLO",
    "port_flag": "VEN",
@@ -367,9 +1914,9 @@
    "flag": "CYP",
    "type": "cargo",
    "start": "2026-11-25T10:10:15.000Z",
-   "end": "2026-11-25T10:58:12.000Z",
-   "hours": 0.7991666666666667,
-   "confidence": "3",
+   "end": "2026-11-26T23:02:53.000Z",
+   "hours": 36.87722222222222,
+   "confidence": "4",
    "port": "WILLEMSTAD",
    "port_flag": "CUW",
    "at_dock": true,
@@ -435,9 +1982,9 @@
    "flag": "VEN",
    "type": "cargo",
    "start": "2026-11-25T07:12:54.000Z",
-   "end": "2026-11-25T07:57:44.000Z",
-   "hours": 0.7472222222222222,
-   "confidence": "3",
+   "end": "2026-11-26T03:29:13.000Z",
+   "hours": 20.271944444444443,
+   "confidence": "4",
    "port": "GUANTA",
    "port_flag": "VEN",
    "at_dock": false,
@@ -480,15 +2027,32 @@
    "area": "Aruba / Curacao / Bonaire"
   },
   {
+   "vessel_id": "fc3a3fd36-6a3b-1383-84c1-94076000f301",
+   "name": "GAMBERINO",
+   "mmsi": "775993854",
+   "flag": "VEN",
+   "type": "insufficient_data",
+   "start": "2026-11-25T06:33:38.000Z",
+   "end": "2026-11-26T19:08:37.000Z",
+   "hours": 36.58305555555555,
+   "confidence": "3",
+   "port": "PUERTO LA CRUZ",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.2782,
+   "lon": -64.7248,
+   "area": "Jose / Puerto La Cruz"
+  },
+  {
    "vessel_id": "636b5136c-cdd2-5ed1-2662-1b1b2cb18d49",
    "name": "SCOT FRANKFURT",
    "mmsi": "249083000",
    "flag": "MLT",
    "type": "other_non_fishing",
    "start": "2026-11-25T04:47:11.000Z",
-   "end": "2026-11-25T05:46:46.000Z",
-   "hours": 0.9930555555555556,
-   "confidence": "3",
+   "end": "2026-11-27T17:07:56.000Z",
+   "hours": 60.34583333333333,
+   "confidence": "4",
    "port": "WILLEMSTAD",
    "port_flag": "CUW",
    "at_dock": true,
@@ -520,9 +2084,9 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-11-25T03:41:03.000Z",
-   "end": "2026-11-25T04:11:11.000Z",
-   "hours": 0.5022222222222222,
-   "confidence": "3",
+   "end": "2026-11-26T07:51:48.000Z",
+   "hours": 28.179166666666667,
+   "confidence": "4",
    "port": "PUERTO CABELLO",
    "port_flag": "VEN",
    "at_dock": false,
@@ -554,9 +2118,9 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-11-25T03:33:15.000Z",
-   "end": "2026-11-25T11:43:31.000Z",
-   "hours": 8.171111111111111,
-   "confidence": "3",
+   "end": "2026-11-27T02:58:31.000Z",
+   "hours": 47.42111111111111,
+   "confidence": "4",
    "port": "AMUAY",
    "port_flag": "VEN",
    "at_dock": false,
@@ -588,9 +2152,9 @@
    "flag": "PAN",
    "type": "cargo",
    "start": "2026-11-25T00:58:45.000Z",
-   "end": "2026-11-25T02:31:26.000Z",
-   "hours": 1.5447222222222223,
-   "confidence": "3",
+   "end": "2026-11-26T13:18:21.000Z",
+   "hours": 36.32666666666667,
+   "confidence": "4",
    "port": "EL PALITO",
    "port_flag": "VEN",
    "at_dock": false,
@@ -656,9 +2220,9 @@
    "flag": "BES",
    "type": "other_non_fishing",
    "start": "2026-11-24T23:04:10.000Z",
-   "end": "2026-11-25T22:30:03.000Z",
-   "hours": 23.43138888888889,
-   "confidence": "3",
+   "end": "2026-11-26T01:39:11.000Z",
+   "hours": 26.58361111111111,
+   "confidence": "4",
    "port": "CARACAS BAY",
    "port_flag": "CUW",
    "at_dock": true,
@@ -673,8 +2237,8 @@
    "flag": "LBR",
    "type": "other_non_fishing",
    "start": "2026-11-24T22:56:24.000Z",
-   "end": "2026-11-25T22:31:02.000Z",
-   "hours": 23.577222222222222,
+   "end": "2026-11-27T19:59:08.000Z",
+   "hours": 69.04555555555555,
    "confidence": "3",
    "port": "JOSE VENEZUELA",
    "port_flag": "VEN",
@@ -724,8 +2288,8 @@
    "flag": "VEN",
    "type": "insufficient_data",
    "start": "2026-11-24T21:36:46.000Z",
-   "end": "2026-11-25T12:08:52.000Z",
-   "hours": 14.535,
+   "end": "2026-11-27T00:53:37.000Z",
+   "hours": 51.280833333333334,
    "confidence": "3",
    "port": "PUERTO CABELLO",
    "port_flag": "VEN",
@@ -809,8 +2373,8 @@
    "flag": "MLT",
    "type": "other_non_fishing",
    "start": "2026-11-24T20:55:49.000Z",
-   "end": "2026-11-24T21:47:26.000Z",
-   "hours": 0.8602777777777778,
+   "end": "2026-11-27T00:15:07.000Z",
+   "hours": 51.321666666666665,
    "confidence": "3",
    "port": "PUERTO CABELLO",
    "port_flag": "VEN",
@@ -1047,9 +2611,9 @@
    "flag": "CHN",
    "type": "cargo",
    "start": "2026-11-24T14:00:41.000Z",
-   "end": "2026-11-24T15:22:21.000Z",
-   "hours": 1.3611111111111112,
-   "confidence": "3",
+   "end": "2026-11-27T17:46:58.000Z",
+   "hours": 75.7713888888889,
+   "confidence": "4",
    "port": "CARACAS BAY",
    "port_flag": "CUW",
    "at_dock": true,
@@ -1115,9 +2679,9 @@
    "flag": "BES",
    "type": "other_non_fishing",
    "start": "2026-11-24T10:57:38.000Z",
-   "end": "2026-11-25T11:32:39.000Z",
-   "hours": 24.58361111111111,
-   "confidence": "3",
+   "end": "2026-11-26T18:51:33.000Z",
+   "hours": 55.89861111111111,
+   "confidence": "4",
    "port": "KRALENDIJK",
    "port_flag": "BES",
    "at_dock": true,
@@ -1200,8 +2764,8 @@
    "flag": "VEN",
    "type": "cargo",
    "start": "2026-11-24T07:51:26.000Z",
-   "end": "2026-11-25T22:58:51.000Z",
-   "hours": 39.12361111111111,
+   "end": "2026-11-27T21:51:11.000Z",
+   "hours": 85.99583333333334,
    "confidence": "3",
    "port": "ORANJESTAD",
    "port_flag": "ABW",
@@ -1234,9 +2798,9 @@
    "flag": "NLD",
    "type": "cargo",
    "start": "2026-11-24T07:25:45.000Z",
-   "end": "2026-11-24T23:35:56.000Z",
-   "hours": 16.169722222222223,
-   "confidence": "3",
+   "end": "2026-11-27T22:59:58.000Z",
+   "hours": 87.57027777777778,
+   "confidence": "4",
    "port": "WILLEMSTAD",
    "port_flag": "CUW",
    "at_dock": true,
@@ -1251,9 +2815,9 @@
    "flag": "PAN",
    "type": "cargo",
    "start": "2026-11-24T07:06:57.000Z",
-   "end": "2026-11-24T07:45:52.000Z",
-   "hours": 0.6486111111111111,
-   "confidence": "3",
+   "end": "2026-11-26T13:37:00.000Z",
+   "hours": 54.50083333333333,
+   "confidence": "4",
    "port": "WILLEMSTAD",
    "port_flag": "CUW",
    "at_dock": true,
@@ -1336,9 +2900,9 @@
    "flag": "PAN",
    "type": "cargo",
    "start": "2026-11-24T03:38:42.000Z",
-   "end": "2026-11-25T23:16:07.000Z",
-   "hours": 43.62361111111111,
-   "confidence": "3",
+   "end": "2026-11-26T20:19:47.000Z",
+   "hours": 64.68472222222222,
+   "confidence": "4",
    "port": "WILLEMSTAD",
    "port_flag": "CUW",
    "at_dock": true,
@@ -1353,8 +2917,8 @@
    "flag": "GUY",
    "type": "other_non_fishing",
    "start": "2026-11-24T02:35:25.000Z",
-   "end": "2026-11-25T21:55:07.000Z",
-   "hours": 43.32833333333333,
+   "end": "2026-11-27T23:53:02.000Z",
+   "hours": 93.2936111111111,
    "confidence": "3",
    "port": "PUNTA CARDON",
    "port_flag": "VEN",
@@ -1370,9 +2934,9 @@
    "flag": "MHL",
    "type": "other_non_fishing",
    "start": "2026-11-24T02:09:59.000Z",
-   "end": "2026-11-24T21:16:47.000Z",
-   "hours": 19.113333333333333,
-   "confidence": "3",
+   "end": "2026-11-27T04:25:00.000Z",
+   "hours": 74.25027777777778,
+   "confidence": "4",
    "port": "AMUAY",
    "port_flag": "VEN",
    "at_dock": false,
@@ -1506,9 +3070,9 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-11-23T21:21:52.000Z",
-   "end": "2026-11-24T18:28:02.000Z",
-   "hours": 21.102777777777778,
-   "confidence": "3",
+   "end": "2026-11-27T20:56:02.000Z",
+   "hours": 95.56944444444444,
+   "confidence": "4",
    "port": "AMUAY",
    "port_flag": "VEN",
    "at_dock": false,
@@ -1591,8 +3155,8 @@
    "flag": "PAN",
    "type": "other_non_fishing",
    "start": "2026-11-23T16:41:15.000Z",
-   "end": "2026-11-25T16:26:45.000Z",
-   "hours": 47.75833333333333,
+   "end": "2026-11-27T17:21:35.000Z",
+   "hours": 96.67222222222222,
    "confidence": "3",
    "port": "AMUAY",
    "port_flag": "VEN",
@@ -1608,8 +3172,8 @@
    "flag": "MHL",
    "type": "other_non_fishing",
    "start": "2026-11-23T16:32:43.000Z",
-   "end": "2026-11-25T14:41:36.000Z",
-   "hours": 46.14805555555556,
+   "end": "2026-11-26T18:47:38.000Z",
+   "hours": 74.24861111111112,
    "confidence": "3",
    "port": "PUERTO MIRANDA",
    "port_flag": "VEN",
@@ -1625,8 +3189,8 @@
    "flag": "BES",
    "type": "other_non_fishing",
    "start": "2026-11-23T16:03:50.000Z",
-   "end": "2026-11-25T23:56:10.000Z",
-   "hours": 55.87222222222222,
+   "end": "2026-11-27T23:57:17.000Z",
+   "hours": 103.89083333333333,
    "confidence": "3",
    "port": "WILLEMSTAD",
    "port_flag": "CUW",
@@ -1761,9 +3325,9 @@
    "flag": "SOM",
    "type": "inactive",
    "start": "2026-11-23T14:54:00.000Z",
-   "end": "2026-11-23T16:33:30.000Z",
-   "hours": 1.6583333333333334,
-   "confidence": "3",
+   "end": "2026-11-26T19:08:04.000Z",
+   "hours": 76.23444444444445,
+   "confidence": "4",
    "port": "PUERTO MIRANDA",
    "port_flag": "VEN",
    "at_dock": false,
@@ -1829,8 +3393,8 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-11-23T13:46:02.000Z",
-   "end": "2026-11-23T13:46:02.000Z",
-   "hours": 0,
+   "end": "2026-11-26T17:16:16.000Z",
+   "hours": 75.5038888888889,
    "confidence": "3",
    "port": "ARUBA",
    "port_flag": "ABW",
@@ -1965,9 +3529,9 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-11-23T10:38:59.000Z",
-   "end": "2026-11-25T22:24:07.000Z",
-   "hours": 59.75222222222222,
-   "confidence": "3",
+   "end": "2026-11-27T17:02:35.000Z",
+   "hours": 102.39333333333333,
+   "confidence": "4",
    "port": "WILLEMSTAD",
    "port_flag": "CUW",
    "at_dock": true,
@@ -2067,9 +3631,9 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-11-23T09:22:36.000Z",
-   "end": "2026-11-25T22:52:01.000Z",
-   "hours": 61.49027777777778,
-   "confidence": "3",
+   "end": "2026-11-26T07:48:42.000Z",
+   "hours": 70.435,
+   "confidence": "4",
    "port": "PUERTO CABELLO",
    "port_flag": "VEN",
    "at_dock": false,
@@ -2254,8 +3818,8 @@
    "flag": "VEN",
    "type": "insufficient_data",
    "start": "2026-11-22T22:53:06.000Z",
-   "end": "2026-11-23T02:59:36.000Z",
-   "hours": 4.108333333333333,
+   "end": "2026-11-27T18:34:41.000Z",
+   "hours": 115.69305555555556,
    "confidence": "3",
    "port": "PUERTO LA CRUZ",
    "port_flag": "VEN",
@@ -2356,9 +3920,9 @@
    "flag": "VEN",
    "type": "insufficient_data",
    "start": "2026-11-22T21:31:56.000Z",
-   "end": "2026-11-23T02:40:57.000Z",
-   "hours": 5.150277777777778,
-   "confidence": "3",
+   "end": "2026-11-27T12:03:02.000Z",
+   "hours": 110.51833333333333,
+   "confidence": "4",
    "port": "PUERTO LA CRUZ",
    "port_flag": "VEN",
    "at_dock": true,
@@ -2424,8 +3988,8 @@
    "flag": "PAN",
    "type": "other_non_fishing",
    "start": "2026-11-22T19:14:05.000Z",
-   "end": "2026-11-25T14:46:15.000Z",
-   "hours": 67.53611111111111,
+   "end": "2026-11-27T22:50:25.000Z",
+   "hours": 123.60555555555555,
    "confidence": "3",
    "port": "GUANTA",
    "port_flag": "VEN",
@@ -2441,8 +4005,8 @@
    "flag": "VCT",
    "type": "other_non_fishing",
    "start": "2026-11-22T19:05:06.000Z",
-   "end": "2026-11-25T13:15:06.000Z",
-   "hours": 66.16666666666667,
+   "end": "2026-11-27T22:33:48.000Z",
+   "hours": 123.47833333333334,
    "confidence": "3",
    "port": "GUANTA",
    "port_flag": "VEN",
@@ -2543,9 +4107,9 @@
    "flag": "BRB",
    "type": "other_non_fishing",
    "start": "2026-11-22T18:09:05.000Z",
-   "end": "2026-11-22T19:37:03.000Z",
-   "hours": 1.4661111111111111,
-   "confidence": "3",
+   "end": "2026-11-26T02:03:26.000Z",
+   "hours": 79.90583333333333,
+   "confidence": "4",
    "port": "AMUAY",
    "port_flag": "VEN",
    "at_dock": false,
@@ -2713,9 +4277,9 @@
    "flag": "PRT",
    "type": "cargo",
    "start": "2026-11-22T10:33:34.000Z",
-   "end": "2026-11-25T21:13:35.000Z",
-   "hours": 82.66694444444444,
-   "confidence": "3",
+   "end": "2026-11-27T15:50:37.000Z",
+   "hours": 125.28416666666666,
+   "confidence": "4",
    "port": "ARUBA",
    "port_flag": "ABW",
    "at_dock": false,
@@ -2815,8 +4379,8 @@
    "flag": "PAN",
    "type": "other_non_fishing",
    "start": "2026-11-22T06:21:27.000Z",
-   "end": "2026-11-22T23:23:06.000Z",
-   "hours": 17.0275,
+   "end": "2026-11-26T12:40:25.000Z",
+   "hours": 102.31611111111111,
    "confidence": "3",
    "port": "JOSE VENEZUELA",
    "port_flag": "VEN",
@@ -3070,9 +4634,9 @@
    "flag": "SGP",
    "type": "insufficient_data",
    "start": "2026-11-21T17:50:02.000Z",
-   "end": "2026-11-25T19:39:24.000Z",
-   "hours": 97.82277777777777,
-   "confidence": "3",
+   "end": "2026-11-26T20:55:14.000Z",
+   "hours": 123.08666666666667,
+   "confidence": "4",
    "port": "JOSE VENEZUELA",
    "port_flag": "VEN",
    "at_dock": false,
@@ -3240,8 +4804,8 @@
    "flag": "PAN",
    "type": "other_non_fishing",
    "start": "2026-11-21T13:33:45.000Z",
-   "end": "2026-11-25T17:37:34.000Z",
-   "hours": 100.06361111111111,
+   "end": "2026-11-27T18:11:46.000Z",
+   "hours": 148.63361111111112,
    "confidence": "3",
    "port": "AMUAY",
    "port_flag": "VEN",
@@ -3257,9 +4821,9 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-11-21T13:01:03.000Z",
-   "end": "2026-11-25T21:30:04.000Z",
-   "hours": 104.48361111111112,
-   "confidence": "3",
+   "end": "2026-11-26T22:33:18.000Z",
+   "hours": 129.5375,
+   "confidence": "4",
    "port": "MARACAIBO",
    "port_flag": "VEN",
    "at_dock": false,
@@ -3274,9 +4838,9 @@
    "flag": "MHL",
    "type": "other_non_fishing",
    "start": "2026-11-21T12:11:00.000Z",
-   "end": "2026-11-21T23:10:27.000Z",
-   "hours": 10.990833333333333,
-   "confidence": "3",
+   "end": "2026-11-27T21:29:35.000Z",
+   "hours": 153.30972222222223,
+   "confidence": "4",
    "port": "PUERTO LA CRUZ",
    "port_flag": "VEN",
    "at_dock": false,
@@ -3342,9 +4906,9 @@
    "flag": "PAN",
    "type": "cargo",
    "start": "2026-11-21T10:47:30.000Z",
-   "end": "2026-11-21T11:35:56.000Z",
-   "hours": 0.8072222222222222,
-   "confidence": "3",
+   "end": "2026-11-26T15:37:37.000Z",
+   "hours": 124.83527777777778,
+   "confidence": "4",
    "port": "FUIK BAAI",
    "port_flag": "CUW",
    "at_dock": true,
@@ -3461,9 +5025,9 @@
    "flag": "PAN",
    "type": "other_non_fishing",
    "start": "2026-11-21T01:00:45.000Z",
-   "end": "2026-11-23T10:25:17.000Z",
-   "hours": 57.40888888888889,
-   "confidence": "3",
+   "end": "2026-11-26T05:38:04.000Z",
+   "hours": 124.62194444444444,
+   "confidence": "4",
    "port": "AMUAY",
    "port_flag": "VEN",
    "at_dock": false,
@@ -3784,8 +5348,8 @@
    "flag": "TZA",
    "type": "other_non_fishing",
    "start": "2026-11-20T16:40:11.000Z",
-   "end": "2026-11-23T13:44:58.000Z",
-   "hours": 69.07972222222222,
+   "end": "2026-11-27T19:28:50.000Z",
+   "hours": 170.81083333333333,
    "confidence": "3",
    "port": "LA SALINA",
    "port_flag": "VEN",
@@ -3988,9 +5552,9 @@
    "flag": "MLT",
    "type": "cargo",
    "start": "2026-11-20T12:41:36.000Z",
-   "end": "2026-11-20T15:27:24.000Z",
-   "hours": 2.7633333333333328,
-   "confidence": "3",
+   "end": "2026-11-27T04:52:41.000Z",
+   "hours": 160.18472222222223,
+   "confidence": "4",
    "port": "PUERTO CABELLO",
    "port_flag": "VEN",
    "at_dock": false,
@@ -4192,9 +5756,9 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-11-20T02:30:00.000Z",
-   "end": "2026-11-20T07:31:01.000Z",
-   "hours": 5.016944444444444,
-   "confidence": "3",
+   "end": "2026-11-27T15:14:23.000Z",
+   "hours": 180.7397222222222,
+   "confidence": "4",
    "port": "BAJO GRANDE",
    "port_flag": "VEN",
    "at_dock": false,
@@ -4277,8 +5841,8 @@
    "flag": "GMB",
    "type": "other_non_fishing",
    "start": "2026-11-20T00:54:57.000Z",
-   "end": "2026-11-24T14:31:15.000Z",
-   "hours": 109.605,
+   "end": "2026-11-27T20:38:57.000Z",
+   "hours": 187.73333333333332,
    "confidence": "3",
    "port": "PUNTA CARDON",
    "port_flag": "VEN",
@@ -4447,9 +6011,9 @@
    "flag": "PAN",
    "type": "other_non_fishing",
    "start": "2026-11-19T19:17:54.000Z",
-   "end": "2026-11-25T23:59:45.000Z",
-   "hours": 148.6975,
-   "confidence": "3",
+   "end": "2026-11-27T09:13:47.000Z",
+   "hours": 181.93138888888888,
+   "confidence": "4",
    "port": "WILLEMSTAD",
    "port_flag": "CUW",
    "at_dock": true,
@@ -4481,9 +6045,9 @@
    "flag": "MHL",
    "type": "inactive",
    "start": "2026-11-19T18:07:54.000Z",
-   "end": "2026-11-25T20:54:46.000Z",
-   "hours": 146.7811111111111,
-   "confidence": "3",
+   "end": "2026-11-27T04:48:52.000Z",
+   "hours": 178.68277777777777,
+   "confidence": "4",
    "port": "PUNTA CARDON",
    "port_flag": "VEN",
    "at_dock": false,
@@ -4532,9 +6096,9 @@
    "flag": "BES",
    "type": "other_non_fishing",
    "start": "2026-11-19T16:13:15.000Z",
-   "end": "2026-11-25T23:35:25.000Z",
-   "hours": 151.36944444444444,
-   "confidence": "3",
+   "end": "2026-11-27T20:39:59.000Z",
+   "hours": 196.44555555555556,
+   "confidence": "4",
    "port": "ARUBA",
    "port_flag": "ABW",
    "at_dock": true,
@@ -4583,8 +6147,8 @@
    "flag": "BES",
    "type": "other_non_fishing",
    "start": "2026-11-19T15:53:10.000Z",
-   "end": "2026-11-25T23:31:01.000Z",
-   "hours": 151.63083333333333,
+   "end": "2026-11-27T21:58:01.000Z",
+   "hours": 198.08083333333335,
    "confidence": "3",
    "port": "ARUBA",
    "port_flag": "ABW",
@@ -4719,8 +6283,8 @@
    "flag": "BES",
    "type": "inactive",
    "start": "2026-11-19T13:53:02.000Z",
-   "end": "2026-11-25T00:29:28.000Z",
-   "hours": 130.60722222222222,
+   "end": "2026-11-27T00:50:29.000Z",
+   "hours": 178.9575,
    "confidence": "3",
    "port": "KRALENDIJK",
    "port_flag": "BES",
@@ -4906,9 +6470,9 @@
    "flag": "VEN",
    "type": "cargo",
    "start": "2026-11-19T10:55:41.000Z",
-   "end": "2026-11-21T01:25:53.000Z",
-   "hours": 38.50333333333333,
-   "confidence": "3",
+   "end": "2026-11-27T22:14:31.000Z",
+   "hours": 203.3138888888889,
+   "confidence": "4",
    "port": "WILLEMSTAD",
    "port_flag": "CUW",
    "at_dock": true,
@@ -5110,8 +6674,8 @@
    "flag": "VEN",
    "type": "cargo",
    "start": "2026-11-19T03:23:20.000Z",
-   "end": "2026-11-23T10:37:39.000Z",
-   "hours": 103.23861111111111,
+   "end": "2026-11-27T22:08:08.000Z",
+   "hours": 210.74666666666667,
    "confidence": "3",
    "port": "GUANTA",
    "port_flag": "VEN",
@@ -5331,9 +6895,9 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-11-18T19:34:22.000Z",
-   "end": "2026-11-24T22:18:40.000Z",
-   "hours": 146.73833333333334,
-   "confidence": "3",
+   "end": "2026-11-26T16:16:30.000Z",
+   "hours": 188.70222222222222,
+   "confidence": "4",
    "port": "PUERTO CABELLO",
    "port_flag": "VEN",
    "at_dock": false,
@@ -5637,8 +7201,8 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-11-18T13:15:36.000Z",
-   "end": "2026-11-25T23:55:19.000Z",
-   "hours": 178.66194444444446,
+   "end": "2026-11-27T01:33:44.000Z",
+   "hours": 204.3022222222222,
    "confidence": "3",
    "port": "GUANTA",
    "port_flag": "VEN",
@@ -5790,8 +7354,8 @@
    "flag": "VEN",
    "type": "cargo",
    "start": "2026-11-18T06:32:11.000Z",
-   "end": "2026-11-25T15:24:41.000Z",
-   "hours": 176.875,
+   "end": "2026-11-27T17:17:26.000Z",
+   "hours": 226.75416666666666,
    "confidence": "3",
    "port": "GUANTA",
    "port_flag": "VEN",
@@ -5892,9 +7456,9 @@
    "flag": "PAN",
    "type": "bunker",
    "start": "2026-11-17T22:21:07.000Z",
-   "end": "2026-11-25T15:53:00.000Z",
-   "hours": 185.5313888888889,
-   "confidence": "3",
+   "end": "2026-11-26T02:53:46.000Z",
+   "hours": 196.54416666666665,
+   "confidence": "4",
    "port": "JOSE",
    "port_flag": "VEN",
    "at_dock": false,
@@ -6011,8 +7575,8 @@
    "flag": "BES",
    "type": "other_non_fishing",
    "start": "2026-11-17T20:28:25.000Z",
-   "end": "2026-11-22T19:10:25.000Z",
-   "hours": 118.7,
+   "end": "2026-11-27T17:46:37.000Z",
+   "hours": 237.30333333333334,
    "confidence": "3",
    "port": "PUERTO MIRANDA",
    "port_flag": "VEN",
@@ -6045,8 +7609,8 @@
    "flag": null,
    "type": "insufficient_data",
    "start": "2026-11-17T19:41:09.000Z",
-   "end": "2026-11-24T22:46:21.000Z",
-   "hours": 171.08666666666667,
+   "end": "2026-11-24T18:39:51.000Z",
+   "hours": 166.97833333333332,
    "confidence": "2",
    "port": "WILLEMSTAD",
    "port_flag": "CUW",
@@ -6759,8 +8323,8 @@
    "flag": "PAN",
    "type": "cargo",
    "start": "2026-11-16T18:29:16.000Z",
-   "end": "2026-11-25T23:46:11.000Z",
-   "hours": 221.28194444444443,
+   "end": "2026-11-27T23:50:54.000Z",
+   "hours": 269.36055555555555,
    "confidence": "3",
    "port": "AMUAY",
    "port_flag": "VEN",
@@ -7320,8 +8884,8 @@
    "flag": "PAN",
    "type": "other_non_fishing",
    "start": "2026-11-16T03:24:04.000Z",
-   "end": "2026-11-25T23:20:17.000Z",
-   "hours": 235.93694444444444,
+   "end": "2026-11-27T02:21:57.000Z",
+   "hours": 262.96472222222224,
    "confidence": "3",
    "port": "AMUAY",
    "port_flag": "VEN",
@@ -7813,8 +9377,8 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-11-14T23:17:26.000Z",
-   "end": "2026-11-23T04:06:10.000Z",
-   "hours": 196.81222222222223,
+   "end": "2026-11-26T10:17:30.000Z",
+   "hours": 275.00111111111113,
    "confidence": "3",
    "port": "AMUAY",
    "port_flag": "VEN",
@@ -7966,9 +9530,9 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-11-14T20:24:18.000Z",
-   "end": "2026-11-25T11:48:49.000Z",
-   "hours": 255.4086111111111,
-   "confidence": "3",
+   "end": "2026-11-26T07:57:30.000Z",
+   "hours": 275.55333333333334,
+   "confidence": "4",
    "port": "PUERTO CABELLO",
    "port_flag": "VEN",
    "at_dock": false,
@@ -8170,8 +9734,8 @@
    "flag": null,
    "type": "insufficient_data",
    "start": "2026-11-14T17:08:39.000Z",
-   "end": "2026-11-20T17:36:06.000Z",
-   "hours": 144.4575,
+   "end": "2026-11-20T13:24:39.000Z",
+   "hours": 140.26666666666668,
    "confidence": "2",
    "port": "WILLEMSTAD",
    "port_flag": "CUW",
@@ -8306,8 +9870,8 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-11-14T13:41:35.000Z",
-   "end": "2026-11-25T21:03:22.000Z",
-   "hours": 271.36305555555555,
+   "end": "2026-11-26T22:12:43.000Z",
+   "hours": 296.5188888888889,
    "confidence": "3",
    "port": "VE JOT",
    "port_flag": "VEN",
@@ -8442,8 +10006,8 @@
    "flag": "PAN",
    "type": "other_non_fishing",
    "start": "2026-11-14T11:27:34.000Z",
-   "end": "2026-11-25T20:27:43.000Z",
-   "hours": 273.0025,
+   "end": "2026-11-27T19:32:24.000Z",
+   "hours": 320.0805555555556,
    "confidence": "3",
    "port": "CUW-7",
    "port_flag": "CUW",
@@ -8459,8 +10023,8 @@
    "flag": "PAN",
    "type": "other_non_fishing",
    "start": "2026-11-14T11:11:05.000Z",
-   "end": "2026-11-25T23:54:54.000Z",
-   "hours": 276.73027777777776,
+   "end": "2026-11-27T20:25:34.000Z",
+   "hours": 321.2413888888889,
    "confidence": "3",
    "port": "AMUAY",
    "port_flag": "VEN",
@@ -8476,8 +10040,8 @@
    "flag": "PAN",
    "type": "cargo",
    "start": "2026-11-14T10:29:47.000Z",
-   "end": "2026-11-25T23:52:54.000Z",
-   "hours": 277.3852777777778,
+   "end": "2026-11-27T23:55:56.000Z",
+   "hours": 325.43583333333333,
    "confidence": "3",
    "port": "PUERTO LA CRUZ",
    "port_flag": "VEN",
@@ -8765,8 +10329,8 @@
    "flag": null,
    "type": "insufficient_data",
    "start": "2026-11-13T21:37:43.000Z",
-   "end": "2026-11-21T04:03:34.000Z",
-   "hours": 174.43083333333334,
+   "end": "2026-11-20T17:59:48.000Z",
+   "hours": 164.36805555555554,
    "confidence": "2",
    "port": "WILLEMSTAD",
    "port_flag": "CUW",
@@ -8782,8 +10346,8 @@
    "flag": null,
    "type": "insufficient_data",
    "start": "2026-11-13T21:26:00.000Z",
-   "end": "2026-11-20T17:17:05.000Z",
-   "hours": 163.8513888888889,
+   "end": "2026-11-20T13:07:27.000Z",
+   "hours": 159.69083333333333,
    "confidence": "2",
    "port": "WILLEMSTAD",
    "port_flag": "CUW",
@@ -8901,9 +10465,9 @@
    "flag": "BES",
    "type": "other_non_fishing",
    "start": "2026-11-13T19:32:04.000Z",
-   "end": "2026-11-25T23:48:37.000Z",
-   "hours": 292.2758333333333,
-   "confidence": "3",
+   "end": "2026-11-26T11:51:25.000Z",
+   "hours": 304.3225,
+   "confidence": "4",
    "port": "WILLEMSTAD",
    "port_flag": "CUW",
    "at_dock": true,
@@ -9173,9 +10737,9 @@
    "flag": "LBR",
    "type": "cargo",
    "start": "2026-11-13T08:33:27.000Z",
-   "end": "2026-11-22T15:02:57.000Z",
-   "hours": 222.49166666666667,
-   "confidence": "3",
+   "end": "2026-11-26T23:19:24.000Z",
+   "hours": 326.7658333333333,
+   "confidence": "4",
    "port": "PUERTO CABELLO",
    "port_flag": "VEN",
    "at_dock": false,
@@ -9428,8 +10992,8 @@
    "flag": "VCT",
    "type": "other_non_fishing",
    "start": "2026-11-12T19:21:41.000Z",
-   "end": "2026-11-25T22:08:37.000Z",
-   "hours": 314.78222222222223,
+   "end": "2026-11-27T21:34:09.000Z",
+   "hours": 362.2077777777778,
    "confidence": "3",
    "port": "BAJO GRANDE",
    "port_flag": "VEN",
@@ -9479,8 +11043,8 @@
    "flag": "VCT",
    "type": "other_non_fishing",
    "start": "2026-11-12T18:12:13.000Z",
-   "end": "2026-11-25T18:13:06.000Z",
-   "hours": 312.01472222222225,
+   "end": "2026-11-27T22:34:00.000Z",
+   "hours": 364.36305555555555,
    "confidence": "3",
    "port": "GUANTA",
    "port_flag": "VEN",
@@ -10601,8 +12165,8 @@
    "flag": "VEN",
    "type": "cargo",
    "start": "2026-11-10T20:58:48.000Z",
-   "end": "2026-11-25T19:24:55.000Z",
-   "hours": 358.4352777777778,
+   "end": "2026-11-26T21:20:39.000Z",
+   "hours": 384.3641666666667,
    "confidence": "3",
    "port": "MARACAIBO",
    "port_flag": "VEN",
@@ -10771,9 +12335,9 @@
    "flag": "VEN",
    "type": "insufficient_data",
    "start": "2026-11-10T14:32:36.000Z",
-   "end": "2026-11-25T17:11:00.000Z",
-   "hours": 362.64,
-   "confidence": "3",
+   "end": "2026-11-26T11:38:12.000Z",
+   "hours": 381.0933333333333,
+   "confidence": "4",
    "port": "PUERTO CABELLO",
    "port_flag": "VEN",
    "at_dock": true,
@@ -10788,8 +12352,8 @@
    "flag": "PAN",
    "type": "bunker",
    "start": "2026-11-10T14:21:26.000Z",
-   "end": "2026-11-25T21:09:14.000Z",
-   "hours": 366.7966666666667,
+   "end": "2026-11-27T18:19:23.000Z",
+   "hours": 411.9658333333333,
    "confidence": "3",
    "port": "PUNTA CARDON",
    "port_flag": "VEN",
@@ -11519,9 +13083,9 @@
    "flag": "PAN",
    "type": "other_non_fishing",
    "start": "2026-11-09T14:19:33.000Z",
-   "end": "2026-11-25T22:55:17.000Z",
-   "hours": 392.59555555555556,
-   "confidence": "3",
+   "end": "2026-11-27T00:21:02.000Z",
+   "hours": 418.02472222222224,
+   "confidence": "4",
    "port": "BAJO GRANDE",
    "port_flag": "VEN",
    "at_dock": false,
@@ -11859,8 +13423,8 @@
    "flag": "SLE",
    "type": "cargo",
    "start": "2026-11-09T08:29:23.000Z",
-   "end": "2026-11-25T22:41:45.000Z",
-   "hours": 398.2061111111111,
+   "end": "2026-11-27T23:58:15.000Z",
+   "hours": 447.4811111111111,
    "confidence": "3",
    "port": "PUERTO CABELLO",
    "port_flag": "VEN",
@@ -11961,8 +13525,8 @@
    "flag": "PAN",
    "type": "other_non_fishing",
    "start": "2026-11-08T22:32:03.000Z",
-   "end": "2026-11-25T19:11:05.000Z",
-   "hours": 404.65055555555557,
+   "end": "2026-11-27T11:39:42.000Z",
+   "hours": 445.1275,
    "confidence": "3",
    "port": "JOSE",
    "port_flag": "VEN",
@@ -12743,8 +14307,8 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-11-07T14:56:45.000Z",
-   "end": "2026-11-25T12:58:59.000Z",
-   "hours": 430.0372222222222,
+   "end": "2026-11-26T16:59:02.000Z",
+   "hours": 458.03805555555556,
    "confidence": "2",
    "port": "ARUBA",
    "port_flag": "ABW",
@@ -16194,8 +17758,8 @@
    "flag": "VEN",
    "type": "inactive",
    "start": "2026-11-02T21:04:51.000Z",
-   "end": "2026-11-24T19:03:19.000Z",
-   "hours": 525.9744444444444,
+   "end": "2026-11-27T17:00:19.000Z",
+   "hours": 595.9244444444445,
    "confidence": "3",
    "port": "PUERTO LA CRUZ",
    "port_flag": "VEN",
@@ -16347,9 +17911,9 @@
    "flag": "PAN",
    "type": "bunker",
    "start": "2026-11-02T18:51:04.000Z",
-   "end": "2026-11-25T22:56:05.000Z",
-   "hours": 556.0836111111112,
-   "confidence": "3",
+   "end": "2026-11-27T01:56:07.000Z",
+   "hours": 583.0841666666666,
+   "confidence": "4",
    "port": "AMUAY",
    "port_flag": "VEN",
    "at_dock": false,
@@ -17843,8 +19407,8 @@
    "flag": "BES",
    "type": "other_non_fishing",
    "start": "2026-10-31T16:54:28.000Z",
-   "end": "2026-11-25T03:05:19.000Z",
-   "hours": 586.1808333333333,
+   "end": "2026-11-27T19:14:47.000Z",
+   "hours": 650.3386111111112,
    "confidence": "3",
    "port": "ORANJESTAD",
    "port_flag": "ABW",
@@ -18931,8 +20495,8 @@
    "flag": "VEN",
    "type": "inactive",
    "start": "2026-10-30T02:13:59.000Z",
-   "end": "2026-11-25T23:58:28.000Z",
-   "hours": 645.7413888888889,
+   "end": "2026-11-27T23:47:41.000Z",
+   "hours": 693.5616666666666,
    "confidence": "3",
    "port": "PUERTO CABELLO",
    "port_flag": "VEN",
@@ -19798,8 +21362,8 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-10-28T18:12:11.000Z",
-   "end": "2026-11-25T23:14:18.000Z",
-   "hours": 677.0352777777778,
+   "end": "2026-11-27T22:12:01.000Z",
+   "hours": 723.9972222222223,
    "confidence": "3",
    "port": "GUANTA",
    "port_flag": "VEN",
@@ -21889,8 +23453,8 @@
    "flag": "BES",
    "type": "other_non_fishing",
    "start": "2026-10-25T14:12:56.000Z",
-   "end": "2026-11-25T22:51:26.000Z",
-   "hours": 752.6416666666667,
+   "end": "2026-11-26T03:03:26.000Z",
+   "hours": 756.8416666666667,
    "confidence": "3",
    "port": "KRALENDIJK",
    "port_flag": "BES",
@@ -22297,8 +23861,8 @@
    "flag": "PAN",
    "type": "other_non_fishing",
    "start": "2026-10-24T19:10:47.000Z",
-   "end": "2026-11-25T20:33:59.000Z",
-   "hours": 769.3866666666667,
+   "end": "2026-11-27T11:58:52.000Z",
+   "hours": 808.8013888888889,
    "confidence": "3",
    "port": "AMUAY",
    "port_flag": "VEN",
@@ -22314,8 +23878,8 @@
    "flag": "PAN",
    "type": "other_non_fishing",
    "start": "2026-10-24T19:06:18.000Z",
-   "end": "2026-10-27T16:37:26.000Z",
-   "hours": 69.5188888888889,
+   "end": "2026-11-26T15:30:50.000Z",
+   "hours": 788.4088888888889,
    "confidence": "3",
    "port": "AMUAY",
    "port_flag": "VEN",
@@ -22637,8 +24201,8 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-10-24T10:57:13.000Z",
-   "end": "2026-11-23T05:21:10.000Z",
-   "hours": 714.3991666666667,
+   "end": "2026-11-27T20:05:31.000Z",
+   "hours": 825.1383333333333,
    "confidence": "3",
    "port": "VEN-64",
    "port_flag": "VEN",
@@ -23470,8 +25034,8 @@
    "flag": "VEN",
    "type": "insufficient_data",
    "start": "2026-10-22T21:37:10.000Z",
-   "end": "2026-11-23T18:37:53.000Z",
-   "hours": 765.0119444444445,
+   "end": "2026-11-27T22:16:20.000Z",
+   "hours": 864.6527777777778,
    "confidence": "2",
    "port": "MARACAIBO",
    "port_flag": "VEN",
@@ -25119,9 +26683,9 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-10-21T05:14:31.000Z",
-   "end": "2026-11-25T22:37:47.000Z",
-   "hours": 857.3877777777777,
-   "confidence": "3",
+   "end": "2026-11-26T02:32:19.000Z",
+   "hours": 861.2966666666666,
+   "confidence": "4",
    "port": "AMUAY",
    "port_flag": "VEN",
    "at_dock": false,
@@ -25323,9 +26887,9 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-10-20T21:38:58.000Z",
-   "end": "2026-11-22T00:52:02.000Z",
-   "hours": 771.2177777777778,
-   "confidence": "3",
+   "end": "2026-11-27T19:08:33.000Z",
+   "hours": 909.4930555555555,
+   "confidence": "4",
    "port": "PUERTO CABELLO",
    "port_flag": "VEN",
    "at_dock": true,
@@ -26870,8 +28434,8 @@
    "flag": "VEN",
    "type": "insufficient_data",
    "start": "2026-10-18T20:59:41.000Z",
-   "end": "2026-11-23T03:08:23.000Z",
-   "hours": 846.145,
+   "end": "2026-11-27T23:49:50.000Z",
+   "hours": 962.8358333333333,
    "confidence": "3",
    "port": "PTO LA CRUZ",
    "port_flag": "VEN",
@@ -27652,8 +29216,8 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-10-17T18:39:37.000Z",
-   "end": "2026-11-25T23:43:27.000Z",
-   "hours": 941.0638888888889,
+   "end": "2026-11-27T21:19:31.000Z",
+   "hours": 986.665,
    "confidence": "3",
    "port": "GUANTA",
    "port_flag": "VEN",
@@ -30729,8 +32293,8 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-10-13T16:14:42.000Z",
-   "end": "2026-11-25T11:21:03.000Z",
-   "hours": 1027.1058333333333,
+   "end": "2026-11-27T11:59:41.000Z",
+   "hours": 1075.7497222222223,
    "confidence": "3",
    "port": "GUANTA",
    "port_flag": "VEN",
@@ -31256,8 +32820,8 @@
    "flag": "PAN",
    "type": "other_non_fishing",
    "start": "2026-10-12T22:07:06.000Z",
-   "end": "2026-11-25T21:07:16.000Z",
-   "hours": 1055.0027777777777,
+   "end": "2026-11-26T22:47:42.000Z",
+   "hours": 1080.6766666666667,
    "confidence": "3",
    "port": "AMUAY",
    "port_flag": "VEN",
@@ -38090,8 +39654,8 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-10-03T17:12:04.000Z",
-   "end": "2026-11-25T21:06:34.000Z",
-   "hours": 1275.9083333333333,
+   "end": "2026-11-27T18:32:18.000Z",
+   "hours": 1321.3372222222222,
    "confidence": "3",
    "port": "AMUAY",
    "port_flag": "VEN",
@@ -38804,8 +40368,8 @@
    "flag": "NLD",
    "type": "inactive",
    "start": "2026-10-02T11:35:46.000Z",
-   "end": "2026-11-23T21:45:17.000Z",
-   "hours": 1258.1586111111112,
+   "end": "2026-11-27T22:20:58.000Z",
+   "hours": 1354.7533333333333,
    "confidence": "3",
    "port": "SAN NICOLAS",
    "port_flag": "ABW",
@@ -39756,8 +41320,8 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-10-01T08:31:03.000Z",
-   "end": "2026-11-25T23:12:59.000Z",
-   "hours": 1334.6988888888889,
+   "end": "2026-11-27T19:56:27.000Z",
+   "hours": 1379.4233333333334,
    "confidence": "3",
    "port": "AMUAY",
    "port_flag": "VEN",
@@ -42051,8 +43615,8 @@
    "flag": "MHL",
    "type": "other_non_fishing",
    "start": "2026-09-28T12:45:30.000Z",
-   "end": "2026-11-25T21:23:32.000Z",
-   "hours": 1400.6338888888888,
+   "end": "2026-11-27T18:47:39.000Z",
+   "hours": 1446.0358333333334,
    "confidence": "3",
    "port": "CARACAS BAY",
    "port_flag": "CUW",
@@ -44176,8 +45740,8 @@
    "flag": "VEN",
    "type": "insufficient_data",
    "start": "2026-09-25T16:41:46.000Z",
-   "end": "2026-11-25T22:54:27.000Z",
-   "hours": 1470.211388888889,
+   "end": "2026-11-27T14:06:16.000Z",
+   "hours": 1509.4083333333333,
    "confidence": "3",
    "port": "PUERTO MIRANDA",
    "port_flag": "VEN",
@@ -51962,8 +53526,8 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-09-14T08:24:00.000Z",
-   "end": "2026-11-25T23:02:33.000Z",
-   "hours": 1742.6425,
+   "end": "2026-11-26T04:51:31.000Z",
+   "hours": 1748.4586111111112,
    "confidence": "3",
    "port": "PUERTO CABELLO",
    "port_flag": "VEN",
@@ -60490,23 +62054,6 @@
    "area": "Aruba / Curacao / Bonaire"
   },
   {
-   "vessel_id": "7271a39c6-6179-9fa5-c49f-4bca7f590e69",
-   "name": "HYDRA",
-   "mmsi": "319342100",
-   "flag": "CYM",
-   "type": "other_non_fishing",
-   "start": "2026-09-01T15:38:18.000Z",
-   "end": "2026-09-01T17:13:25.000Z",
-   "hours": 1.5852777777777778,
-   "confidence": "4",
-   "port": "SAN NICOLAS",
-   "port_flag": "ABW",
-   "at_dock": true,
-   "lat": 12.4365,
-   "lon": -69.933,
-   "area": "Aruba / Curacao / Bonaire"
-  },
-  {
    "vessel_id": "464036678-8e24-8cea-9182-0eb144bda6fd",
    "name": "AB \"LOS HERMANOS\"",
    "mmsi": "541049000",
@@ -60592,23 +62139,6 @@
    "area": "Aruba / Curacao / Bonaire"
   },
   {
-   "vessel_id": "d7fc3ceb2-2179-7e5b-f83b-3b3b669d4573",
-   "name": "MACUTO",
-   "mmsi": "775994660",
-   "flag": "VEN",
-   "type": "other_non_fishing",
-   "start": "2026-09-01T13:47:23.000Z",
-   "end": "2026-09-01T17:16:31.000Z",
-   "hours": 3.4855555555555555,
-   "confidence": "4",
-   "port": "EL PALITO",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.4939,
-   "lon": -68.1219,
-   "area": "El Palito / Puerto Cabello"
-  },
-  {
    "vessel_id": "865abcfcd-d6ba-34f5-98b2-53eeb5ad3870",
    "name": "LIZZIE",
    "mmsi": "775077000",
@@ -60624,40 +62154,6 @@
    "lat": 11.8053,
    "lon": -70.315,
    "area": "Paraguana: Amuay / Cardon"
-  },
-  {
-   "vessel_id": "35480c1a7-7722-a5d2-e7b4-e33426af73a3",
-   "name": "OCEANUS",
-   "mmsi": "255806007",
-   "flag": "PRT",
-   "type": "cargo",
-   "start": "2026-09-01T12:58:50.000Z",
-   "end": "2026-09-01T18:28:54.000Z",
-   "hours": 5.501111111111111,
-   "confidence": "4",
-   "port": "WILLEMSTAD",
-   "port_flag": "CUW",
-   "at_dock": true,
-   "lat": 12.1039,
-   "lon": -68.9408,
-   "area": "Aruba / Curacao / Bonaire"
-  },
-  {
-   "vessel_id": "8abe8be78-86c5-4d0c-0552-464d77dfb3e2",
-   "name": "K CHORRO S",
-   "mmsi": "775993966",
-   "flag": "VEN",
-   "type": "insufficient_data",
-   "start": "2026-09-01T12:14:48.000Z",
-   "end": "2026-09-01T13:41:55.000Z",
-   "hours": 1.4519444444444445,
-   "confidence": "3",
-   "port": "JOSE VENEZUELA",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.2059,
-   "lon": -64.7839,
-   "area": "Jose / Puerto La Cruz"
   },
   {
    "vessel_id": "db2c5c549-963d-f064-554f-66693c79fb2b",
@@ -60745,40 +62241,6 @@
    "area": "Jose / Puerto La Cruz"
   },
   {
-   "vessel_id": "7271a39c6-6179-9fa5-c49f-4bca7f590e69",
-   "name": "HYDRA",
-   "mmsi": "319342100",
-   "flag": "CYM",
-   "type": "other_non_fishing",
-   "start": "2026-09-01T09:56:21.000Z",
-   "end": "2026-09-01T15:31:58.000Z",
-   "hours": 5.5936111111111115,
-   "confidence": "4",
-   "port": "ARUBA",
-   "port_flag": "ABW",
-   "at_dock": true,
-   "lat": 12.4805,
-   "lon": -69.999,
-   "area": "Aruba / Curacao / Bonaire"
-  },
-  {
-   "vessel_id": "57df44c67-7622-bc32-104d-aef138431378",
-   "name": "CAQUETIO I",
-   "mmsi": "775136000",
-   "flag": "VEN",
-   "type": "cargo",
-   "start": "2026-09-01T09:34:57.000Z",
-   "end": "2026-09-01T21:54:24.000Z",
-   "hours": 12.324166666666667,
-   "confidence": "4",
-   "port": "GUANTA",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.2754,
-   "lon": -64.5709,
-   "area": "Jose / Puerto La Cruz"
-  },
-  {
    "vessel_id": "bc89fa57d-d04d-5ad9-3b18-4cd2a5aaab8c",
    "name": "MELINA",
    "mmsi": "775320000",
@@ -60811,23 +62273,6 @@
    "lat": 10.5323,
    "lon": -67.9849,
    "area": "El Palito / Puerto Cabello"
-  },
-  {
-   "vessel_id": "7a10d72fe-e5f1-ea99-4f50-03b4fd30d5fe",
-   "name": "HERMANO MIRLO",
-   "mmsi": "373038000",
-   "flag": "PAN",
-   "type": "cargo",
-   "start": "2026-09-01T06:24:48.000Z",
-   "end": "2026-09-01T16:24:37.000Z",
-   "hours": 9.996944444444445,
-   "confidence": "4",
-   "port": "WILLEMSTAD",
-   "port_flag": "CUW",
-   "at_dock": true,
-   "lat": 12.1039,
-   "lon": -68.9408,
-   "area": "Aruba / Curacao / Bonaire"
   },
   {
    "vessel_id": "9c2a46f82-249c-5571-de5b-d868acf04b1e",
@@ -60864,40 +62309,6 @@
    "area": "Jose / Puerto La Cruz"
   },
   {
-   "vessel_id": "7b9ebf289-9463-fbf3-8e20-55b412cf9e74",
-   "name": "IJSSELBORG",
-   "mmsi": "244707000",
-   "flag": "NLD",
-   "type": "cargo",
-   "start": "2026-09-01T03:23:24.000Z",
-   "end": "2026-09-01T13:55:30.000Z",
-   "hours": 10.535,
-   "confidence": "4",
-   "port": "ARUBA",
-   "port_flag": "ABW",
-   "at_dock": true,
-   "lat": 12.479,
-   "lon": -69.9963,
-   "area": "Aruba / Curacao / Bonaire"
-  },
-  {
-   "vessel_id": "ffa44466c-cb31-1fd4-d6a2-d9b1cccfd9b3",
-   "name": "SABANETA",
-   "mmsi": "376032000",
-   "flag": "VCT",
-   "type": "other_non_fishing",
-   "start": "2026-08-31T23:24:00.000Z",
-   "end": "2026-09-01T22:16:41.000Z",
-   "hours": 22.878055555555555,
-   "confidence": "4",
-   "port": "BAJO GRANDE",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.5366,
-   "lon": -71.6006,
-   "area": "Lake Maracaibo / Bajo Grande"
-  },
-  {
    "vessel_id": "12a5b544b-b380-07bd-73ae-ffd0b3fb8178",
    "name": "NAIGUATA",
    "mmsi": "375338000",
@@ -60913,40 +62324,6 @@
    "lat": 10.5217,
    "lon": -71.6015,
    "area": "Lake Maracaibo / Bajo Grande"
-  },
-  {
-   "vessel_id": "469849e17-7dd0-8fcc-e0c3-6960bbb3c8fb",
-   "name": "EL VICTORIOSO",
-   "mmsi": "357763000",
-   "flag": "PAN",
-   "type": "cargo",
-   "start": "2026-08-31T23:10:23.000Z",
-   "end": "2026-09-01T04:14:12.000Z",
-   "hours": 5.063611111111111,
-   "confidence": "4",
-   "port": "GUANTA",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.2754,
-   "lon": -64.5709,
-   "area": "Jose / Puerto La Cruz"
-  },
-  {
-   "vessel_id": "7a10d72fe-e5f1-ea99-4f50-03b4fd30d5fe",
-   "name": "HERMANO MIRLO",
-   "mmsi": "373038000",
-   "flag": "PAN",
-   "type": "cargo",
-   "start": "2026-08-31T22:43:38.000Z",
-   "end": "2026-09-01T01:20:02.000Z",
-   "hours": 2.6066666666666665,
-   "confidence": "4",
-   "port": "KRALENDIJK",
-   "port_flag": "BES",
-   "at_dock": true,
-   "lat": 12.1476,
-   "lon": -68.2776,
-   "area": "Aruba / Curacao / Bonaire"
   },
   {
    "vessel_id": "47d9ef5ad-dd56-27c8-42b0-9f8465730c00",
@@ -61017,23 +62394,6 @@
    "area": "Aruba / Curacao / Bonaire"
   },
   {
-   "vessel_id": "7271a39c6-6179-9fa5-c49f-4bca7f590e69",
-   "name": "HYDRA",
-   "mmsi": "319342100",
-   "flag": "CYM",
-   "type": "other_non_fishing",
-   "start": "2026-08-31T18:30:01.000Z",
-   "end": "2026-08-31T20:44:41.000Z",
-   "hours": 2.2444444444444445,
-   "confidence": "4",
-   "port": "ORANJESTAD",
-   "port_flag": "ABW",
-   "at_dock": true,
-   "lat": 12.5232,
-   "lon": -70.0475,
-   "area": "Aruba / Curacao / Bonaire"
-  },
-  {
    "vessel_id": "b6accd240-0db6-2177-242c-6ecbc47f7871",
    "name": "CHAVIN",
    "mmsi": "760000740",
@@ -61049,23 +62409,6 @@
    "lat": 10.543,
    "lon": -68.1341,
    "area": "El Palito / Puerto Cabello"
-  },
-  {
-   "vessel_id": "12a5b544b-b380-07bd-73ae-ffd0b3fb8178",
-   "name": "NAIGUATA",
-   "mmsi": "375338000",
-   "flag": "VCT",
-   "type": "other_non_fishing",
-   "start": "2026-08-31T16:10:46.000Z",
-   "end": "2026-08-31T22:50:05.000Z",
-   "hours": 6.655277777777778,
-   "confidence": "4",
-   "port": "CABIMAS",
-   "port_flag": "VEN",
-   "at_dock": true,
-   "lat": 10.3666,
-   "lon": -71.4673,
-   "area": "Lake Maracaibo / Bajo Grande"
   },
   {
    "vessel_id": "8a1640f2e-ef6c-5ae1-b367-25c9788d2555",
@@ -61153,23 +62496,6 @@
    "area": "Lake Maracaibo / Bajo Grande"
   },
   {
-   "vessel_id": "f340914c8-863b-60d8-9f07-d57b6c968486",
-   "name": "EMIR MANSA MUSA",
-   "mmsi": "775991111",
-   "flag": "VEN",
-   "type": "other_non_fishing",
-   "start": "2026-08-31T11:51:26.000Z",
-   "end": "2026-09-01T21:42:22.000Z",
-   "hours": 33.84888888888889,
-   "confidence": "4",
-   "port": "ARUBA",
-   "port_flag": "ABW",
-   "at_dock": true,
-   "lat": 12.479,
-   "lon": -69.9963,
-   "area": "Aruba / Curacao / Bonaire"
-  },
-  {
    "vessel_id": "881ac74dd-d477-04a8-c39f-37ae5419161d",
    "name": "DON ANDRES",
    "mmsi": "775991167",
@@ -61187,40 +62513,6 @@
    "area": "Aruba / Curacao / Bonaire"
   },
   {
-   "vessel_id": "4835c9f74-4120-6652-be6b-bc6989cd98ba",
-   "name": "AUYAN TEPUY",
-   "mmsi": "775991165",
-   "flag": "VEN",
-   "type": "other_non_fishing",
-   "start": "2026-08-31T10:59:54.000Z",
-   "end": "2026-09-01T22:04:20.000Z",
-   "hours": 35.07388888888889,
-   "confidence": "4",
-   "port": "WILLEMSTAD",
-   "port_flag": "CUW",
-   "at_dock": true,
-   "lat": 12.1088,
-   "lon": -68.9222,
-   "area": "Aruba / Curacao / Bonaire"
-  },
-  {
-   "vessel_id": "35480c1a7-7722-a5d2-e7b4-e33426af73a3",
-   "name": "OCEANUS",
-   "mmsi": "255806007",
-   "flag": "PRT",
-   "type": "cargo",
-   "start": "2026-08-31T10:36:28.000Z",
-   "end": "2026-09-01T12:47:30.000Z",
-   "hours": 26.183888888888887,
-   "confidence": "4",
-   "port": "FUIK BAAI",
-   "port_flag": "CUW",
-   "at_dock": true,
-   "lat": 12.0513,
-   "lon": -68.8319,
-   "area": "Aruba / Curacao / Bonaire"
-  },
-  {
    "vessel_id": "3724f5837-798c-2f15-f908-6a78706e8740",
    "name": "EXPOMAR",
    "mmsi": "775991127",
@@ -61235,57 +62527,6 @@
    "at_dock": true,
    "lat": 12.1047,
    "lon": -68.9434,
-   "area": "Aruba / Curacao / Bonaire"
-  },
-  {
-   "vessel_id": "f15614cf2-202b-91ec-e29a-f547c1c31e66",
-   "name": "NOAH",
-   "mmsi": "305904000",
-   "flag": "ATG",
-   "type": "cargo",
-   "start": "2026-08-31T10:29:18.000Z",
-   "end": "2026-09-01T04:49:16.000Z",
-   "hours": 18.33277777777778,
-   "confidence": "4",
-   "port": "ORANJESTAD",
-   "port_flag": "ABW",
-   "at_dock": true,
-   "lat": 12.498,
-   "lon": -70.0173,
-   "area": "Aruba / Curacao / Bonaire"
-  },
-  {
-   "vessel_id": "34356d650-0c92-5639-9666-b12f68bc10ae",
-   "name": "EL MARACUCHO",
-   "mmsi": "775991096",
-   "flag": "VEN",
-   "type": "cargo",
-   "start": "2026-08-31T10:23:33.000Z",
-   "end": "2026-09-01T21:44:15.000Z",
-   "hours": 35.345,
-   "confidence": "4",
-   "port": "ARUBA",
-   "port_flag": "ABW",
-   "at_dock": true,
-   "lat": 12.4805,
-   "lon": -69.999,
-   "area": "Aruba / Curacao / Bonaire"
-  },
-  {
-   "vessel_id": "7271a39c6-6179-9fa5-c49f-4bca7f590e69",
-   "name": "HYDRA",
-   "mmsi": "319342100",
-   "flag": "CYM",
-   "type": "other_non_fishing",
-   "start": "2026-08-31T09:37:05.000Z",
-   "end": "2026-08-31T14:20:38.000Z",
-   "hours": 4.725833333333333,
-   "confidence": "4",
-   "port": "ARUBA",
-   "port_flag": "ABW",
-   "at_dock": false,
-   "lat": 12.5939,
-   "lon": -70.0888,
    "area": "Aruba / Curacao / Bonaire"
   },
   {
@@ -61321,23 +62562,6 @@
    "lat": 12.498,
    "lon": -70.0173,
    "area": "Aruba / Curacao / Bonaire"
-  },
-  {
-   "vessel_id": "57df44c67-7622-bc32-104d-aef138431378",
-   "name": "CAQUETIO I",
-   "mmsi": "775136000",
-   "flag": "VEN",
-   "type": "cargo",
-   "start": "2026-08-31T09:21:09.000Z",
-   "end": "2026-08-31T21:57:32.000Z",
-   "hours": 12.606388888888889,
-   "confidence": "4",
-   "port": "GUANTA",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.2754,
-   "lon": -64.5709,
-   "area": "Jose / Puerto La Cruz"
   },
   {
    "vessel_id": "26e43a4a3-36d4-05cc-d245-071469904a5b",
@@ -61391,40 +62615,6 @@
    "area": "Paraguana: Amuay / Cardon"
   },
   {
-   "vessel_id": "6b927cc8b-bf41-1334-3d53-8646a5db81c1",
-   "name": "CRYSTAL A",
-   "mmsi": "563166700",
-   "flag": "SGP",
-   "type": "cargo",
-   "start": "2026-08-31T08:31:31.000Z",
-   "end": "2026-09-01T04:37:25.000Z",
-   "hours": 20.098333333333333,
-   "confidence": "4",
-   "port": "WILLEMSTAD",
-   "port_flag": "CUW",
-   "at_dock": true,
-   "lat": 12.1047,
-   "lon": -68.9434,
-   "area": "Aruba / Curacao / Bonaire"
-  },
-  {
-   "vessel_id": "7ba541d94-4012-5811-6b5f-66b5a44c8d3e",
-   "name": "YAGUAREY",
-   "mmsi": "775991020",
-   "flag": "VEN",
-   "type": "cargo",
-   "start": "2026-08-31T08:18:51.000Z",
-   "end": "2026-09-01T01:03:22.000Z",
-   "hours": 16.741944444444446,
-   "confidence": "4",
-   "port": "GUANTA",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.2754,
-   "lon": -64.5709,
-   "area": "Jose / Puerto La Cruz"
-  },
-  {
    "vessel_id": "ce2fbef61-13c0-5588-f1ce-4235992e153b",
    "name": "LV LIZZY",
    "mmsi": "538012408",
@@ -61457,23 +62647,6 @@
    "lat": 10.1898,
    "lon": -64.8322,
    "area": "Jose / Puerto La Cruz"
-  },
-  {
-   "vessel_id": "7a10d72fe-e5f1-ea99-4f50-03b4fd30d5fe",
-   "name": "HERMANO MIRLO",
-   "mmsi": "373038000",
-   "flag": "PAN",
-   "type": "cargo",
-   "start": "2026-08-31T04:10:57.000Z",
-   "end": "2026-08-31T16:50:43.000Z",
-   "hours": 12.662777777777778,
-   "confidence": "4",
-   "port": "WILLEMSTAD",
-   "port_flag": "CUW",
-   "at_dock": true,
-   "lat": 12.1039,
-   "lon": -68.9408,
-   "area": "Aruba / Curacao / Bonaire"
   },
   {
    "vessel_id": "82a38fb14-46c9-cc1b-70d4-ad603e72eeb7",
@@ -61544,23 +62717,6 @@
    "area": "Jose / Puerto La Cruz"
   },
   {
-   "vessel_id": "f4ef2d9de-ec4c-7396-6f12-2ffdbc9a1dc1",
-   "name": "TUG ALPES",
-   "mmsi": "352006534",
-   "flag": "PAN",
-   "type": "other_non_fishing",
-   "start": "2026-08-30T23:14:54.000Z",
-   "end": "2026-08-31T13:47:46.000Z",
-   "hours": 14.547777777777778,
-   "confidence": "4",
-   "port": "LA SALINA",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.3715,
-   "lon": -71.522,
-   "area": "Lake Maracaibo / Bajo Grande"
-  },
-  {
    "vessel_id": "aa082b491-1227-6e5d-a3fe-2732d138ccb6",
    "name": "LARKO",
    "mmsi": "352001625",
@@ -61576,40 +62732,6 @@
    "lat": 10.2924,
    "lon": -64.7117,
    "area": "Jose / Puerto La Cruz"
-  },
-  {
-   "vessel_id": "469849e17-7dd0-8fcc-e0c3-6960bbb3c8fb",
-   "name": "EL VICTORIOSO",
-   "mmsi": "357763000",
-   "flag": "PAN",
-   "type": "cargo",
-   "start": "2026-08-30T22:53:43.000Z",
-   "end": "2026-08-31T02:48:32.000Z",
-   "hours": 3.913611111111111,
-   "confidence": "4",
-   "port": "GUANTA",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.2754,
-   "lon": -64.5709,
-   "area": "Jose / Puerto La Cruz"
-  },
-  {
-   "vessel_id": "a2501b2ae-eb2c-4312-2ea3-63f4fa321de5",
-   "name": "RSC CARIBE",
-   "mmsi": "352004498",
-   "flag": "PAN",
-   "type": "cargo",
-   "start": "2026-08-30T22:28:53.000Z",
-   "end": "2026-09-01T06:36:31.000Z",
-   "hours": 32.12722222222222,
-   "confidence": "4",
-   "port": "PUERTO CABELLO",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.5323,
-   "lon": -67.9849,
-   "area": "El Palito / Puerto Cabello"
   },
   {
    "vessel_id": "20a012d35-5ac8-2482-193b-448fd60a6a23",
@@ -61714,23 +62836,6 @@
    "area": "Paraguana: Amuay / Cardon"
   },
   {
-   "vessel_id": "20d863cf9-9d27-ec9e-57e1-9e3ba20d2491",
-   "name": "DON ANDRES I",
-   "mmsi": "353252000",
-   "flag": "PAN",
-   "type": "cargo",
-   "start": "2026-08-30T19:19:35.000Z",
-   "end": "2026-09-01T14:37:48.000Z",
-   "hours": 43.30361111111111,
-   "confidence": "4",
-   "port": "WILLEMSTAD",
-   "port_flag": "CUW",
-   "at_dock": true,
-   "lat": 12.1088,
-   "lon": -68.9222,
-   "area": "Aruba / Curacao / Bonaire"
-  },
-  {
    "vessel_id": "f1c2ce563-368c-f234-0d91-ecf89c9b6a6b",
    "name": null,
    "mmsi": "775990135",
@@ -61833,23 +62938,6 @@
    "area": "Jose / Puerto La Cruz"
   },
   {
-   "vessel_id": "b55eef7f5-53e0-35dc-e476-72f38ce9e945",
-   "name": "MAERSK CAP CARMEL",
-   "mmsi": "563050100",
-   "flag": "SGP",
-   "type": "cargo",
-   "start": "2026-08-30T14:10:35.000Z",
-   "end": "2026-09-01T13:38:52.000Z",
-   "hours": 47.47138888888889,
-   "confidence": "4",
-   "port": "PUERTO CABELLO",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.5385,
-   "lon": -67.9972,
-   "area": "El Palito / Puerto Cabello"
-  },
-  {
    "vessel_id": "42d0af831-15bd-ff67-3ef9-f0e8caffb373",
    "name": "ROIBEIRA",
    "mmsi": "255878000",
@@ -61884,40 +62972,6 @@
    "area": "El Palito / Puerto Cabello"
   },
   {
-   "vessel_id": "d7fc3ceb2-2179-7e5b-f83b-3b3b669d4573",
-   "name": "MACUTO",
-   "mmsi": "775994660",
-   "flag": "VEN",
-   "type": "other_non_fishing",
-   "start": "2026-08-30T12:53:32.000Z",
-   "end": "2026-09-01T13:42:24.000Z",
-   "hours": 48.81444444444445,
-   "confidence": "4",
-   "port": "PUERTO CABELLO",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.5162,
-   "lon": -68.0503,
-   "area": "El Palito / Puerto Cabello"
-  },
-  {
-   "vessel_id": "bc89fa57d-d04d-5ad9-3b18-4cd2a5aaab8c",
-   "name": "MELINA",
-   "mmsi": "775320000",
-   "flag": "VEN",
-   "type": "cargo",
-   "start": "2026-08-30T08:06:01.000Z",
-   "end": "2026-08-31T02:08:25.000Z",
-   "hours": 18.04,
-   "confidence": "4",
-   "port": "GUANTA",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.2754,
-   "lon": -64.5709,
-   "area": "Jose / Puerto La Cruz"
-  },
-  {
    "vessel_id": "2256e5600-00a8-7e96-a8fd-2e23fe011bbf",
    "name": "CHAROLAIS II",
    "mmsi": "775990236",
@@ -61950,23 +63004,6 @@
    "lat": 10.4865,
    "lon": -67.9849,
    "area": "El Palito / Puerto Cabello"
-  },
-  {
-   "vessel_id": "cf596d20d-d93b-53ea-ccd1-32c28a370ffa",
-   "name": "WHITE TIP 1",
-   "mmsi": "306071000",
-   "flag": "BES",
-   "type": "other_non_fishing",
-   "start": "2026-08-29T23:08:35.000Z",
-   "end": "2026-09-01T16:54:06.000Z",
-   "hours": 65.75861111111111,
-   "confidence": "4",
-   "port": "WILLEMSTAD",
-   "port_flag": "CUW",
-   "at_dock": true,
-   "lat": 12.1047,
-   "lon": -68.9434,
-   "area": "Aruba / Curacao / Bonaire"
   },
   {
    "vessel_id": "ba525a7dc-cc3f-b57c-045c-87648b762397",
@@ -62054,57 +63091,6 @@
    "area": "Jose / Puerto La Cruz"
   },
   {
-   "vessel_id": "d8f31dee4-4157-f9ed-8a3f-17a9011ca922",
-   "name": "REVOLUCION",
-   "mmsi": "775991149",
-   "flag": "VEN",
-   "type": "other_non_fishing",
-   "start": "2026-08-29T14:48:52.000Z",
-   "end": "2026-09-01T21:02:52.000Z",
-   "hours": 78.23333333333333,
-   "confidence": "4",
-   "port": "PUERTO CABELLO",
-   "port_flag": "VEN",
-   "at_dock": true,
-   "lat": 10.4865,
-   "lon": -67.9849,
-   "area": "El Palito / Puerto Cabello"
-  },
-  {
-   "vessel_id": "12a5b544b-b380-07bd-73ae-ffd0b3fb8178",
-   "name": "NAIGUATA",
-   "mmsi": "375338000",
-   "flag": "VCT",
-   "type": "other_non_fishing",
-   "start": "2026-08-29T14:19:05.000Z",
-   "end": "2026-08-31T15:20:48.000Z",
-   "hours": 49.02861111111111,
-   "confidence": "4",
-   "port": "BAJO GRANDE",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.4936,
-   "lon": -71.6052,
-   "area": "Lake Maracaibo / Bajo Grande"
-  },
-  {
-   "vessel_id": "ffa44466c-cb31-1fd4-d6a2-d9b1cccfd9b3",
-   "name": "SABANETA",
-   "mmsi": "376032000",
-   "flag": "VCT",
-   "type": "other_non_fishing",
-   "start": "2026-08-29T14:05:31.000Z",
-   "end": "2026-08-31T22:34:22.000Z",
-   "hours": 56.48083333333334,
-   "confidence": "4",
-   "port": "BAJO GRANDE",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.4936,
-   "lon": -71.6052,
-   "area": "Lake Maracaibo / Bajo Grande"
-  },
-  {
    "vessel_id": "01613da3c-cd97-7b99-742b-a6eea7483ffd",
    "name": "MT RAGNAR",
    "mmsi": "353261000",
@@ -62154,23 +63140,6 @@
    "lat": 10.7677,
    "lon": -71.5818,
    "area": "Lake Maracaibo / Bajo Grande"
-  },
-  {
-   "vessel_id": "366be7bc2-2824-51b5-a2d3-79416d9b9253",
-   "name": "MAYFLOWER II",
-   "mmsi": "352006427",
-   "flag": "PAN",
-   "type": "cargo",
-   "start": "2026-08-29T09:23:37.000Z",
-   "end": "2026-08-31T10:51:44.000Z",
-   "hours": 49.46861111111111,
-   "confidence": "4",
-   "port": "CARACAS BAY",
-   "port_flag": "CUW",
-   "at_dock": true,
-   "lat": 12.0708,
-   "lon": -68.8623,
-   "area": "Aruba / Curacao / Bonaire"
   },
   {
    "vessel_id": "1d6ed3844-4ea2-862b-ac47-1626a6fd6d49",
@@ -62224,23 +63193,6 @@
    "area": "Jose / Puerto La Cruz"
   },
   {
-   "vessel_id": "dfe01201c-cdda-cd4a-f62c-4a1587b59755",
-   "name": "MICHAEL A.",
-   "mmsi": "304010858",
-   "flag": "ATG",
-   "type": "cargo",
-   "start": "2026-08-29T02:09:26.000Z",
-   "end": "2026-09-01T23:36:24.000Z",
-   "hours": 93.44944444444444,
-   "confidence": "4",
-   "port": "WILLEMSTAD",
-   "port_flag": "CUW",
-   "at_dock": true,
-   "lat": 12.1039,
-   "lon": -68.9408,
-   "area": "Aruba / Curacao / Bonaire"
-  },
-  {
    "vessel_id": "0ccaa547c-ce17-49ca-4eac-9e5e3b5fe9d4",
    "name": "SEACALM",
    "mmsi": "249694000",
@@ -62256,23 +63208,6 @@
    "lat": 10.2924,
    "lon": -64.7117,
    "area": "Jose / Puerto La Cruz"
-  },
-  {
-   "vessel_id": "7b9ebf289-9463-fbf3-8e20-55b412cf9e74",
-   "name": "IJSSELBORG",
-   "mmsi": "244707000",
-   "flag": "NLD",
-   "type": "cargo",
-   "start": "2026-08-29T00:23:10.000Z",
-   "end": "2026-08-31T20:47:12.000Z",
-   "hours": 68.40055555555556,
-   "confidence": "4",
-   "port": "KRALENDIJK",
-   "port_flag": "BES",
-   "at_dock": true,
-   "lat": 12.1476,
-   "lon": -68.2776,
-   "area": "Aruba / Curacao / Bonaire"
   },
   {
    "vessel_id": "fd636656b-b541-a27d-2f3a-0d45c52dff8e",
@@ -62292,23 +63227,6 @@
    "area": "Lake Maracaibo / Bajo Grande"
   },
   {
-   "vessel_id": "db2c5c549-963d-f064-554f-66693c79fb2b",
-   "name": "MANTA",
-   "mmsi": "306768000",
-   "flag": "BES",
-   "type": "other_non_fishing",
-   "start": "2026-08-28T22:36:29.000Z",
-   "end": "2026-09-01T05:50:44.000Z",
-   "hours": 79.2375,
-   "confidence": "4",
-   "port": "WILLEMSTAD",
-   "port_flag": "CUW",
-   "at_dock": true,
-   "lat": 12.1088,
-   "lon": -68.9222,
-   "area": "Aruba / Curacao / Bonaire"
-  },
-  {
    "vessel_id": "ef6a6116c-c6f9-ecdf-4062-dd6f511a6fa7",
    "name": "SEA ONYX",
    "mmsi": "241786000",
@@ -62317,23 +63235,6 @@
    "start": "2026-08-28T22:29:32.000Z",
    "end": "2026-09-09T18:16:46.000Z",
    "hours": 283.7872222222222,
-   "confidence": "4",
-   "port": "JOSE VENEZUELA",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.2044,
-   "lon": -64.826,
-   "area": "Jose / Puerto La Cruz"
-  },
-  {
-   "vessel_id": "ae7ea1f1b-b60e-efd0-7a81-c6631f2f618c",
-   "name": "SELECAO",
-   "mmsi": "636013614",
-   "flag": "LBR",
-   "type": "other_non_fishing",
-   "start": "2026-08-28T21:26:10.000Z",
-   "end": "2026-09-01T01:22:02.000Z",
-   "hours": 75.93111111111111,
    "confidence": "4",
    "port": "JOSE VENEZUELA",
    "port_flag": "VEN",
@@ -62374,23 +63275,6 @@
    "at_dock": false,
    "lat": 11.7677,
    "lon": -70.3145,
-   "area": "Paraguana: Amuay / Cardon"
-  },
-  {
-   "vessel_id": "cf00492d5-5e8f-b9d3-d42d-b64234ab54b0",
-   "name": "ELANDRA CEDAR",
-   "mmsi": "538011450",
-   "flag": "MHL",
-   "type": "other_non_fishing",
-   "start": "2026-08-28T15:46:11.000Z",
-   "end": "2026-09-01T23:23:28.000Z",
-   "hours": 103.62138888888889,
-   "confidence": "4",
-   "port": "AMUAY",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 11.7717,
-   "lon": -70.315,
    "area": "Paraguana: Amuay / Cardon"
   },
   {
@@ -62445,40 +63329,6 @@
    "area": "El Palito / Puerto Cabello"
   },
   {
-   "vessel_id": "8a1640f2e-ef6c-5ae1-b367-25c9788d2555",
-   "name": "STEF",
-   "mmsi": "352001792",
-   "flag": "PAN",
-   "type": "other_non_fishing",
-   "start": "2026-08-28T07:18:55.000Z",
-   "end": "2026-08-31T04:15:28.000Z",
-   "hours": 68.9425,
-   "confidence": "4",
-   "port": "PUNTA GUARANAO",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 11.6704,
-   "lon": -70.2613,
-   "area": "Paraguana: Amuay / Cardon"
-  },
-  {
-   "vessel_id": "800b1b464-40a0-9199-c332-c1c1d7288c8d",
-   "name": "LOYAL",
-   "mmsi": "574005400",
-   "flag": "VNM",
-   "type": "other_non_fishing",
-   "start": "2026-08-28T05:37:25.000Z",
-   "end": "2026-09-01T17:15:46.000Z",
-   "hours": 107.63916666666667,
-   "confidence": "4",
-   "port": "JOSE VENEZUELA",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.2044,
-   "lon": -64.826,
-   "area": "Jose / Puerto La Cruz"
-  },
-  {
    "vessel_id": "456437bff-fb71-0d91-eba1-7fb3f87d2957",
    "name": "VICTORY",
    "mmsi": "636012629",
@@ -62496,23 +63346,6 @@
    "area": "El Palito / Puerto Cabello"
   },
   {
-   "vessel_id": "6f1af5267-7041-36d3-eb2f-5156572846a0",
-   "name": "SEA DANCER",
-   "mmsi": "368445710",
-   "flag": "USA",
-   "type": "other_non_fishing",
-   "start": "2026-08-27T22:34:14.000Z",
-   "end": "2026-08-31T19:12:01.000Z",
-   "hours": 92.62972222222223,
-   "confidence": "4",
-   "port": "KRALENDIJK",
-   "port_flag": "BES",
-   "at_dock": true,
-   "lat": 12.1476,
-   "lon": -68.2776,
-   "area": "Aruba / Curacao / Bonaire"
-  },
-  {
    "vessel_id": "2f52da7e8-86cd-4e9a-e629-3f2f7e7338e2",
    "name": "M2 KILREN J2 LATICON",
    "mmsi": "775990188",
@@ -62522,23 +63355,6 @@
    "end": "2026-11-24T00:20:29.000Z",
    "hours": 2117.72,
    "confidence": "3",
-   "port": "BAJO GRANDE",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.4936,
-   "lon": -71.6052,
-   "area": "Lake Maracaibo / Bajo Grande"
-  },
-  {
-   "vessel_id": "ce0a39c5e-e443-b2e0-a396-7e6f8d44220c",
-   "name": "CAPITAN KRUGER",
-   "mmsi": "775990022",
-   "flag": "VEN",
-   "type": "other_non_fishing",
-   "start": "2026-08-27T17:44:06.000Z",
-   "end": "2026-09-01T16:40:46.000Z",
-   "hours": 118.94444444444444,
-   "confidence": "4",
    "port": "BAJO GRANDE",
    "port_flag": "VEN",
    "at_dock": false,
@@ -62615,23 +63431,6 @@
    "area": "Lake Maracaibo / Bajo Grande"
   },
   {
-   "vessel_id": "f0346436f-f9e4-fde3-6a1e-1a6b687e9b3d",
-   "name": "OTTOMAN TENACITY",
-   "mmsi": "271042654",
-   "flag": "TUR",
-   "type": "other_non_fishing",
-   "start": "2026-08-27T03:27:34.000Z",
-   "end": "2026-08-31T01:17:09.000Z",
-   "hours": 93.82638888888889,
-   "confidence": "4",
-   "port": "JOSE VENEZUELA",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.2044,
-   "lon": -64.826,
-   "area": "Jose / Puerto La Cruz"
-  },
-  {
    "vessel_id": "365fc496b-b897-5256-9cb1-ae0b90f57585",
    "name": "LOS TESTIGOS",
    "mmsi": "775910000",
@@ -62681,23 +63480,6 @@
    "lat": 10.2225,
    "lon": -64.665,
    "area": "Jose / Puerto La Cruz"
-  },
-  {
-   "vessel_id": "ffec1b482-27ba-9e37-0e11-32933586d23f",
-   "name": "LIPSI",
-   "mmsi": "538008738",
-   "flag": "MHL",
-   "type": "cargo",
-   "start": "2026-08-26T20:44:58.000Z",
-   "end": "2026-08-31T02:12:34.000Z",
-   "hours": 101.46,
-   "confidence": "4",
-   "port": "PUERTO CABELLO",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.539,
-   "lon": -68.0032,
-   "area": "El Palito / Puerto Cabello"
   },
   {
    "vessel_id": "83d174283-3e67-fc47-fea2-8759178260dc",
@@ -62819,23 +63601,6 @@
    "area": "Jose / Puerto La Cruz"
   },
   {
-   "vessel_id": "34356d650-0c92-5639-9666-b12f68bc10ae",
-   "name": "EL MARACUCHO",
-   "mmsi": "775991096",
-   "flag": "VEN",
-   "type": "cargo",
-   "start": "2026-08-26T02:07:59.000Z",
-   "end": "2026-08-31T04:24:24.000Z",
-   "hours": 122.27361111111111,
-   "confidence": "4",
-   "port": "AMUAY",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 11.8052,
-   "lon": -70.3028,
-   "area": "Paraguana: Amuay / Cardon"
-  },
-  {
    "vessel_id": "709aaee0c-c05b-5a42-80d7-bc32495f1c8d",
    "name": "KTK BARAKUDA",
    "mmsi": "306061000",
@@ -62904,23 +63669,6 @@
    "area": "Paraguana: Amuay / Cardon"
   },
   {
-   "vessel_id": "6adc64ab2-2d41-cb92-227f-f039ab2feb97",
-   "name": "CLEAROCEAN FUKU",
-   "mmsi": "563212600",
-   "flag": "SGP",
-   "type": "other_non_fishing",
-   "start": "2026-08-25T18:36:48.000Z",
-   "end": "2026-08-31T22:08:44.000Z",
-   "hours": 147.53222222222223,
-   "confidence": "4",
-   "port": "VE JOT",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.1898,
-   "lon": -64.8322,
-   "area": "Jose / Puerto La Cruz"
-  },
-  {
    "vessel_id": "445a7e70d-d13d-0454-371c-532989075144",
    "name": "JAGUAR",
    "mmsi": "775992129",
@@ -62936,23 +63684,6 @@
    "lat": 10.6366,
    "lon": -71.604,
    "area": "Lake Maracaibo / Bajo Grande"
-  },
-  {
-   "vessel_id": "fc556a380-023d-92d7-c1dc-0a8fc75def2e",
-   "name": "CARIBBEAN VOYAGER",
-   "mmsi": "311000864",
-   "flag": "BHS",
-   "type": "other_non_fishing",
-   "start": "2026-08-25T12:19:10.000Z",
-   "end": "2026-08-31T03:30:37.000Z",
-   "hours": 135.19083333333333,
-   "confidence": "4",
-   "port": "VE JOT",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.1898,
-   "lon": -64.8322,
-   "area": "Jose / Puerto La Cruz"
   },
   {
    "vessel_id": "501b74ca7-7883-7176-cb43-ea1af802c9ce",
@@ -63023,23 +63754,6 @@
    "area": "El Palito / Puerto Cabello"
   },
   {
-   "vessel_id": "4835c9f74-4120-6652-be6b-bc6989cd98ba",
-   "name": "AUYAN TEPUY",
-   "mmsi": "775991165",
-   "flag": "VEN",
-   "type": "other_non_fishing",
-   "start": "2026-08-24T13:59:03.000Z",
-   "end": "2026-08-31T10:41:25.000Z",
-   "hours": 164.7061111111111,
-   "confidence": "4",
-   "port": "WILLEMSTAD",
-   "port_flag": "CUW",
-   "at_dock": true,
-   "lat": 12.1088,
-   "lon": -68.9222,
-   "area": "Aruba / Curacao / Bonaire"
-  },
-  {
    "vessel_id": "74e4501ab-ba9f-b10e-9b07-34afb0a78d65",
    "name": "AMANDA EXPLORER",
    "mmsi": "775991095",
@@ -63088,23 +63802,6 @@
    "at_dock": true,
    "lat": 12.498,
    "lon": -70.0173,
-   "area": "Aruba / Curacao / Bonaire"
-  },
-  {
-   "vessel_id": "05a755c4d-d6a1-7398-c164-0324d7066aef",
-   "name": "DON CHARLYS",
-   "mmsi": "775993254",
-   "flag": "VEN",
-   "type": "cargo",
-   "start": "2026-08-24T07:20:22.000Z",
-   "end": "2026-08-31T08:46:02.000Z",
-   "hours": 169.42777777777778,
-   "confidence": "4",
-   "port": "ARUBA",
-   "port_flag": "ABW",
-   "at_dock": true,
-   "lat": 12.4805,
-   "lon": -69.999,
    "area": "Aruba / Curacao / Bonaire"
   },
   {
@@ -63244,23 +63941,6 @@
    "area": "Paraguana: Amuay / Cardon"
   },
   {
-   "vessel_id": "ccc69dd76-6eb3-4440-f805-40b0d36cc610",
-   "name": "GAVIOTA III",
-   "mmsi": "775992739",
-   "flag": "VEN",
-   "type": "other_non_fishing",
-   "start": "2026-08-23T13:38:33.000Z",
-   "end": "2026-08-31T06:54:39.000Z",
-   "hours": 185.26833333333335,
-   "confidence": "4",
-   "port": "PUNTA GUARANAO",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 11.6762,
-   "lon": -70.255,
-   "area": "Paraguana: Amuay / Cardon"
-  },
-  {
    "vessel_id": "29ad5b8f6-6c55-002e-dc10-638fa2ab8621",
    "name": "HENRIK",
    "mmsi": "355034000",
@@ -63284,8 +63964,8 @@
    "flag": "VEN",
    "type": "other_non_fishing",
    "start": "2026-08-23T10:55:12.000Z",
-   "end": "2026-11-25T23:32:28.000Z",
-   "hours": 2268.621111111111,
+   "end": "2026-11-26T12:57:41.000Z",
+   "hours": 2282.041388888889,
    "confidence": "3",
    "port": "AMUAY",
    "port_flag": "VEN",
@@ -63414,23 +64094,6 @@
    "area": "Jose / Puerto La Cruz"
   },
   {
-   "vessel_id": "c9d11a8f7-7c11-7ea2-18f2-046bab704416",
-   "name": "VANESSA",
-   "mmsi": "620600000",
-   "flag": "COM",
-   "type": "other_non_fishing",
-   "start": "2026-08-22T18:39:25.000Z",
-   "end": "2026-09-01T16:52:10.000Z",
-   "hours": 238.2125,
-   "confidence": "4",
-   "port": "VE JOT",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.1898,
-   "lon": -64.8322,
-   "area": "Jose / Puerto La Cruz"
-  },
-  {
    "vessel_id": "120913d09-96b1-c9d9-d15a-7d5a4c73e23b",
    "name": "KOKOS",
    "mmsi": "775990612",
@@ -63516,23 +64179,6 @@
    "area": "Jose / Puerto La Cruz"
   },
   {
-   "vessel_id": "bdceafbbc-c834-d9d7-c53b-fe14dedbd171",
-   "name": "MASCO VIII",
-   "mmsi": "775119000",
-   "flag": "VEN",
-   "type": "other_non_fishing",
-   "start": "2026-08-21T20:18:01.000Z",
-   "end": "2026-09-01T10:21:49.000Z",
-   "hours": 254.06333333333333,
-   "confidence": "4",
-   "port": "BAJO GRANDE",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.5217,
-   "lon": -71.6015,
-   "area": "Lake Maracaibo / Bajo Grande"
-  },
-  {
    "vessel_id": "21af2b42e-e689-56e7-e3b8-024298117ca3",
    "name": "IT INTREPID",
    "mmsi": "314199000",
@@ -63584,23 +64230,6 @@
    "area": "Paraguana: Amuay / Cardon"
   },
   {
-   "vessel_id": "bc6707a52-2083-56de-12de-606881cfb6ad",
-   "name": "OLA",
-   "mmsi": "306090000",
-   "flag": "BES",
-   "type": "other_non_fishing",
-   "start": "2026-08-21T03:58:47.000Z",
-   "end": "2026-09-01T23:40:27.000Z",
-   "hours": 283.69444444444446,
-   "confidence": "4",
-   "port": "WILLEMSTAD",
-   "port_flag": "CUW",
-   "at_dock": true,
-   "lat": 12.1088,
-   "lon": -68.9222,
-   "area": "Aruba / Curacao / Bonaire"
-  },
-  {
    "vessel_id": "7f82af2f2-2e1b-9f2e-7afd-8cb53b86dd9e",
    "name": "MARACAIBO",
    "mmsi": "538003422",
@@ -63641,8 +64270,8 @@
    "flag": "BES",
    "type": "other_non_fishing",
    "start": "2026-08-20T20:26:13.000Z",
-   "end": "2026-11-25T20:35:14.000Z",
-   "hours": 2328.150277777778,
+   "end": "2026-11-26T17:54:16.000Z",
+   "hours": 2349.4675,
    "confidence": "3",
    "port": "BES-5",
    "port_flag": "BES",
@@ -63684,23 +64313,6 @@
    "lat": 10.2064,
    "lon": -64.6647,
    "area": "Jose / Puerto La Cruz"
-  },
-  {
-   "vessel_id": "881ac74dd-d477-04a8-c39f-37ae5419161d",
-   "name": "DON ANDRES",
-   "mmsi": "775991167",
-   "flag": "VEN",
-   "type": "other_non_fishing",
-   "start": "2026-08-20T13:43:14.000Z",
-   "end": "2026-08-31T10:48:19.000Z",
-   "hours": 261.08472222222224,
-   "confidence": "4",
-   "port": "WILLEMSTAD",
-   "port_flag": "CUW",
-   "at_dock": true,
-   "lat": 12.1039,
-   "lon": -68.9408,
-   "area": "Aruba / Curacao / Bonaire"
   },
   {
    "vessel_id": "c917d88b1-1dd9-6246-d59b-52a7bcd0dc34",
@@ -63828,8 +64440,8 @@
    "flag": "VEN",
    "type": "cargo",
    "start": "2026-08-19T01:04:15.000Z",
-   "end": "2026-11-23T05:38:37.000Z",
-   "hours": 2308.572777777778,
+   "end": "2026-11-27T23:31:21.000Z",
+   "hours": 2422.451666666667,
    "confidence": "3",
    "port": "JOSE",
    "port_flag": "VEN",
@@ -63871,23 +64483,6 @@
    "lat": 12.1047,
    "lon": -68.9434,
    "area": "Aruba / Curacao / Bonaire"
-  },
-  {
-   "vessel_id": "b458fc2b1-132c-cf20-a0d0-22b1e078ed78",
-   "name": "ADVENT BAY",
-   "mmsi": "341583001",
-   "flag": "KNA",
-   "type": "other_non_fishing",
-   "start": "2026-08-18T15:07:34.000Z",
-   "end": "2026-09-01T07:25:36.000Z",
-   "hours": 328.30055555555555,
-   "confidence": "4",
-   "port": "AMUAY",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 11.7977,
-   "lon": -70.2858,
-   "area": "Paraguana: Amuay / Cardon"
   },
   {
    "vessel_id": "dd72fb08a-a433-b775-b6c3-88ae70ce0526",
@@ -64287,8 +64882,8 @@
    "flag": "TZA",
    "type": "other_non_fishing",
    "start": "2026-08-12T17:45:58.000Z",
-   "end": "2026-11-25T23:56:54.000Z",
-   "hours": 2526.182222222222,
+   "end": "2026-11-27T20:04:07.000Z",
+   "hours": 2570.3025,
    "confidence": "3",
    "port": "AMUAY",
    "port_flag": "VEN",
@@ -64417,40 +65012,6 @@
    "area": "Aruba / Curacao / Bonaire"
   },
   {
-   "vessel_id": "a3fdf0f9d-d490-c4a9-30cb-3b8eb95de3bd",
-   "name": "HUGUITO",
-   "mmsi": "351166000",
-   "flag": "PAN",
-   "type": "other_non_fishing",
-   "start": "2026-08-10T13:48:35.000Z",
-   "end": "2026-08-31T19:56:16.000Z",
-   "hours": 510.12805555555553,
-   "confidence": "3",
-   "port": "PUERTO LA CRUZ",
-   "port_flag": "VEN",
-   "at_dock": true,
-   "lat": 10.241,
-   "lon": -64.6317,
-   "area": "Jose / Puerto La Cruz"
-  },
-  {
-   "vessel_id": "ce05cb120-0865-bafb-d0ea-e38331a755da",
-   "name": "SIMON,BOLIVAR",
-   "mmsi": "775000011",
-   "flag": "VEN",
-   "type": "other_non_fishing",
-   "start": "2026-08-10T10:27:41.000Z",
-   "end": "2026-08-31T00:33:09.000Z",
-   "hours": 494.0911111111111,
-   "confidence": "4",
-   "port": "PUERTO CABELLO",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.5323,
-   "lon": -67.9849,
-   "area": "El Palito / Puerto Cabello"
-  },
-  {
    "vessel_id": "e82f47205-53f6-5b69-6299-8d39fc2b9fa8",
    "name": "TALISMAN",
    "mmsi": "775998889",
@@ -64483,23 +65044,6 @@
    "lat": 10.2225,
    "lon": -64.665,
    "area": "Jose / Puerto La Cruz"
-  },
-  {
-   "vessel_id": "464036678-8e24-8cea-9182-0eb144bda6fd",
-   "name": "AB \"LOS HERMANOS\"",
-   "mmsi": "541049000",
-   "flag": null,
-   "type": "cargo",
-   "start": "2026-08-09T09:46:26.000Z",
-   "end": "2026-09-01T14:52:16.000Z",
-   "hours": 557.0972222222222,
-   "confidence": "4",
-   "port": "PUERTO CABELLO",
-   "port_flag": "VEN",
-   "at_dock": false,
-   "lat": 10.5385,
-   "lon": -67.9972,
-   "area": "El Palito / Puerto Cabello"
   },
   {
    "vessel_id": "5968f75b2-2004-374a-418c-d2e28a7b2df8",
@@ -64746,8 +65290,8 @@
    "flag": "USA",
    "type": "insufficient_data",
    "start": "2026-08-04T18:27:41.000Z",
-   "end": "2026-11-10T19:38:07.000Z",
-   "hours": 2353.173888888889,
+   "end": "2026-11-26T18:23:41.000Z",
+   "hours": 2735.9333333333334,
    "confidence": "3",
    "port": "FUIK BAAI",
    "port_flag": "CUW",
@@ -64916,8 +65460,8 @@
    "flag": "VEN",
    "type": "cargo",
    "start": "2026-07-30T14:17:24.000Z",
-   "end": "2026-11-24T19:02:40.000Z",
-   "hours": 2812.7544444444443,
+   "end": "2026-11-27T12:21:44.000Z",
+   "hours": 2878.072222222222,
    "confidence": "3",
    "port": "GUANTA",
    "port_flag": "VEN",
@@ -65046,6 +65590,23 @@
    "area": "Aruba / Curacao / Bonaire"
   },
   {
+   "vessel_id": "18fed15ed-dde3-dbc0-d782-6b238eba3859",
+   "name": "X%89",
+   "mmsi": "775992675",
+   "flag": "VEN",
+   "type": "insufficient_data",
+   "start": "2026-07-27T19:57:06.000Z",
+   "end": "2026-11-27T19:41:20.000Z",
+   "hours": 2951.737222222222,
+   "confidence": "3",
+   "port": "PUERTO LA CRUZ",
+   "port_flag": "VEN",
+   "at_dock": false,
+   "lat": 10.2702,
+   "lon": -64.6956,
+   "area": "Jose / Puerto La Cruz"
+  },
+  {
    "vessel_id": "11608ecf4-4472-fa69-daf9-01556ff40b49",
    "name": "ANAFELIZ 1",
    "mmsi": "775998658",
@@ -65103,8 +65664,8 @@
    "flag": "VEN",
    "type": "insufficient_data",
    "start": "2026-07-26T21:57:47.000Z",
-   "end": "2026-11-16T03:15:31.000Z",
-   "hours": 2693.2955555555554,
+   "end": "2026-11-27T20:36:45.000Z",
+   "hours": 2974.6494444444443,
    "confidence": "3",
    "port": "VEN-66",
    "port_flag": "VEN",
@@ -65460,8 +66021,8 @@
    "flag": "USA",
    "type": "insufficient_data",
    "start": "2026-07-15T15:54:18.000Z",
-   "end": "2026-11-25T19:51:09.000Z",
-   "hours": 3195.9475,
+   "end": "2026-11-26T19:14:17.000Z",
+   "hours": 3219.3330555555553,
    "confidence": "3",
    "port": "WILLEMSTAD",
    "port_flag": "CUW",
@@ -65743,40 +66304,6 @@
    "area": "Lake Maracaibo / Bajo Grande"
   },
   {
-   "vessel_id": "2e537f72e-ef64-d485-f205-6f1bd8bc7cdf",
-   "name": "CARMEN D",
-   "mmsi": "775991133",
-   "flag": "VEN",
-   "type": "other_non_fishing",
-   "start": "2026-06-29T09:50:54.000Z",
-   "end": "2026-08-31T22:14:18.000Z",
-   "hours": 1524.39,
-   "confidence": "4",
-   "port": "WILLEMSTAD",
-   "port_flag": "CUW",
-   "at_dock": true,
-   "lat": 12.1092,
-   "lon": -68.9328,
-   "area": "Aruba / Curacao / Bonaire"
-  },
-  {
-   "vessel_id": "9b4c7c442-2467-5079-3849-73b73877525d",
-   "name": "REINA DEL MAR YEMAYA",
-   "mmsi": "775991128",
-   "flag": "VEN",
-   "type": "insufficient_data",
-   "start": "2026-06-29T09:09:58.000Z",
-   "end": "2026-08-31T22:15:58.000Z",
-   "hours": 1525.1,
-   "confidence": "4",
-   "port": "WILLEMSTAD",
-   "port_flag": "CUW",
-   "at_dock": true,
-   "lat": 12.1039,
-   "lon": -68.9408,
-   "area": "Aruba / Curacao / Bonaire"
-  },
-  {
    "vessel_id": "c36f35ac6-6d2c-f8f8-4d84-4152e45375fb",
    "name": "SAN JUAN",
    "mmsi": "775998891",
@@ -66038,8 +66565,8 @@
    "flag": "BLZ",
    "type": "cargo",
    "start": "2026-06-05T16:16:09.000Z",
-   "end": "2026-11-25T23:44:38.000Z",
-   "hours": 4159.474722222222,
+   "end": "2026-11-27T22:53:51.000Z",
+   "hours": 4206.628333333333,
    "confidence": "3",
    "port": "PUNTA GUARANAO",
    "port_flag": "VEN",
@@ -66208,8 +66735,8 @@
    "flag": "NLD",
    "type": "other_non_fishing",
    "start": "2026-05-27T16:56:08.000Z",
-   "end": "2026-11-25T12:51:03.000Z",
-   "hours": 4363.915277777778,
+   "end": "2026-11-27T20:16:20.000Z",
+   "hours": 4419.336666666667,
    "confidence": "3",
    "port": "ARUBA",
    "port_flag": "ABW",
@@ -66225,8 +66752,8 @@
    "flag": "VEN",
    "type": "insufficient_data",
    "start": "2026-05-22T22:52:25.000Z",
-   "end": "2026-11-24T02:15:41.000Z",
-   "hours": 4443.387777777778,
+   "end": "2026-11-27T22:18:14.000Z",
+   "hours": 4535.4302777777775,
    "confidence": "2",
    "port": "PUERTO LA CRUZ",
    "port_flag": "VEN",
@@ -66633,8 +67160,8 @@
    "flag": "GIN",
    "type": "other_non_fishing",
    "start": "2026-04-09T21:12:59.000Z",
-   "end": "2026-11-25T17:34:35.000Z",
-   "hours": 5516.36,
+   "end": "2026-11-26T17:10:39.000Z",
+   "hours": 5539.961111111111,
    "confidence": "3",
    "port": "JOSE",
    "port_flag": "VEN",
@@ -66735,8 +67262,8 @@
    "flag": "USA",
    "type": "other_non_fishing",
    "start": "2026-04-03T18:16:33.000Z",
-   "end": "2026-11-24T19:19:53.000Z",
-   "hours": 5641.055555555556,
+   "end": "2026-11-27T16:38:20.000Z",
+   "hours": 5710.363055555556,
    "confidence": "3",
    "port": "PUERTO LA CRUZ",
    "port_flag": "VEN",
@@ -66939,8 +67466,8 @@
    "flag": "PAN",
    "type": "cargo",
    "start": "2026-03-16T20:51:45.000Z",
-   "end": "2026-11-22T19:21:59.000Z",
-   "hours": 6022.5038888888885,
+   "end": "2026-11-26T22:30:19.000Z",
+   "hours": 6121.642777777778,
    "confidence": "3",
    "port": "GUANTA",
    "port_flag": "VEN",
@@ -68299,8 +68826,8 @@
    "flag": "VEN",
    "type": "insufficient_data",
    "start": "2022-08-21T15:32:53.000Z",
-   "end": "2026-11-24T19:54:51.000Z",
-   "hours": 37348.365900000004,
+   "end": "2026-11-27T17:03:14.000Z",
+   "hours": 37417.50562222223,
    "confidence": "3",
    "port": "GUANTA",
    "port_flag": "VEN",
@@ -68333,8 +68860,8 @@
    "flag": "TZA",
    "type": "other_non_fishing",
    "start": "2022-06-01T02:06:34.000Z",
-   "end": "2026-11-25T23:08:15.000Z",
-   "hours": 39333.02805555556,
+   "end": "2026-11-26T22:26:18.000Z",
+   "hours": 39356.328888888886,
    "confidence": "2",
    "port": "PUNTA CARDON",
    "port_flag": "VEN",
@@ -68516,6 +69043,74 @@
  ],
  "tanker_legs_to_us": [
   {
+   "vessel_id": "ba3e04bd2-2e3a-4275-49f0-44ac3719a4d8",
+   "name": "HANOVER SQUARE",
+   "mmsi": "636019030",
+   "from_port": "JOSE",
+   "from_flag": "VEN",
+   "left": "2026-11-19T21:47:47.000Z",
+   "to_port": "PASCAGOULA",
+   "to_flag": "USA",
+   "arrived": "2026-11-26T22:34:31.000Z",
+   "to_end": "2026-11-26T23:08:08.000Z",
+   "from_ll": [
+    10.2073,
+    -64.7959
+   ],
+   "to_ll": [
+    30.3282,
+    -88.5114
+   ],
+   "type": "other_non_fishing",
+   "identity": {
+    "imo": "9783992",
+    "length_m": 236.1593733333334,
+    "gt": 69180.27,
+    "registry_shiptypes": null,
+    "built": null,
+    "shiptypes": [
+     "OTHER_NON_FISHING"
+    ],
+    "geartypes": [
+     "TANKER"
+    ]
+   }
+  },
+  {
+   "vessel_id": "b1a493041-10a4-46e6-0037-d6e749575ac5",
+   "name": "SOCRATES",
+   "mmsi": "636013615",
+   "from_port": "BULLENBAY",
+   "from_flag": "CUW",
+   "left": "2026-11-19T23:18:29.000Z",
+   "to_port": "NEW YORK",
+   "to_flag": "USA",
+   "arrived": "2026-11-26T00:07:04.000Z",
+   "to_end": "2026-11-26T07:08:51.000Z",
+   "from_ll": [
+    12.1953,
+    -69.0316
+   ],
+   "to_ll": [
+    40.5857,
+    -74.0282
+   ],
+   "type": "other_non_fishing",
+   "identity": {
+    "imo": "9390692",
+    "length_m": 197.4112323066192,
+    "gt": 41676,
+    "registry_shiptypes": null,
+    "built": null,
+    "shiptypes": [
+     "OTHER_NON_FISHING"
+    ],
+    "geartypes": [
+     "TANKER"
+    ]
+   }
+  },
+  {
    "vessel_id": "79c8b8453-3579-98f4-6c2c-3b13f76de3e1",
    "name": "NAVE PHOTON",
    "mmsi": "352004479",
@@ -68695,7 +69290,7 @@
    "to_port": "PORT NECHES",
    "to_flag": "USA",
    "arrived": "2026-11-24T08:24:23.000Z",
-   "to_end": "2026-11-24T09:08:23.000Z",
+   "to_end": "2026-11-26T09:36:20.000Z",
    "from_ll": [
     10.7677,
     -71.5818
@@ -68729,7 +69324,7 @@
    "to_port": "PASCAGOULA",
    "to_flag": "USA",
    "arrived": "2026-11-23T23:56:31.000Z",
-   "to_end": "2026-11-25T23:54:25.000Z",
+   "to_end": "2026-11-27T19:11:25.000Z",
    "from_ll": [
     17.4786,
     -63.0286
@@ -69251,7 +69846,7 @@
    "type": "other_non_fishing",
    "identity": {
     "imo": "9472622",
-    "length_m": 232.25012799999996,
+    "length_m": 264.97186666666664,
     "gt": 61336,
     "registry_shiptypes": null,
     "built": null,
@@ -70072,8 +70667,8 @@
     "registry_shiptypes": null,
     "built": null,
     "shiptypes": [
-     "OTHER_NON_FISHING",
-     "INACTIVE"
+     "INACTIVE",
+     "OTHER_NON_FISHING"
     ],
     "geartypes": [
      "TANKER",
@@ -70817,7 +71412,7 @@
    "type": "other_non_fishing",
    "identity": {
     "imo": "9377652",
-    "length_m": 184.70897324985054,
+    "length_m": 187.20292482928164,
     "gt": 23248,
     "registry_shiptypes": null,
     "built": null,
@@ -71816,40 +72411,6 @@
    }
   },
   {
-   "vessel_id": "cf00492d5-5e8f-b9d3-d42d-b64234ab54b0",
-   "name": "ELANDRA CEDAR",
-   "mmsi": "538011450",
-   "from_port": "AMUAY",
-   "from_flag": "VEN",
-   "left": "2026-09-01T23:23:28.000Z",
-   "to_port": "HOUSTON",
-   "to_flag": "USA",
-   "arrived": "2026-09-11T22:34:00.000Z",
-   "to_end": "2026-09-15T13:14:06.000Z",
-   "from_ll": [
-    11.7717,
-    -70.315
-   ],
-   "to_ll": [
-    29.2316,
-    -94.4511
-   ],
-   "type": "other_non_fishing",
-   "identity": {
-    "imo": "1074723",
-    "length_m": 207.91637999999986,
-    "gt": 43844.19620440486,
-    "registry_shiptypes": null,
-    "built": null,
-    "shiptypes": [
-     "OTHER_NON_FISHING"
-    ],
-    "geartypes": [
-     "TANKER"
-    ]
-   }
-  },
-  {
    "vessel_id": "93ff72a32-232a-43b5-38e4-a560f65e0f13",
    "name": "PRIMEWAY",
    "mmsi": "636019117",
@@ -72077,40 +72638,6 @@
     "imo": "9773753",
     "length_m": 175.5687544402284,
     "gt": 30040,
-    "registry_shiptypes": null,
-    "built": null,
-    "shiptypes": [
-     "OTHER_NON_FISHING"
-    ],
-    "geartypes": [
-     "TANKER"
-    ]
-   }
-  },
-  {
-   "vessel_id": "6adc64ab2-2d41-cb92-227f-f039ab2feb97",
-   "name": "CLEAROCEAN FUKU",
-   "mmsi": "563212600",
-   "from_port": "VE JOT",
-   "from_flag": "VEN",
-   "left": "2026-08-31T22:08:44.000Z",
-   "to_port": "CORPUS CHRISTI",
-   "to_flag": "USA",
-   "arrived": "2026-09-07T16:15:11.000Z",
-   "to_end": "2026-09-11T03:22:47.000Z",
-   "from_ll": [
-    10.1898,
-    -64.8322
-   ],
-   "to_ll": [
-    27.7951,
-    -97.389
-   ],
-   "type": "other_non_fishing",
-   "identity": {
-    "imo": "9407287",
-    "length_m": 223.76414433734942,
-    "gt": 46050.983888888884,
     "registry_shiptypes": null,
     "built": null,
     "shiptypes": [
@@ -72664,77 +73191,77 @@
      "TANKER"
     ]
    }
-  },
-  {
-   "vessel_id": "5191c6a85-5584-17d2-f2b9-ea31049fd248",
-   "name": "NAVE COSMOS",
-   "mmsi": "352003298",
-   "from_port": "JOSE VENEZUELA",
-   "from_flag": "VEN",
-   "left": "2026-08-01T23:20:51.000Z",
-   "to_port": "PASCAGOULA",
-   "to_flag": "USA",
-   "arrived": "2026-08-08T16:52:03.000Z",
-   "to_end": "2026-08-10T19:55:02.000Z",
-   "from_ll": [
-    10.2044,
-    -64.826
-   ],
-   "to_ll": [
-    30.1076,
-    -88.5253
-   ],
-   "type": "other_non_fishing",
-   "identity": {
-    "imo": "9971707",
-    "length_m": 234.99072666666675,
-    "gt": 60119.58,
-    "registry_shiptypes": null,
-    "built": null,
-    "shiptypes": [
-     "OTHER_NON_FISHING"
-    ],
-    "geartypes": [
-     "TANKER"
-    ]
-   }
-  },
-  {
-   "vessel_id": "8ddc37b4d-d73c-4adb-4372-907e21773d60",
-   "name": "ANTALYA",
-   "mmsi": "538012206",
-   "from_port": "WILLEMSTAD",
-   "from_flag": "CUW",
-   "left": "2026-08-01T21:41:03.000Z",
-   "to_port": "CORPUS CHRISTI",
-   "to_flag": "USA",
-   "arrived": "2026-08-07T21:12:19.000Z",
-   "to_end": "2026-08-11T16:46:43.000Z",
-   "from_ll": [
-    12.1047,
-    -68.9434
-   ],
-   "to_ll": [
-    27.7697,
-    -96.854
-   ],
-   "type": "other_non_fishing",
-   "identity": {
-    "imo": "9747338",
-    "length_m": 222.56521999999973,
-    "gt": 48029.916666666664,
-    "registry_shiptypes": null,
-    "built": null,
-    "shiptypes": [
-     "OTHER_NON_FISHING"
-    ],
-    "geartypes": [
-     "TANKER"
-    ]
-   }
   }
  ],
  "legs_to_us": [
+  {
+   "vessel_id": "ba3e04bd2-2e3a-4275-49f0-44ac3719a4d8",
+   "name": "HANOVER SQUARE",
+   "mmsi": "636019030",
+   "from_port": "JOSE",
+   "from_flag": "VEN",
+   "left": "2026-11-19T21:47:47.000Z",
+   "to_port": "PASCAGOULA",
+   "to_flag": "USA",
+   "arrived": "2026-11-26T22:34:31.000Z",
+   "to_end": "2026-11-26T23:08:08.000Z",
+   "from_ll": [
+    10.2073,
+    -64.7959
+   ],
+   "to_ll": [
+    30.3282,
+    -88.5114
+   ],
+   "type": "other_non_fishing",
+   "identity": {
+    "imo": "9783992",
+    "length_m": 236.1593733333334,
+    "gt": 69180.27,
+    "registry_shiptypes": null,
+    "built": null,
+    "shiptypes": [
+     "OTHER_NON_FISHING"
+    ],
+    "geartypes": [
+     "TANKER"
+    ]
+   }
+  },
+  {
+   "vessel_id": "b1a493041-10a4-46e6-0037-d6e749575ac5",
+   "name": "SOCRATES",
+   "mmsi": "636013615",
+   "from_port": "BULLENBAY",
+   "from_flag": "CUW",
+   "left": "2026-11-19T23:18:29.000Z",
+   "to_port": "NEW YORK",
+   "to_flag": "USA",
+   "arrived": "2026-11-26T00:07:04.000Z",
+   "to_end": "2026-11-26T07:08:51.000Z",
+   "from_ll": [
+    12.1953,
+    -69.0316
+   ],
+   "to_ll": [
+    40.5857,
+    -74.0282
+   ],
+   "type": "other_non_fishing",
+   "identity": {
+    "imo": "9390692",
+    "length_m": 197.4112323066192,
+    "gt": 41676,
+    "registry_shiptypes": null,
+    "built": null,
+    "shiptypes": [
+     "OTHER_NON_FISHING"
+    ],
+    "geartypes": [
+     "TANKER"
+    ]
+   }
+  },
   {
    "vessel_id": "79c8b8453-3579-98f4-6c2c-3b13f76de3e1",
    "name": "NAVE PHOTON",
@@ -72915,7 +73442,7 @@
    "to_port": "PORT NECHES",
    "to_flag": "USA",
    "arrived": "2026-11-24T08:24:23.000Z",
-   "to_end": "2026-11-24T09:08:23.000Z",
+   "to_end": "2026-11-26T09:36:20.000Z",
    "from_ll": [
     10.7677,
     -71.5818
@@ -72949,7 +73476,7 @@
    "to_port": "PASCAGOULA",
    "to_flag": "USA",
    "arrived": "2026-11-23T23:56:31.000Z",
-   "to_end": "2026-11-25T23:54:25.000Z",
+   "to_end": "2026-11-27T19:11:25.000Z",
    "from_ll": [
     17.4786,
     -63.0286
@@ -73576,7 +74103,7 @@
    "type": "other_non_fishing",
    "identity": {
     "imo": "9472622",
-    "length_m": 232.25012799999996,
+    "length_m": 264.97186666666664,
     "gt": 61336,
     "registry_shiptypes": null,
     "built": null,
@@ -74481,8 +75008,8 @@
     "registry_shiptypes": null,
     "built": null,
     "shiptypes": [
-     "OTHER_NON_FISHING",
-     "INACTIVE"
+     "INACTIVE",
+     "OTHER_NON_FISHING"
     ],
     "geartypes": [
      "TANKER",
@@ -75268,7 +75795,7 @@
    "type": "other_non_fishing",
    "identity": {
     "imo": "9377652",
-    "length_m": 184.70897324985054,
+    "length_m": 187.20292482928164,
     "gt": 23248,
     "registry_shiptypes": null,
     "built": null,
@@ -76393,40 +76920,6 @@
    }
   },
   {
-   "vessel_id": "cf00492d5-5e8f-b9d3-d42d-b64234ab54b0",
-   "name": "ELANDRA CEDAR",
-   "mmsi": "538011450",
-   "from_port": "AMUAY",
-   "from_flag": "VEN",
-   "left": "2026-09-01T23:23:28.000Z",
-   "to_port": "HOUSTON",
-   "to_flag": "USA",
-   "arrived": "2026-09-11T22:34:00.000Z",
-   "to_end": "2026-09-15T13:14:06.000Z",
-   "from_ll": [
-    11.7717,
-    -70.315
-   ],
-   "to_ll": [
-    29.2316,
-    -94.4511
-   ],
-   "type": "other_non_fishing",
-   "identity": {
-    "imo": "1074723",
-    "length_m": 207.91637999999986,
-    "gt": 43844.19620440486,
-    "registry_shiptypes": null,
-    "built": null,
-    "shiptypes": [
-     "OTHER_NON_FISHING"
-    ],
-    "geartypes": [
-     "TANKER"
-    ]
-   }
-  },
-  {
    "vessel_id": "93ff72a32-232a-43b5-38e4-a560f65e0f13",
    "name": "PRIMEWAY",
    "mmsi": "636019117",
@@ -76696,40 +77189,6 @@
     "imo": "9773753",
     "length_m": 175.5687544402284,
     "gt": 30040,
-    "registry_shiptypes": null,
-    "built": null,
-    "shiptypes": [
-     "OTHER_NON_FISHING"
-    ],
-    "geartypes": [
-     "TANKER"
-    ]
-   }
-  },
-  {
-   "vessel_id": "6adc64ab2-2d41-cb92-227f-f039ab2feb97",
-   "name": "CLEAROCEAN FUKU",
-   "mmsi": "563212600",
-   "from_port": "VE JOT",
-   "from_flag": "VEN",
-   "left": "2026-08-31T22:08:44.000Z",
-   "to_port": "CORPUS CHRISTI",
-   "to_flag": "USA",
-   "arrived": "2026-09-07T16:15:11.000Z",
-   "to_end": "2026-09-11T03:22:47.000Z",
-   "from_ll": [
-    10.1898,
-    -64.8322
-   ],
-   "to_ll": [
-    27.7951,
-    -97.389
-   ],
-   "type": "other_non_fishing",
-   "identity": {
-    "imo": "9407287",
-    "length_m": 223.76414433734942,
-    "gt": 46050.983888888884,
     "registry_shiptypes": null,
     "built": null,
     "shiptypes": [
@@ -77367,98 +77826,869 @@
     -80.085
    ],
    "type": "cargo"
-  },
+  }
+ ],
+ "legs_all": [
   {
-   "vessel_id": "5191c6a85-5584-17d2-f2b9-ea31049fd248",
-   "name": "NAVE COSMOS",
-   "mmsi": "352003298",
-   "from_port": "JOSE VENEZUELA",
-   "from_flag": "VEN",
-   "left": "2026-08-01T23:20:51.000Z",
-   "to_port": "PASCAGOULA",
-   "to_flag": "USA",
-   "arrived": "2026-08-08T16:52:03.000Z",
-   "to_end": "2026-08-10T19:55:02.000Z",
+   "vessel_id": "cfb5bf7b3-3482-54d9-0781-f7fd34b8862e",
+   "name": "NACC STAR",
+   "mmsi": "255806061",
+   "from_port": "ORANJESTAD",
+   "from_flag": "ABW",
+   "left": "2026-11-22T03:55:33.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T22:41:09.000Z",
+   "to_end": "2026-11-27T23:56:30.000Z",
    "from_ll": [
-    10.2044,
-    -64.826
+    12.5092,
+    -70.0337
    ],
    "to_ll": [
-    30.1076,
-    -88.5253
-   ],
-   "type": "other_non_fishing",
-   "identity": {
-    "imo": "9971707",
-    "length_m": 234.99072666666675,
-    "gt": 60119.58,
-    "registry_shiptypes": null,
-    "built": null,
-    "shiptypes": [
-     "OTHER_NON_FISHING"
-    ],
-    "geartypes": [
-     "TANKER"
-    ]
-   }
+    6.8227,
+    -58.168
+   ]
   },
   {
-   "vessel_id": "1d8a94ace-e39e-87fc-b560-ff76933de116",
-   "name": "HEIDRUN",
-   "mmsi": "304918000",
-   "from_port": "GUANTA",
-   "from_flag": "VEN",
-   "left": "2026-08-01T15:42:16.000Z",
-   "to_port": "HOUSTON",
-   "to_flag": "USA",
-   "arrived": "2026-08-08T15:09:56.000Z",
-   "to_end": "2026-08-14T01:02:47.000Z",
+   "vessel_id": "cfb5bf7b3-3482-54d9-0781-f7fd34b8862e",
+   "name": "NACC STAR",
+   "mmsi": "255806061",
+   "from_port": "FUIK BAAI",
+   "from_flag": "CUW",
+   "left": "2026-11-23T15:43:03.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T22:41:09.000Z",
+   "to_end": "2026-11-27T23:56:30.000Z",
    "from_ll": [
-    10.2754,
-    -64.5709
+    12.0513,
+    -68.8319
    ],
    "to_ll": [
-    29.6081,
-    -94.9529
-   ],
-   "type": "cargo"
+    6.8227,
+    -58.168
+   ]
   },
   {
-   "vessel_id": "8ddc37b4d-d73c-4adb-4372-907e21773d60",
-   "name": "ANTALYA",
-   "mmsi": "538012206",
+   "vessel_id": "5fa4fbfd5-519d-9cfc-1b31-dbcafd697832",
+   "name": "ACIER",
+   "mmsi": "235105439",
+   "from_port": "CARACAS BAY",
+   "from_flag": "CUW",
+   "left": "2026-11-22T22:27:02.000Z",
+   "to_port": "SANTA MARTA",
+   "to_flag": "COL",
+   "arrived": "2026-11-27T20:53:21.000Z",
+   "to_end": "2026-11-27T22:11:13.000Z",
+   "from_ll": [
+    12.0708,
+    -68.8623
+   ],
+   "to_ll": [
+    11.2519,
+    -74.2161
+   ]
+  },
+  {
+   "vessel_id": "5fa4fbfd5-519d-9cfc-1b31-dbcafd697832",
+   "name": "ACIER",
+   "mmsi": "235105439",
+   "from_port": "ARUBA",
+   "from_flag": "ABW",
+   "left": "2026-11-25T20:27:21.000Z",
+   "to_port": "SANTA MARTA",
+   "to_flag": "COL",
+   "arrived": "2026-11-27T20:53:21.000Z",
+   "to_end": "2026-11-27T22:11:13.000Z",
+   "from_ll": [
+    12.479,
+    -69.9963
+   ],
+   "to_ll": [
+    11.2519,
+    -74.2161
+   ]
+  },
+  {
+   "vessel_id": "01cbbd0e2-293b-e6dc-ecc9-964c56e92339",
+   "name": "GRACES",
+   "mmsi": "261009966",
+   "from_port": "ARUBA",
+   "from_flag": "ABW",
+   "left": "2026-11-22T15:46:16.000Z",
+   "to_port": "CARTAGENA",
+   "to_flag": "COL",
+   "arrived": "2026-11-27T17:00:03.000Z",
+   "to_end": "2026-11-27T22:16:59.000Z",
+   "from_ll": [
+    12.479,
+    -69.9963
+   ],
+   "to_ll": [
+    10.3812,
+    -75.5582
+   ]
+  },
+  {
+   "vessel_id": "081fef673-3e73-6630-4725-ae96e2ce33aa",
+   "name": "SAN JACINTO II",
+   "mmsi": "730002456",
+   "from_port": "AMUAY",
+   "from_flag": "VEN",
+   "left": "2026-11-25T08:04:27.000Z",
+   "to_port": "CARTAGENA",
+   "to_flag": "COL",
+   "arrived": "2026-11-27T13:44:48.000Z",
+   "to_end": "2026-11-27T14:45:28.000Z",
+   "from_ll": [
+    11.7717,
+    -70.315
+   ],
+   "to_ll": [
+    10.3054,
+    -75.5639
+   ]
+  },
+  {
+   "vessel_id": "6b927cc8b-bf41-1334-3d53-8646a5db81c1",
+   "name": "CRYSTAL A",
+   "mmsi": "563166700",
    "from_port": "WILLEMSTAD",
    "from_flag": "CUW",
-   "left": "2026-08-01T21:41:03.000Z",
-   "to_port": "CORPUS CHRISTI",
-   "to_flag": "USA",
-   "arrived": "2026-08-07T21:12:19.000Z",
-   "to_end": "2026-08-11T16:46:43.000Z",
+   "left": "2026-11-24T03:46:10.000Z",
+   "to_port": "CARTAGENA",
+   "to_flag": "COL",
+   "arrived": "2026-11-27T09:41:20.000Z",
+   "to_end": "2026-11-27T10:56:30.000Z",
    "from_ll": [
     12.1047,
     -68.9434
    ],
    "to_ll": [
-    27.7697,
-    -96.854
+    10.3054,
+    -75.5639
+   ]
+  },
+  {
+   "vessel_id": "6b927cc8b-bf41-1334-3d53-8646a5db81c1",
+   "name": "CRYSTAL A",
+   "mmsi": "563166700",
+   "from_port": "ORANJESTAD",
+   "from_flag": "ABW",
+   "left": "2026-11-25T23:31:48.000Z",
+   "to_port": "CARTAGENA",
+   "to_flag": "COL",
+   "arrived": "2026-11-27T09:41:20.000Z",
+   "to_end": "2026-11-27T10:56:30.000Z",
+   "from_ll": [
+    12.498,
+    -70.0173
    ],
-   "type": "other_non_fishing",
-   "identity": {
-    "imo": "9747338",
-    "length_m": 222.56521999999973,
-    "gt": 48029.916666666664,
-    "registry_shiptypes": null,
-    "built": null,
-    "shiptypes": [
-     "OTHER_NON_FISHING"
-    ],
-    "geartypes": [
-     "TANKER"
-    ]
-   }
-  }
- ],
- "legs_all": [
+   "to_ll": [
+    10.3054,
+    -75.5639
+   ]
+  },
+  {
+   "vessel_id": "85b406b2f-f1f8-8adb-dc72-10fab77895e9",
+   "name": "EMPRENDEDORA",
+   "mmsi": "775130000",
+   "from_port": "GUANTA",
+   "from_flag": "VEN",
+   "left": "2026-10-09T04:09:21.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T09:34:26.000Z",
+   "to_end": "2026-11-27T23:20:15.000Z",
+   "from_ll": [
+    10.2754,
+    -64.5709
+   ],
+   "to_ll": [
+    6.8227,
+    -58.168
+   ]
+  },
+  {
+   "vessel_id": "85b406b2f-f1f8-8adb-dc72-10fab77895e9",
+   "name": "EMPRENDEDORA",
+   "mmsi": "775130000",
+   "from_port": "VEN-23",
+   "from_flag": "VEN",
+   "left": "2026-10-10T03:10:50.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T09:34:26.000Z",
+   "to_end": "2026-11-27T23:20:15.000Z",
+   "from_ll": [
+    10.8965,
+    -64.0965
+   ],
+   "to_ll": [
+    6.8227,
+    -58.168
+   ]
+  },
+  {
+   "vessel_id": "85b406b2f-f1f8-8adb-dc72-10fab77895e9",
+   "name": "EMPRENDEDORA",
+   "mmsi": "775130000",
+   "from_port": "GUANTA",
+   "from_flag": "VEN",
+   "left": "2026-10-11T01:54:14.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T09:34:26.000Z",
+   "to_end": "2026-11-27T23:20:15.000Z",
+   "from_ll": [
+    10.2754,
+    -64.5709
+   ],
+   "to_ll": [
+    6.8227,
+    -58.168
+   ]
+  },
+  {
+   "vessel_id": "85b406b2f-f1f8-8adb-dc72-10fab77895e9",
+   "name": "EMPRENDEDORA",
+   "mmsi": "775130000",
+   "from_port": "VEN-23",
+   "from_flag": "VEN",
+   "left": "2026-10-12T01:27:33.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T09:34:26.000Z",
+   "to_end": "2026-11-27T23:20:15.000Z",
+   "from_ll": [
+    10.8965,
+    -64.0965
+   ],
+   "to_ll": [
+    6.8227,
+    -58.168
+   ]
+  },
+  {
+   "vessel_id": "85b406b2f-f1f8-8adb-dc72-10fab77895e9",
+   "name": "EMPRENDEDORA",
+   "mmsi": "775130000",
+   "from_port": "GUANTA",
+   "from_flag": "VEN",
+   "left": "2026-10-15T04:05:26.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T09:34:26.000Z",
+   "to_end": "2026-11-27T23:20:15.000Z",
+   "from_ll": [
+    10.2754,
+    -64.5709
+   ],
+   "to_ll": [
+    6.8227,
+    -58.168
+   ]
+  },
+  {
+   "vessel_id": "85b406b2f-f1f8-8adb-dc72-10fab77895e9",
+   "name": "EMPRENDEDORA",
+   "mmsi": "775130000",
+   "from_port": "VEN-23",
+   "from_flag": "VEN",
+   "left": "2026-10-16T02:11:13.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T09:34:26.000Z",
+   "to_end": "2026-11-27T23:20:15.000Z",
+   "from_ll": [
+    10.8965,
+    -64.0965
+   ],
+   "to_ll": [
+    6.8227,
+    -58.168
+   ]
+  },
+  {
+   "vessel_id": "85b406b2f-f1f8-8adb-dc72-10fab77895e9",
+   "name": "EMPRENDEDORA",
+   "mmsi": "775130000",
+   "from_port": "GUANTA",
+   "from_flag": "VEN",
+   "left": "2026-10-21T03:00:25.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T09:34:26.000Z",
+   "to_end": "2026-11-27T23:20:15.000Z",
+   "from_ll": [
+    10.2754,
+    -64.5709
+   ],
+   "to_ll": [
+    6.8227,
+    -58.168
+   ]
+  },
+  {
+   "vessel_id": "85b406b2f-f1f8-8adb-dc72-10fab77895e9",
+   "name": "EMPRENDEDORA",
+   "mmsi": "775130000",
+   "from_port": "VEN-23",
+   "from_flag": "VEN",
+   "left": "2026-10-22T01:47:47.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T09:34:26.000Z",
+   "to_end": "2026-11-27T23:20:15.000Z",
+   "from_ll": [
+    10.8965,
+    -64.0965
+   ],
+   "to_ll": [
+    6.8227,
+    -58.168
+   ]
+  },
+  {
+   "vessel_id": "85b406b2f-f1f8-8adb-dc72-10fab77895e9",
+   "name": "EMPRENDEDORA",
+   "mmsi": "775130000",
+   "from_port": "GUANTA",
+   "from_flag": "VEN",
+   "left": "2026-10-23T01:45:08.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T09:34:26.000Z",
+   "to_end": "2026-11-27T23:20:15.000Z",
+   "from_ll": [
+    10.2754,
+    -64.5709
+   ],
+   "to_ll": [
+    6.8227,
+    -58.168
+   ]
+  },
+  {
+   "vessel_id": "85b406b2f-f1f8-8adb-dc72-10fab77895e9",
+   "name": "EMPRENDEDORA",
+   "mmsi": "775130000",
+   "from_port": "VEN-23",
+   "from_flag": "VEN",
+   "left": "2026-10-24T01:43:18.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T09:34:26.000Z",
+   "to_end": "2026-11-27T23:20:15.000Z",
+   "from_ll": [
+    10.8965,
+    -64.0965
+   ],
+   "to_ll": [
+    6.8227,
+    -58.168
+   ]
+  },
+  {
+   "vessel_id": "85b406b2f-f1f8-8adb-dc72-10fab77895e9",
+   "name": "EMPRENDEDORA",
+   "mmsi": "775130000",
+   "from_port": "GUANTA",
+   "from_flag": "VEN",
+   "left": "2026-10-29T03:16:41.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T09:34:26.000Z",
+   "to_end": "2026-11-27T23:20:15.000Z",
+   "from_ll": [
+    10.2754,
+    -64.5709
+   ],
+   "to_ll": [
+    6.8227,
+    -58.168
+   ]
+  },
+  {
+   "vessel_id": "85b406b2f-f1f8-8adb-dc72-10fab77895e9",
+   "name": "EMPRENDEDORA",
+   "mmsi": "775130000",
+   "from_port": "VEN-23",
+   "from_flag": "VEN",
+   "left": "2026-10-30T02:51:39.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T09:34:26.000Z",
+   "to_end": "2026-11-27T23:20:15.000Z",
+   "from_ll": [
+    10.8965,
+    -64.0965
+   ],
+   "to_ll": [
+    6.8227,
+    -58.168
+   ]
+  },
+  {
+   "vessel_id": "85b406b2f-f1f8-8adb-dc72-10fab77895e9",
+   "name": "EMPRENDEDORA",
+   "mmsi": "775130000",
+   "from_port": "GUANTA",
+   "from_flag": "VEN",
+   "left": "2026-11-04T01:27:34.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T09:34:26.000Z",
+   "to_end": "2026-11-27T23:20:15.000Z",
+   "from_ll": [
+    10.2754,
+    -64.5709
+   ],
+   "to_ll": [
+    6.8227,
+    -58.168
+   ]
+  },
+  {
+   "vessel_id": "85b406b2f-f1f8-8adb-dc72-10fab77895e9",
+   "name": "EMPRENDEDORA",
+   "mmsi": "775130000",
+   "from_port": "VEN-23",
+   "from_flag": "VEN",
+   "left": "2026-11-05T02:14:38.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T09:34:26.000Z",
+   "to_end": "2026-11-27T23:20:15.000Z",
+   "from_ll": [
+    10.8965,
+    -64.0965
+   ],
+   "to_ll": [
+    6.8227,
+    -58.168
+   ]
+  },
+  {
+   "vessel_id": "85b406b2f-f1f8-8adb-dc72-10fab77895e9",
+   "name": "EMPRENDEDORA",
+   "mmsi": "775130000",
+   "from_port": "GUANTA",
+   "from_flag": "VEN",
+   "left": "2026-11-06T02:32:05.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T09:34:26.000Z",
+   "to_end": "2026-11-27T23:20:15.000Z",
+   "from_ll": [
+    10.2754,
+    -64.5709
+   ],
+   "to_ll": [
+    6.8227,
+    -58.168
+   ]
+  },
+  {
+   "vessel_id": "85b406b2f-f1f8-8adb-dc72-10fab77895e9",
+   "name": "EMPRENDEDORA",
+   "mmsi": "775130000",
+   "from_port": "VEN-23",
+   "from_flag": "VEN",
+   "left": "2026-11-07T02:09:25.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T09:34:26.000Z",
+   "to_end": "2026-11-27T23:20:15.000Z",
+   "from_ll": [
+    10.8965,
+    -64.0965
+   ],
+   "to_ll": [
+    6.8227,
+    -58.168
+   ]
+  },
+  {
+   "vessel_id": "85b406b2f-f1f8-8adb-dc72-10fab77895e9",
+   "name": "EMPRENDEDORA",
+   "mmsi": "775130000",
+   "from_port": "GUANTA",
+   "from_flag": "VEN",
+   "left": "2026-11-12T03:22:41.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T09:34:26.000Z",
+   "to_end": "2026-11-27T23:20:15.000Z",
+   "from_ll": [
+    10.2754,
+    -64.5709
+   ],
+   "to_ll": [
+    6.8227,
+    -58.168
+   ]
+  },
+  {
+   "vessel_id": "85b406b2f-f1f8-8adb-dc72-10fab77895e9",
+   "name": "EMPRENDEDORA",
+   "mmsi": "775130000",
+   "from_port": "VEN-23",
+   "from_flag": "VEN",
+   "left": "2026-11-13T02:55:01.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T09:34:26.000Z",
+   "to_end": "2026-11-27T23:20:15.000Z",
+   "from_ll": [
+    10.8965,
+    -64.0965
+   ],
+   "to_ll": [
+    6.8227,
+    -58.168
+   ]
+  },
+  {
+   "vessel_id": "85b406b2f-f1f8-8adb-dc72-10fab77895e9",
+   "name": "EMPRENDEDORA",
+   "mmsi": "775130000",
+   "from_port": "GUANTA",
+   "from_flag": "VEN",
+   "left": "2026-11-14T02:07:46.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T09:34:26.000Z",
+   "to_end": "2026-11-27T23:20:15.000Z",
+   "from_ll": [
+    10.2754,
+    -64.5709
+   ],
+   "to_ll": [
+    6.8227,
+    -58.168
+   ]
+  },
+  {
+   "vessel_id": "85b406b2f-f1f8-8adb-dc72-10fab77895e9",
+   "name": "EMPRENDEDORA",
+   "mmsi": "775130000",
+   "from_port": "VEN-23",
+   "from_flag": "VEN",
+   "left": "2026-11-15T02:17:42.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T09:34:26.000Z",
+   "to_end": "2026-11-27T23:20:15.000Z",
+   "from_ll": [
+    10.8965,
+    -64.0965
+   ],
+   "to_ll": [
+    6.8227,
+    -58.168
+   ]
+  },
+  {
+   "vessel_id": "85b406b2f-f1f8-8adb-dc72-10fab77895e9",
+   "name": "EMPRENDEDORA",
+   "mmsi": "775130000",
+   "from_port": "GUANTA",
+   "from_flag": "VEN",
+   "left": "2026-11-16T02:50:30.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T09:34:26.000Z",
+   "to_end": "2026-11-27T23:20:15.000Z",
+   "from_ll": [
+    10.2754,
+    -64.5709
+   ],
+   "to_ll": [
+    6.8227,
+    -58.168
+   ]
+  },
+  {
+   "vessel_id": "85b406b2f-f1f8-8adb-dc72-10fab77895e9",
+   "name": "EMPRENDEDORA",
+   "mmsi": "775130000",
+   "from_port": "VEN-23",
+   "from_flag": "VEN",
+   "left": "2026-11-17T02:18:03.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T09:34:26.000Z",
+   "to_end": "2026-11-27T23:20:15.000Z",
+   "from_ll": [
+    10.8965,
+    -64.0965
+   ],
+   "to_ll": [
+    6.8227,
+    -58.168
+   ]
+  },
+  {
+   "vessel_id": "85b406b2f-f1f8-8adb-dc72-10fab77895e9",
+   "name": "EMPRENDEDORA",
+   "mmsi": "775130000",
+   "from_port": "GUANTA",
+   "from_flag": "VEN",
+   "left": "2026-11-18T12:10:57.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T09:34:26.000Z",
+   "to_end": "2026-11-27T23:20:15.000Z",
+   "from_ll": [
+    10.2754,
+    -64.5709
+   ],
+   "to_ll": [
+    6.8227,
+    -58.168
+   ]
+  },
+  {
+   "vessel_id": "85b406b2f-f1f8-8adb-dc72-10fab77895e9",
+   "name": "EMPRENDEDORA",
+   "mmsi": "775130000",
+   "from_port": "AMUAY",
+   "from_flag": "VEN",
+   "left": "2026-11-21T03:24:37.000Z",
+   "to_port": "GEORGETOWN",
+   "to_flag": "GUY",
+   "arrived": "2026-11-27T09:34:26.000Z",
+   "to_end": "2026-11-27T23:20:15.000Z",
+   "from_ll": [
+    11.8053,
+    -70.315
+   ],
+   "to_ll": [
+    6.8227,
+    -58.168
+   ]
+  },
+  {
+   "vessel_id": "4c7b3e2a4-4fa4-acab-f7aa-54c9afa51194",
+   "name": "MSC LANGSAR",
+   "mmsi": "636020781",
+   "from_port": "LA GUAIRA",
+   "from_flag": "VEN",
+   "left": "2026-11-01T06:53:17.000Z",
+   "to_port": "MANZANILLO",
+   "to_flag": "PAN",
+   "arrived": "2026-11-27T09:08:27.000Z",
+   "to_end": "2026-11-27T12:16:17.000Z",
+   "from_ll": [
+    10.6343,
+    -66.9482
+   ],
+   "to_ll": [
+    9.4625,
+    -79.8772
+   ]
+  },
+  {
+   "vessel_id": "4c7b3e2a4-4fa4-acab-f7aa-54c9afa51194",
+   "name": "MSC LANGSAR",
+   "mmsi": "636020781",
+   "from_port": "LA GUAIRA",
+   "from_flag": "VEN",
+   "left": "2026-11-08T21:28:57.000Z",
+   "to_port": "MANZANILLO",
+   "to_flag": "PAN",
+   "arrived": "2026-11-27T09:08:27.000Z",
+   "to_end": "2026-11-27T12:16:17.000Z",
+   "from_ll": [
+    10.6343,
+    -66.9482
+   ],
+   "to_ll": [
+    9.4625,
+    -79.8772
+   ]
+  },
+  {
+   "vessel_id": "4c7b3e2a4-4fa4-acab-f7aa-54c9afa51194",
+   "name": "MSC LANGSAR",
+   "mmsi": "636020781",
+   "from_port": "PUERTO CABELLO",
+   "from_flag": "VEN",
+   "left": "2026-11-24T06:23:38.000Z",
+   "to_port": "MANZANILLO",
+   "to_flag": "PAN",
+   "arrived": "2026-11-27T09:08:27.000Z",
+   "to_end": "2026-11-27T12:16:17.000Z",
+   "from_ll": [
+    10.5323,
+    -67.9849
+   ],
+   "to_ll": [
+    9.4625,
+    -79.8772
+   ]
+  },
+  {
+   "vessel_id": "bd524133c-cc0f-ce6f-a66b-d95c44e0a8e7",
+   "name": "MING TAI 8",
+   "mmsi": "352004907",
+   "from_port": "ET BG II",
+   "from_flag": "VEN",
+   "left": "2026-09-23T10:10:40.000Z",
+   "to_port": "SINGAPORE",
+   "to_flag": "SGP",
+   "arrived": "2026-11-27T05:05:12.000Z",
+   "to_end": "2026-11-27T20:35:26.000Z",
+   "from_ll": [
+    8.6041,
+    -61.7444
+   ],
+   "to_ll": [
+    1.2311,
+    103.8888
+   ]
+  },
+  {
+   "vessel_id": "bd524133c-cc0f-ce6f-a66b-d95c44e0a8e7",
+   "name": "MING TAI 8",
+   "mmsi": "352004907",
+   "from_port": "PUERTO ORDAZ",
+   "from_flag": "VEN",
+   "left": "2026-09-26T12:42:33.000Z",
+   "to_port": "SINGAPORE",
+   "to_flag": "SGP",
+   "arrived": "2026-11-27T05:05:12.000Z",
+   "to_end": "2026-11-27T20:35:26.000Z",
+   "from_ll": [
+    8.4206,
+    -62.6288
+   ],
+   "to_ll": [
+    1.2311,
+    103.8888
+   ]
+  },
+  {
+   "vessel_id": "bd524133c-cc0f-ce6f-a66b-d95c44e0a8e7",
+   "name": "MING TAI 8",
+   "mmsi": "352004907",
+   "from_port": "POINT LISAS",
+   "from_flag": "VEN",
+   "left": "2026-09-27T08:46:53.000Z",
+   "to_port": "SINGAPORE",
+   "to_flag": "SGP",
+   "arrived": "2026-11-27T05:05:12.000Z",
+   "to_end": "2026-11-27T20:35:26.000Z",
+   "from_ll": [
+    8.6072,
+    -60.7526
+   ],
+   "to_ll": [
+    1.2311,
+    103.8888
+   ]
+  },
+  {
+   "vessel_id": "bd524133c-cc0f-ce6f-a66b-d95c44e0a8e7",
+   "name": "MING TAI 8",
+   "mmsi": "352004907",
+   "from_port": "BOCA GRANDE",
+   "from_flag": "VEN",
+   "left": "2026-10-08T18:57:19.000Z",
+   "to_port": "SINGAPORE",
+   "to_flag": "SGP",
+   "arrived": "2026-11-27T05:05:12.000Z",
+   "to_end": "2026-11-27T20:35:26.000Z",
+   "from_ll": [
+    9.9458,
+    -61.5827
+   ],
+   "to_ll": [
+    1.2311,
+    103.8888
+   ]
+  },
+  {
+   "vessel_id": "ba3e04bd2-2e3a-4275-49f0-44ac3719a4d8",
+   "name": "HANOVER SQUARE",
+   "mmsi": "636019030",
+   "from_port": "JOSE",
+   "from_flag": "VEN",
+   "left": "2026-11-19T21:47:47.000Z",
+   "to_port": "PASCAGOULA",
+   "to_flag": "USA",
+   "arrived": "2026-11-26T22:34:31.000Z",
+   "to_end": "2026-11-26T23:08:08.000Z",
+   "from_ll": [
+    10.2073,
+    -64.7959
+   ],
+   "to_ll": [
+    30.3282,
+    -88.5114
+   ]
+  },
+  {
+   "vessel_id": "5ec510e4b-b7c7-c755-b913-1c6d4f0b47fd",
+   "name": "SANTA BARBARA",
+   "mmsi": "314788000",
+   "from_port": "PUERTO CABELLO",
+   "from_flag": "VEN",
+   "left": "2026-11-24T06:46:54.000Z",
+   "to_port": "CARTAGENA",
+   "to_flag": "COL",
+   "arrived": "2026-11-26T10:03:37.000Z",
+   "to_end": "2026-11-26T11:45:04.000Z",
+   "from_ll": [
+    10.5227,
+    -67.9855
+   ],
+   "to_ll": [
+    10.3054,
+    -75.5639
+   ]
+  },
+  {
+   "vessel_id": "b1a493041-10a4-46e6-0037-d6e749575ac5",
+   "name": "SOCRATES",
+   "mmsi": "636013615",
+   "from_port": "EL PALITO",
+   "from_flag": "VEN",
+   "left": "2026-11-17T01:20:44.000Z",
+   "to_port": "NEW YORK",
+   "to_flag": "USA",
+   "arrived": "2026-11-26T00:07:04.000Z",
+   "to_end": "2026-11-26T07:08:51.000Z",
+   "from_ll": [
+    10.543,
+    -68.1341
+   ],
+   "to_ll": [
+    40.5857,
+    -74.0282
+   ]
+  },
+  {
+   "vessel_id": "b1a493041-10a4-46e6-0037-d6e749575ac5",
+   "name": "SOCRATES",
+   "mmsi": "636013615",
+   "from_port": "BULLENBAY",
+   "from_flag": "CUW",
+   "left": "2026-11-19T23:18:29.000Z",
+   "to_port": "NEW YORK",
+   "to_flag": "USA",
+   "arrived": "2026-11-26T00:07:04.000Z",
+   "to_end": "2026-11-26T07:08:51.000Z",
+   "from_ll": [
+    12.1953,
+    -69.0316
+   ],
+   "to_ll": [
+    40.5857,
+    -74.0282
+   ]
+  },
   {
    "vessel_id": "2bba654c2-2ee1-6ffe-5717-6f5cc93c80b4",
    "name": "HAYWARD  BOWE",
@@ -77469,7 +78699,7 @@
    "to_port": "PUERTO VIEJO",
    "to_flag": "DOM",
    "arrived": "2026-11-25T23:50:51.000Z",
-   "to_end": "2026-11-25T23:50:51.000Z",
+   "to_end": "2026-11-27T21:59:12.000Z",
    "from_ll": [
     10.2924,
     -64.7117
@@ -77489,7 +78719,7 @@
    "to_port": "PUERTO VIEJO",
    "to_flag": "DOM",
    "arrived": "2026-11-25T23:50:51.000Z",
-   "to_end": "2026-11-25T23:50:51.000Z",
+   "to_end": "2026-11-27T21:59:12.000Z",
    "from_ll": [
     11.7717,
     -70.315
@@ -77509,7 +78739,7 @@
    "to_port": "PUERTO VIEJO",
    "to_flag": "DOM",
    "arrived": "2026-11-25T23:50:51.000Z",
-   "to_end": "2026-11-25T23:50:51.000Z",
+   "to_end": "2026-11-27T21:59:12.000Z",
    "from_ll": [
     10.292,
     -64.7085
@@ -77529,7 +78759,7 @@
    "to_port": "PUERTO VIEJO",
    "to_flag": "DOM",
    "arrived": "2026-11-25T23:50:51.000Z",
-   "to_end": "2026-11-25T23:50:51.000Z",
+   "to_end": "2026-11-27T21:59:12.000Z",
    "from_ll": [
     11.7717,
     -70.315
@@ -77569,7 +78799,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-25T06:44:36.000Z",
-   "to_end": "2026-11-25T08:29:50.000Z",
+   "to_end": "2026-11-27T22:26:20.000Z",
    "from_ll": [
     12.1047,
     -68.9434
@@ -77720,6 +78950,26 @@
    ]
   },
   {
+   "vessel_id": "38190daa5-5694-06b4-f9bf-b966c30e380b",
+   "name": "BRITANNIA STBD FRC",
+   "mmsi": "963108501",
+   "from_port": "WILLEMSTAD",
+   "from_flag": "CUW",
+   "left": "2026-11-24T18:39:51.000Z",
+   "to_port": "BRIDGETOWN",
+   "to_flag": "BRB",
+   "arrived": "2026-11-24T22:46:21.000Z",
+   "to_end": "2026-11-27T18:44:13.000Z",
+   "from_ll": [
+    12.1047,
+    -68.9434
+   ],
+   "to_ll": [
+    13.1044,
+    -59.6307
+   ]
+  },
+  {
    "vessel_id": "ef0666b3e-e810-164f-946e-a4a48eeb249b",
    "name": "COBALT SUN",
    "mmsi": "636019387",
@@ -77849,7 +79099,7 @@
    "to_port": "KINGSTON",
    "to_flag": "JAM",
    "arrived": "2026-11-24T16:53:48.000Z",
-   "to_end": "2026-11-25T18:14:11.000Z",
+   "to_end": "2026-11-26T13:55:48.000Z",
    "from_ll": [
     10.1898,
     -64.8322
@@ -77869,7 +79119,7 @@
    "to_port": "KINGSTON",
    "to_flag": "JAM",
    "arrived": "2026-11-24T16:53:48.000Z",
-   "to_end": "2026-11-25T18:14:11.000Z",
+   "to_end": "2026-11-26T13:55:48.000Z",
    "from_ll": [
     11.7444,
     -70.3031
@@ -77889,7 +79139,7 @@
    "to_port": "KINGSTON",
    "to_flag": "JAM",
    "arrived": "2026-11-24T16:53:48.000Z",
-   "to_end": "2026-11-25T18:14:11.000Z",
+   "to_end": "2026-11-26T13:55:48.000Z",
    "from_ll": [
     10.7677,
     -71.5818
@@ -77909,7 +79159,7 @@
    "to_port": "KINGSTON",
    "to_flag": "JAM",
    "arrived": "2026-11-24T16:53:48.000Z",
-   "to_end": "2026-11-25T18:14:11.000Z",
+   "to_end": "2026-11-26T13:55:48.000Z",
    "from_ll": [
     10.3715,
     -71.522
@@ -77929,7 +79179,7 @@
    "to_port": "KINGSTON",
    "to_flag": "JAM",
    "arrived": "2026-11-24T16:53:48.000Z",
-   "to_end": "2026-11-25T18:14:11.000Z",
+   "to_end": "2026-11-26T13:55:48.000Z",
    "from_ll": [
     10.5217,
     -71.6015
@@ -77949,7 +79199,7 @@
    "to_port": "KINGSTON",
    "to_flag": "JAM",
    "arrived": "2026-11-24T16:53:48.000Z",
-   "to_end": "2026-11-25T18:14:11.000Z",
+   "to_end": "2026-11-26T13:55:48.000Z",
    "from_ll": [
     10.1898,
     -64.8322
@@ -77969,7 +79219,7 @@
    "to_port": "KINGSTON",
    "to_flag": "JAM",
    "arrived": "2026-11-24T16:53:48.000Z",
-   "to_end": "2026-11-25T18:14:11.000Z",
+   "to_end": "2026-11-26T13:55:48.000Z",
    "from_ll": [
     11.7717,
     -70.315
@@ -77989,7 +79239,7 @@
    "to_port": "KINGSTON",
    "to_flag": "JAM",
    "arrived": "2026-11-24T16:53:48.000Z",
-   "to_end": "2026-11-25T18:14:11.000Z",
+   "to_end": "2026-11-26T13:55:48.000Z",
    "from_ll": [
     10.7677,
     -71.5818
@@ -78009,7 +79259,7 @@
    "to_port": "KINGSTON",
    "to_flag": "JAM",
    "arrived": "2026-11-24T16:53:48.000Z",
-   "to_end": "2026-11-25T18:14:11.000Z",
+   "to_end": "2026-11-26T13:55:48.000Z",
    "from_ll": [
     10.3715,
     -71.522
@@ -78029,7 +79279,7 @@
    "to_port": "KINGSTON",
    "to_flag": "JAM",
    "arrived": "2026-11-24T16:53:48.000Z",
-   "to_end": "2026-11-25T18:14:11.000Z",
+   "to_end": "2026-11-26T13:55:48.000Z",
    "from_ll": [
     11.6453,
     -70.2791
@@ -78049,7 +79299,7 @@
    "to_port": "KINGSTON",
    "to_flag": "JAM",
    "arrived": "2026-11-24T16:53:48.000Z",
-   "to_end": "2026-11-25T18:14:11.000Z",
+   "to_end": "2026-11-26T13:55:48.000Z",
    "from_ll": [
     12.1047,
     -68.9434
@@ -78089,7 +79339,7 @@
    "to_port": "SANTOS",
    "to_flag": "BRA",
    "arrived": "2026-11-24T12:56:47.000Z",
-   "to_end": "2026-11-24T15:58:45.000Z",
+   "to_end": "2026-11-26T16:20:11.000Z",
    "from_ll": [
     10.2073,
     -64.7959
@@ -78209,7 +79459,7 @@
    "to_port": "PORT NECHES",
    "to_flag": "USA",
    "arrived": "2026-11-24T08:24:23.000Z",
-   "to_end": "2026-11-24T09:08:23.000Z",
+   "to_end": "2026-11-26T09:36:20.000Z",
    "from_ll": [
     10.7677,
     -71.5818
@@ -78369,7 +79619,7 @@
    "to_port": "ROTTERDAM",
    "to_flag": "NLD",
    "arrived": "2026-11-24T00:40:19.000Z",
-   "to_end": "2026-11-24T02:10:45.000Z",
+   "to_end": "2026-11-26T01:38:57.000Z",
    "from_ll": [
     12.1047,
     -68.9434
@@ -78389,7 +79639,7 @@
    "to_port": "PASCAGOULA",
    "to_flag": "USA",
    "arrived": "2026-11-23T23:56:31.000Z",
-   "to_end": "2026-11-25T23:54:25.000Z",
+   "to_end": "2026-11-27T19:11:25.000Z",
    "from_ll": [
     10.2044,
     -64.826
@@ -78409,7 +79659,7 @@
    "to_port": "PASCAGOULA",
    "to_flag": "USA",
    "arrived": "2026-11-23T23:56:31.000Z",
-   "to_end": "2026-11-25T23:54:25.000Z",
+   "to_end": "2026-11-27T19:11:25.000Z",
    "from_ll": [
     11.6704,
     -70.2613
@@ -78429,7 +79679,7 @@
    "to_port": "PASCAGOULA",
    "to_flag": "USA",
    "arrived": "2026-11-23T23:56:31.000Z",
-   "to_end": "2026-11-25T23:54:25.000Z",
+   "to_end": "2026-11-27T19:11:25.000Z",
    "from_ll": [
     17.4786,
     -63.0286
@@ -78469,7 +79719,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-23T18:13:12.000Z",
-   "to_end": "2026-11-24T22:42:57.000Z",
+   "to_end": "2026-11-26T21:54:13.000Z",
    "from_ll": [
     11.7717,
     -70.315
@@ -78489,7 +79739,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-23T18:13:12.000Z",
-   "to_end": "2026-11-24T22:42:57.000Z",
+   "to_end": "2026-11-26T21:54:13.000Z",
    "from_ll": [
     10.7677,
     -71.5818
@@ -78509,7 +79759,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-23T18:13:12.000Z",
-   "to_end": "2026-11-24T22:42:57.000Z",
+   "to_end": "2026-11-26T21:54:13.000Z",
    "from_ll": [
     10.5471,
     -68.0387
@@ -78529,7 +79779,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-23T18:13:12.000Z",
-   "to_end": "2026-11-24T22:42:57.000Z",
+   "to_end": "2026-11-26T21:54:13.000Z",
    "from_ll": [
     10.5125,
     -67.9919
@@ -78549,7 +79799,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-23T18:13:12.000Z",
-   "to_end": "2026-11-24T22:42:57.000Z",
+   "to_end": "2026-11-26T21:54:13.000Z",
    "from_ll": [
     10.1898,
     -64.8322
@@ -78669,7 +79919,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-22T19:23:37.000Z",
-   "to_end": "2026-11-24T23:25:50.000Z",
+   "to_end": "2026-11-27T00:08:51.000Z",
    "from_ll": [
     9.9458,
     -61.5827
@@ -78689,7 +79939,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-22T19:23:37.000Z",
-   "to_end": "2026-11-24T23:25:50.000Z",
+   "to_end": "2026-11-27T00:08:51.000Z",
    "from_ll": [
     8.6106,
     -60.7361
@@ -78709,7 +79959,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-22T19:23:37.000Z",
-   "to_end": "2026-11-24T23:25:50.000Z",
+   "to_end": "2026-11-27T00:08:51.000Z",
    "from_ll": [
     8.6106,
     -60.7361
@@ -78729,7 +79979,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-22T19:23:37.000Z",
-   "to_end": "2026-11-24T23:25:50.000Z",
+   "to_end": "2026-11-27T00:08:51.000Z",
    "from_ll": [
     8.9545,
     -60.2028
@@ -78749,7 +79999,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-22T19:23:37.000Z",
-   "to_end": "2026-11-24T23:25:50.000Z",
+   "to_end": "2026-11-27T00:08:51.000Z",
    "from_ll": [
     8.9545,
     -60.2028
@@ -78769,7 +80019,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-22T19:23:37.000Z",
-   "to_end": "2026-11-24T23:25:50.000Z",
+   "to_end": "2026-11-27T00:08:51.000Z",
    "from_ll": [
     9.9458,
     -61.5827
@@ -78789,7 +80039,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-22T19:23:37.000Z",
-   "to_end": "2026-11-24T23:25:50.000Z",
+   "to_end": "2026-11-27T00:08:51.000Z",
    "from_ll": [
     8.9625,
     -60.1855
@@ -78809,7 +80059,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-22T19:23:37.000Z",
-   "to_end": "2026-11-24T23:25:50.000Z",
+   "to_end": "2026-11-27T00:08:51.000Z",
    "from_ll": [
     8.9545,
     -60.2028
@@ -78829,7 +80079,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-22T19:23:37.000Z",
-   "to_end": "2026-11-24T23:25:50.000Z",
+   "to_end": "2026-11-27T00:08:51.000Z",
    "from_ll": [
     8.9545,
     -60.2028
@@ -78849,7 +80099,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-22T19:23:37.000Z",
-   "to_end": "2026-11-24T23:25:50.000Z",
+   "to_end": "2026-11-27T00:08:51.000Z",
    "from_ll": [
     8.9545,
     -60.2028
@@ -78869,7 +80119,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-22T19:23:37.000Z",
-   "to_end": "2026-11-24T23:25:50.000Z",
+   "to_end": "2026-11-27T00:08:51.000Z",
    "from_ll": [
     8.6106,
     -60.7361
@@ -78889,7 +80139,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-22T19:23:37.000Z",
-   "to_end": "2026-11-24T23:25:50.000Z",
+   "to_end": "2026-11-27T00:08:51.000Z",
    "from_ll": [
     8.9545,
     -60.2028
@@ -78909,7 +80159,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-22T19:23:37.000Z",
-   "to_end": "2026-11-24T23:25:50.000Z",
+   "to_end": "2026-11-27T00:08:51.000Z",
    "from_ll": [
     8.6106,
     -60.7361
@@ -78929,7 +80179,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-22T19:23:37.000Z",
-   "to_end": "2026-11-24T23:25:50.000Z",
+   "to_end": "2026-11-27T00:08:51.000Z",
    "from_ll": [
     9.9458,
     -61.5827
@@ -78949,7 +80199,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-22T19:23:37.000Z",
-   "to_end": "2026-11-24T23:25:50.000Z",
+   "to_end": "2026-11-27T00:08:51.000Z",
    "from_ll": [
     8.6106,
     -60.7361
@@ -78969,7 +80219,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-22T19:23:37.000Z",
-   "to_end": "2026-11-24T23:25:50.000Z",
+   "to_end": "2026-11-27T00:08:51.000Z",
    "from_ll": [
     8.4206,
     -62.6288
@@ -78989,7 +80239,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-22T19:23:37.000Z",
-   "to_end": "2026-11-24T23:25:50.000Z",
+   "to_end": "2026-11-27T00:08:51.000Z",
    "from_ll": [
     8.4206,
     -62.6288
@@ -79009,7 +80259,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-22T19:23:37.000Z",
-   "to_end": "2026-11-24T23:25:50.000Z",
+   "to_end": "2026-11-27T00:08:51.000Z",
    "from_ll": [
     8.4206,
     -62.6288
@@ -79029,7 +80279,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-22T19:23:37.000Z",
-   "to_end": "2026-11-24T23:25:50.000Z",
+   "to_end": "2026-11-27T00:08:51.000Z",
    "from_ll": [
     8.4206,
     -62.6288
@@ -79049,7 +80299,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-22T19:23:37.000Z",
-   "to_end": "2026-11-24T23:25:50.000Z",
+   "to_end": "2026-11-27T00:08:51.000Z",
    "from_ll": [
     8.4206,
     -62.6288
@@ -79069,7 +80319,7 @@
    "to_port": "MANZANILLO",
    "to_flag": "PAN",
    "arrived": "2026-11-22T19:23:37.000Z",
-   "to_end": "2026-11-24T23:25:50.000Z",
+   "to_end": "2026-11-27T00:08:51.000Z",
    "from_ll": [
     12.1039,
     -68.9408
@@ -79209,7 +80459,7 @@
    "to_port": "CANAPORT",
    "to_flag": "CAN",
    "arrived": "2026-11-21T19:48:24.000Z",
-   "to_end": "2026-11-25T22:26:31.000Z",
+   "to_end": "2026-11-27T04:32:20.000Z",
    "from_ll": [
     10.5323,
     -67.9849
@@ -79337,6 +80587,66 @@
    "to_ll": [
     9.4159,
     -13.7254
+   ]
+  },
+  {
+   "vessel_id": "eddf43d37-7b5b-ba9b-5b6e-9b22de71b394",
+   "name": "MS5 TENDER 8",
+   "mmsi": "982562352",
+   "from_port": "WILLEMSTAD",
+   "from_flag": "CUW",
+   "left": "2026-11-20T17:59:48.000Z",
+   "to_port": "ST JOHNS",
+   "to_flag": "ATG",
+   "arrived": "2026-11-21T04:03:34.000Z",
+   "to_end": "2026-11-27T21:40:33.000Z",
+   "from_ll": [
+    12.1039,
+    -68.9408
+   ],
+   "to_ll": [
+    17.1204,
+    -61.8481
+   ]
+  },
+  {
+   "vessel_id": "219b28f62-2dd9-fc8b-71ab-6d0d613ca78e",
+   "name": "MS5 TENDER 9",
+   "mmsi": "982562353",
+   "from_port": "WILLEMSTAD",
+   "from_flag": "CUW",
+   "left": "2026-11-20T13:24:39.000Z",
+   "to_port": "ST JOHNS",
+   "to_flag": "ATG",
+   "arrived": "2026-11-20T17:36:06.000Z",
+   "to_end": "2026-11-27T21:33:55.000Z",
+   "from_ll": [
+    12.1039,
+    -68.9408
+   ],
+   "to_ll": [
+    17.1204,
+    -61.8481
+   ]
+  },
+  {
+   "vessel_id": "cff6a482d-dc28-48d5-3d26-32c1b2578d4e",
+   "name": null,
+   "mmsi": "982562354",
+   "from_port": "WILLEMSTAD",
+   "from_flag": "CUW",
+   "left": "2026-11-20T13:07:27.000Z",
+   "to_port": "ST JOHNS",
+   "to_flag": "ATG",
+   "arrived": "2026-11-20T17:17:05.000Z",
+   "to_end": "2026-11-27T21:46:42.000Z",
+   "from_ll": [
+    12.1039,
+    -68.9408
+   ],
+   "to_ll": [
+    17.1204,
+    -61.8481
    ]
   },
   {
@@ -80049,7 +81359,7 @@
    "to_port": "CARTAGENA",
    "to_flag": "COL",
    "arrived": "2026-11-17T17:34:58.000Z",
-   "to_end": "2026-11-25T15:11:51.000Z",
+   "to_end": "2026-11-27T18:37:39.000Z",
    "from_ll": [
     12.1047,
     -68.9434
@@ -80518,949 +81828,9 @@
     18.401,
     -70.0219
    ]
-  },
-  {
-   "vessel_id": "2fc13bbc1-1a04-3e96-ae8c-e108f8fd03e1",
-   "name": "CARIBBEAN STAR",
-   "mmsi": "212850000",
-   "from_port": "WILLEMSTAD",
-   "from_flag": "CUW",
-   "left": "2026-11-12T22:50:42.000Z",
-   "to_port": "RIO HAINA",
-   "to_flag": "DOM",
-   "arrived": "2026-11-15T09:58:38.000Z",
-   "to_end": "2026-11-15T18:15:01.000Z",
-   "from_ll": [
-    12.1047,
-    -68.9434
-   ],
-   "to_ll": [
-    18.401,
-    -70.0219
-   ]
-  },
-  {
-   "vessel_id": "2fc13bbc1-1a04-3e96-ae8c-e108f8fd03e1",
-   "name": "CARIBBEAN STAR",
-   "mmsi": "212850000",
-   "from_port": "ARUBA",
-   "from_flag": "ABW",
-   "left": "2026-11-14T04:51:32.000Z",
-   "to_port": "RIO HAINA",
-   "to_flag": "DOM",
-   "arrived": "2026-11-15T09:58:38.000Z",
-   "to_end": "2026-11-15T18:15:01.000Z",
-   "from_ll": [
-    12.4805,
-    -69.999
-   ],
-   "to_ll": [
-    18.401,
-    -70.0219
-   ]
-  },
-  {
-   "vessel_id": "2184285b3-3a40-d017-0acd-ab0047bb9421",
-   "name": "OCEANIC",
-   "mmsi": "249903000",
-   "from_port": "WILLEMSTAD",
-   "from_flag": "CUW",
-   "left": "2026-11-02T14:57:11.000Z",
-   "to_port": "RIO DE JANEIRO",
-   "to_flag": "BRA",
-   "arrived": "2026-11-15T09:57:59.000Z",
-   "to_end": "2026-11-24T16:07:28.000Z",
-   "from_ll": [
-    12.1047,
-    -68.9434
-   ],
-   "to_ll": [
-    -23.007,
-    -43.07
-   ]
-  },
-  {
-   "vessel_id": "2184285b3-3a40-d017-0acd-ab0047bb9421",
-   "name": "OCEANIC",
-   "mmsi": "249903000",
-   "from_port": "CUW-7",
-   "from_flag": "CUW",
-   "left": "2026-11-02T20:55:56.000Z",
-   "to_port": "RIO DE JANEIRO",
-   "to_flag": "BRA",
-   "arrived": "2026-11-15T09:57:59.000Z",
-   "to_end": "2026-11-24T16:07:28.000Z",
-   "from_ll": [
-    12.1472,
-    -69.0012
-   ],
-   "to_ll": [
-    -23.007,
-    -43.07
-   ]
-  },
-  {
-   "vessel_id": "2184285b3-3a40-d017-0acd-ab0047bb9421",
-   "name": "OCEANIC",
-   "mmsi": "249903000",
-   "from_port": "BULLENBAY",
-   "from_flag": "CUW",
-   "left": "2026-11-04T16:48:52.000Z",
-   "to_port": "RIO DE JANEIRO",
-   "to_flag": "BRA",
-   "arrived": "2026-11-15T09:57:59.000Z",
-   "to_end": "2026-11-24T16:07:28.000Z",
-   "from_ll": [
-    12.1819,
-    -69.0203
-   ],
-   "to_ll": [
-    -23.007,
-    -43.07
-   ]
-  },
-  {
-   "vessel_id": "2184285b3-3a40-d017-0acd-ab0047bb9421",
-   "name": "OCEANIC",
-   "mmsi": "249903000",
-   "from_port": "WILLEMSTAD",
-   "from_flag": "CUW",
-   "left": "2026-11-04T19:00:14.000Z",
-   "to_port": "RIO DE JANEIRO",
-   "to_flag": "BRA",
-   "arrived": "2026-11-15T09:57:59.000Z",
-   "to_end": "2026-11-24T16:07:28.000Z",
-   "from_ll": [
-    12.1039,
-    -68.9408
-   ],
-   "to_ll": [
-    -23.007,
-    -43.07
-   ]
-  },
-  {
-   "vessel_id": "2184285b3-3a40-d017-0acd-ab0047bb9421",
-   "name": "OCEANIC",
-   "mmsi": "249903000",
-   "from_port": "WILLEMSTAD",
-   "from_flag": "CUW",
-   "left": "2026-11-05T04:23:04.000Z",
-   "to_port": "RIO DE JANEIRO",
-   "to_flag": "BRA",
-   "arrived": "2026-11-15T09:57:59.000Z",
-   "to_end": "2026-11-24T16:07:28.000Z",
-   "from_ll": [
-    12.1047,
-    -68.9434
-   ],
-   "to_ll": [
-    -23.007,
-    -43.07
-   ]
-  },
-  {
-   "vessel_id": "a549f1940-0eb3-3c29-ac91-3bc37aa78732",
-   "name": "CARNIVAL HORIZON",
-   "mmsi": "370039000",
-   "from_port": "ORANJESTAD",
-   "from_flag": "ABW",
-   "left": "2026-11-11T03:58:43.000Z",
-   "to_port": "MIAMI",
-   "to_flag": "USA",
-   "arrived": "2026-11-15T09:01:06.000Z",
-   "to_end": "2026-11-15T22:03:42.000Z",
-   "from_ll": [
-    12.5232,
-    -70.0475
-   ],
-   "to_ll": [
-    25.7822,
-    -80.085
-   ]
-  },
-  {
-   "vessel_id": "a549f1940-0eb3-3c29-ac91-3bc37aa78732",
-   "name": "CARNIVAL HORIZON",
-   "mmsi": "370039000",
-   "from_port": "KRALENDIJK",
-   "from_flag": "BES",
-   "left": "2026-11-12T01:11:04.000Z",
-   "to_port": "MIAMI",
-   "to_flag": "USA",
-   "arrived": "2026-11-15T09:01:06.000Z",
-   "to_end": "2026-11-15T22:03:42.000Z",
-   "from_ll": [
-    12.1476,
-    -68.2776
-   ],
-   "to_ll": [
-    25.7822,
-    -80.085
-   ]
-  },
-  {
-   "vessel_id": "a549f1940-0eb3-3c29-ac91-3bc37aa78732",
-   "name": "CARNIVAL HORIZON",
-   "mmsi": "370039000",
-   "from_port": "WILLEMSTAD",
-   "from_flag": "CUW",
-   "left": "2026-11-12T22:16:43.000Z",
-   "to_port": "MIAMI",
-   "to_flag": "USA",
-   "arrived": "2026-11-15T09:01:06.000Z",
-   "to_end": "2026-11-15T22:03:42.000Z",
-   "from_ll": [
-    12.1047,
-    -68.9434
-   ],
-   "to_ll": [
-    25.7822,
-    -80.085
-   ]
-  },
-  {
-   "vessel_id": "1927d1063-3a63-0f70-a34d-83721830f965",
-   "name": "TRACOS",
-   "mmsi": "268263502",
-   "from_port": "PUNTA GUARANAO",
-   "from_flag": "VEN",
-   "left": "2026-10-17T14:34:01.000Z",
-   "to_port": "GIBRALTAR",
-   "to_flag": "GIB",
-   "arrived": "2026-11-15T02:57:07.000Z",
-   "to_end": "2026-11-15T15:13:50.000Z",
-   "from_ll": [
-    11.6704,
-    -70.2613
-   ],
-   "to_ll": [
-    36.1049,
-    -5.3565
-   ]
-  },
-  {
-   "vessel_id": "848f320c3-34d7-864b-dea6-85be7593c67c",
-   "name": "JINNING16",
-   "mmsi": "413459820",
-   "from_port": "PUERTO CABELLO",
-   "from_flag": "VEN",
-   "left": "2026-10-31T14:49:13.000Z",
-   "to_port": "POINT LISAS",
-   "to_flag": "TTO",
-   "arrived": "2026-11-15T00:56:09.000Z",
-   "to_end": "2026-11-15T10:13:32.000Z",
-   "from_ll": [
-    10.5471,
-    -68.0387
-   ],
-   "to_ll": [
-    10.3374,
-    -61.5978
-   ]
-  },
-  {
-   "vessel_id": "848f320c3-34d7-864b-dea6-85be7593c67c",
-   "name": "JINNING16",
-   "mmsi": "413459820",
-   "from_port": "BOCA GRANDE",
-   "from_flag": "VEN",
-   "left": "2026-11-02T21:12:15.000Z",
-   "to_port": "POINT LISAS",
-   "to_flag": "TTO",
-   "arrived": "2026-11-15T00:56:09.000Z",
-   "to_end": "2026-11-15T10:13:32.000Z",
-   "from_ll": [
-    9.9563,
-    -61.6091
-   ],
-   "to_ll": [
-    10.3374,
-    -61.5978
-   ]
-  },
-  {
-   "vessel_id": "848f320c3-34d7-864b-dea6-85be7593c67c",
-   "name": "JINNING16",
-   "mmsi": "413459820",
-   "from_port": "PUERTO ORDAZ",
-   "from_flag": "VEN",
-   "left": "2026-11-05T21:13:19.000Z",
-   "to_port": "POINT LISAS",
-   "to_flag": "TTO",
-   "arrived": "2026-11-15T00:56:09.000Z",
-   "to_end": "2026-11-15T10:13:32.000Z",
-   "from_ll": [
-    8.4206,
-    -62.6288
-   ],
-   "to_ll": [
-    10.3374,
-    -61.5978
-   ]
-  },
-  {
-   "vessel_id": "848f320c3-34d7-864b-dea6-85be7593c67c",
-   "name": "JINNING16",
-   "mmsi": "413459820",
-   "from_port": "ET BG II",
-   "from_flag": "VEN",
-   "left": "2026-11-08T01:30:43.000Z",
-   "to_port": "POINT LISAS",
-   "to_flag": "TTO",
-   "arrived": "2026-11-15T00:56:09.000Z",
-   "to_end": "2026-11-15T10:13:32.000Z",
-   "from_ll": [
-    9.9449,
-    -61.5828
-   ],
-   "to_ll": [
-    10.3374,
-    -61.5978
-   ]
-  },
-  {
-   "vessel_id": "dbebdab37-76ea-db71-b43f-f6e8655b4a0f",
-   "name": "MRS-DOROTY",
-   "mmsi": "730095000",
-   "from_port": "WILLEMSTAD",
-   "from_flag": "CUW",
-   "left": "2026-11-05T20:01:03.000Z",
-   "to_port": "CARTAGENA",
-   "to_flag": "COL",
-   "arrived": "2026-11-14T22:51:42.000Z",
-   "to_end": "2026-11-25T23:57:16.000Z",
-   "from_ll": [
-    12.1039,
-    -68.9408
-   ],
-   "to_ll": [
-    10.3054,
-    -75.5639
-   ]
-  },
-  {
-   "vessel_id": "ef581ba8b-b63d-4b1e-d5ec-1260836b8dd7",
-   "name": "DONA LUISA I",
-   "mmsi": "353380000",
-   "from_port": "WILLEMSTAD",
-   "from_flag": "CUW",
-   "left": "2026-11-12T20:39:02.000Z",
-   "to_port": "RIO HAINA",
-   "to_flag": "DOM",
-   "arrived": "2026-11-14T21:30:36.000Z",
-   "to_end": "2026-11-15T07:11:40.000Z",
-   "from_ll": [
-    12.1047,
-    -68.9434
-   ],
-   "to_ll": [
-    18.401,
-    -70.0219
-   ]
-  },
-  {
-   "vessel_id": "ef581ba8b-b63d-4b1e-d5ec-1260836b8dd7",
-   "name": "DONA LUISA I",
-   "mmsi": "353380000",
-   "from_port": "ARUBA",
-   "from_flag": "ABW",
-   "left": "2026-11-13T14:57:40.000Z",
-   "to_port": "RIO HAINA",
-   "to_flag": "DOM",
-   "arrived": "2026-11-14T21:30:36.000Z",
-   "to_end": "2026-11-15T07:11:40.000Z",
-   "from_ll": [
-    12.479,
-    -69.9963
-   ],
-   "to_ll": [
-    18.401,
-    -70.0219
-   ]
-  },
-  {
-   "vessel_id": "b55eef7f5-53e0-35dc-e476-72f38ce9e945",
-   "name": "MAERSK CAP CARMEL",
-   "mmsi": "563050100",
-   "from_port": "LA GUAIRA",
-   "from_flag": "VEN",
-   "left": "2026-11-11T22:46:17.000Z",
-   "to_port": "MANZANILLO",
-   "to_flag": "PAN",
-   "arrived": "2026-11-14T19:25:25.000Z",
-   "to_end": "2026-11-19T14:31:07.000Z",
-   "from_ll": [
-    10.6343,
-    -66.9482
-   ],
-   "to_ll": [
-    9.4717,
-    -79.8494
-   ]
-  },
-  {
-   "vessel_id": "42d0af831-15bd-ff67-3ef9-f0e8caffb373",
-   "name": "ROIBEIRA",
-   "mmsi": "255878000",
-   "from_port": "GUANTA",
-   "from_flag": "VEN",
-   "left": "2026-11-06T00:57:51.000Z",
-   "to_port": "MANZANILLO",
-   "to_flag": "PAN",
-   "arrived": "2026-11-14T09:37:54.000Z",
-   "to_end": "2026-11-23T13:53:50.000Z",
-   "from_ll": [
-    10.2754,
-    -64.5709
-   ],
-   "to_ll": [
-    9.4625,
-    -79.8772
-   ]
-  },
-  {
-   "vessel_id": "42d0af831-15bd-ff67-3ef9-f0e8caffb373",
-   "name": "ROIBEIRA",
-   "mmsi": "255878000",
-   "from_port": "PUERTO MIRANDA",
-   "from_flag": "VEN",
-   "left": "2026-11-11T16:03:36.000Z",
-   "to_port": "MANZANILLO",
-   "to_flag": "PAN",
-   "arrived": "2026-11-14T09:37:54.000Z",
-   "to_end": "2026-11-23T13:53:50.000Z",
-   "from_ll": [
-    10.7677,
-    -71.5818
-   ],
-   "to_ll": [
-    9.4625,
-    -79.8772
-   ]
-  },
-  {
-   "vessel_id": "a264306af-f968-91f6-a618-163739707d5f",
-   "name": "ANDROMEDA",
-   "mmsi": "311001308",
-   "from_port": "ORANJESTAD",
-   "from_flag": "ABW",
-   "left": "2026-11-01T17:33:11.000Z",
-   "to_port": "CORPUS CHRISTI",
-   "to_flag": "USA",
-   "arrived": "2026-11-14T04:44:59.000Z",
-   "to_end": "2026-11-19T18:36:34.000Z",
-   "from_ll": [
-    12.498,
-    -70.0173
-   ],
-   "to_ll": [
-    27.7697,
-    -96.854
-   ]
-  },
-  {
-   "vessel_id": "a264306af-f968-91f6-a618-163739707d5f",
-   "name": "ANDROMEDA",
-   "mmsi": "311001308",
-   "from_port": "PUERTO MIRANDA",
-   "from_flag": "VEN",
-   "left": "2026-11-07T17:37:04.000Z",
-   "to_port": "CORPUS CHRISTI",
-   "to_flag": "USA",
-   "arrived": "2026-11-14T04:44:59.000Z",
-   "to_end": "2026-11-19T18:36:34.000Z",
-   "from_ll": [
-    10.7677,
-    -71.5818
-   ],
-   "to_ll": [
-    27.7697,
-    -96.854
-   ]
-  },
-  {
-   "vessel_id": "053769f32-2a51-1ad4-ee6f-d7b94a86d620",
-   "name": "HAFNIA KALLANG",
-   "mmsi": "563010700",
-   "from_port": "JOSE VENEZUELA",
-   "from_flag": "VEN",
-   "left": "2026-11-06T19:58:14.000Z",
-   "to_port": "CORPUS CHRISTI",
-   "to_flag": "USA",
-   "arrived": "2026-11-14T02:09:20.000Z",
-   "to_end": "2026-11-15T12:26:56.000Z",
-   "from_ll": [
-    10.2044,
-    -64.826
-   ],
-   "to_ll": [
-    27.7951,
-    -97.389
-   ]
-  },
-  {
-   "vessel_id": "1af8b1ea9-9058-7cbd-75b3-71d30ce6871f",
-   "name": "SEAMASTER",
-   "mmsi": "229584000",
-   "from_port": "PUERTO CABELLO",
-   "from_flag": "VEN",
-   "left": "2026-11-11T18:16:32.000Z",
-   "to_port": "KINGSTON",
-   "to_flag": "JAM",
-   "arrived": "2026-11-14T01:50:02.000Z",
-   "to_end": "2026-11-16T07:24:16.000Z",
-   "from_ll": [
-    10.5323,
-    -67.9849
-   ],
-   "to_ll": [
-    17.8864,
-    -76.7716
-   ]
-  },
-  {
-   "vessel_id": "fcf11a2a3-362a-8894-8e8f-96c1857308b9",
-   "name": "X-PRESS NETRAVATI",
-   "mmsi": "563139800",
-   "from_port": "PUERTO CABELLO",
-   "from_flag": "VEN",
-   "left": "2026-11-11T07:57:03.000Z",
-   "to_port": "MANZANILLO",
-   "to_flag": "PAN",
-   "arrived": "2026-11-13T19:18:06.000Z",
-   "to_end": "2026-11-19T22:35:15.000Z",
-   "from_ll": [
-    10.5394,
-    -68.0089
-   ],
-   "to_ll": [
-    9.4666,
-    -79.8656
-   ]
-  },
-  {
-   "vessel_id": "a06e963b9-99f8-4539-d0b4-512ffdbc8403",
-   "name": "CONTSHIP FOX",
-   "mmsi": "209444000",
-   "from_port": "WILLEMSTAD",
-   "from_flag": "CUW",
-   "left": "2026-11-10T05:08:32.000Z",
-   "to_port": "CARTAGENA",
-   "to_flag": "COL",
-   "arrived": "2026-11-13T16:16:06.000Z",
-   "to_end": "2026-11-14T13:20:16.000Z",
-   "from_ll": [
-    12.1047,
-    -68.9434
-   ],
-   "to_ll": [
-    10.3054,
-    -75.5639
-   ]
-  },
-  {
-   "vessel_id": "a06e963b9-99f8-4539-d0b4-512ffdbc8403",
-   "name": "CONTSHIP FOX",
-   "mmsi": "209444000",
-   "from_port": "ORANJESTAD",
-   "from_flag": "ABW",
-   "left": "2026-11-12T04:42:26.000Z",
-   "to_port": "CARTAGENA",
-   "to_flag": "COL",
-   "arrived": "2026-11-13T16:16:06.000Z",
-   "to_end": "2026-11-14T13:20:16.000Z",
-   "from_ll": [
-    12.5084,
-    -70.0317
-   ],
-   "to_ll": [
-    10.3054,
-    -75.5639
-   ]
-  },
-  {
-   "vessel_id": "d6e1c05b6-6a7b-8c2a-30e9-233be22f71dc",
-   "name": "TORM HELLERUP",
-   "mmsi": "219029327",
-   "from_port": "JOSE VENEZUELA",
-   "from_flag": "VEN",
-   "left": "2026-11-06T23:41:08.000Z",
-   "to_port": "PASCAGOULA",
-   "to_flag": "USA",
-   "arrived": "2026-11-13T13:32:41.000Z",
-   "to_end": "2026-11-14T12:57:09.000Z",
-   "from_ll": [
-    10.2044,
-    -64.826
-   ],
-   "to_ll": [
-    30.1023,
-    -88.525
-   ]
-  },
-  {
-   "vessel_id": "96dabb106-6331-7ad9-624e-dc4b49cd9724",
-   "name": "ASP CEDAR",
-   "mmsi": "352006211",
-   "from_port": "WILLEMSTAD",
-   "from_flag": "CUW",
-   "left": "2026-11-12T01:06:14.000Z",
-   "to_port": "SAN PEDRO DE MACORIS",
-   "to_flag": "DOM",
-   "arrived": "2026-11-13T09:57:47.000Z",
-   "to_end": "2026-11-14T07:40:39.000Z",
-   "from_ll": [
-    12.1047,
-    -68.9434
-   ],
-   "to_ll": [
-    18.4191,
-    -69.3029
-   ]
-  },
-  {
-   "vessel_id": "ddcca6fb9-98fc-155a-99b7-8b0d7ebc6628",
-   "name": "MARAN ASPASIA",
-   "mmsi": "241714000",
-   "from_port": "JOSE VENEZUELA",
-   "from_flag": "VEN",
-   "left": "2026-10-30T19:52:30.000Z",
-   "to_port": "ROTTERDAM",
-   "to_flag": "NLD",
-   "arrived": "2026-11-13T08:20:17.000Z",
-   "to_end": "2026-11-21T19:35:29.000Z",
-   "from_ll": [
-    10.2044,
-    -64.826
-   ],
-   "to_ll": [
-    51.9431,
-    3.188
-   ]
-  },
-  {
-   "vessel_id": "db0a15647-7c44-e787-7273-65066ad9cadc",
-   "name": "SCOT DRESDEN",
-   "mmsi": "538009889",
-   "from_port": "PUERTO CABELLO",
-   "from_flag": "VEN",
-   "left": "2026-11-11T03:33:25.000Z",
-   "to_port": "SANTA MARTA",
-   "to_flag": "COL",
-   "arrived": "2026-11-13T05:57:07.000Z",
-   "to_end": "2026-11-14T18:55:08.000Z",
-   "from_ll": [
-    10.5385,
-    -67.9972
-   ],
-   "to_ll": [
-    11.2414,
-    -74.2371
-   ]
-  },
-  {
-   "vessel_id": "ec3b11a83-351f-fd20-1269-0c1c72c62331",
-   "name": "VOYAGER JIA",
-   "mmsi": "366277000",
-   "from_port": "ORANJESTAD",
-   "from_flag": "ABW",
-   "left": "2026-11-12T13:50:35.000Z",
-   "to_port": "SANTA MARTA",
-   "to_flag": "COL",
-   "arrived": "2026-11-12T17:53:33.000Z",
-   "to_end": "2026-11-16T04:16:35.000Z",
-   "from_ll": [
-    12.5092,
-    -70.0337
-   ],
-   "to_ll": [
-    11.2453,
-    -74.2191
-   ]
-  },
-  {
-   "vessel_id": "e856b1b39-9a06-0883-b4bf-fb338c19e5d5",
-   "name": "INCESANTE",
-   "mmsi": "352003130",
-   "from_port": "GUANTA",
-   "from_flag": "VEN",
-   "left": "2026-11-03T22:21:33.000Z",
-   "to_port": "PORT OF SPAIN",
-   "to_flag": "TTO",
-   "arrived": "2026-11-12T17:33:05.000Z",
-   "to_end": "2026-11-13T01:03:36.000Z",
-   "from_ll": [
-    10.2754,
-    -64.5709
-   ],
-   "to_ll": [
-    10.6111,
-    -61.6508
-   ]
-  },
-  {
-   "vessel_id": "3fa446cb6-69cb-e719-1fd9-a1d70c07f086",
-   "name": "MSC NORDEROOG F",
-   "mmsi": "636021914",
-   "from_port": "LA GUAIRA",
-   "from_flag": "VEN",
-   "left": "2026-11-09T11:39:50.000Z",
-   "to_port": "MANZANILLO",
-   "to_flag": "PAN",
-   "arrived": "2026-11-12T11:39:02.000Z",
-   "to_end": "2026-11-14T00:30:07.000Z",
-   "from_ll": [
-    10.6343,
-    -66.9482
-   ],
-   "to_ll": [
-    9.4625,
-    -79.8772
-   ]
-  },
-  {
-   "vessel_id": "568feba10-0a7c-1427-e9b9-d09e0453969e",
-   "name": "DON EUDO",
-   "mmsi": "312057000",
-   "from_port": "WILLEMSTAD",
-   "from_flag": "CUW",
-   "left": "2026-11-12T09:52:12.000Z",
-   "to_port": "PUERTO BOLIVAR",
-   "to_flag": "COL",
-   "arrived": "2026-11-12T10:41:44.000Z",
-   "to_end": "2026-11-24T08:11:47.000Z",
-   "from_ll": [
-    12.1039,
-    -68.9408
-   ],
-   "to_ll": [
-    12.2573,
-    -71.9601
-   ]
-  },
-  {
-   "vessel_id": "7757e6062-28e0-73ad-2ae4-96466fc9713c",
-   "name": "C.EARNEST",
-   "mmsi": "636021561",
-   "from_port": "JOSE VENEZUELA",
-   "from_flag": "VEN",
-   "left": "2026-10-07T17:47:28.000Z",
-   "to_port": "RPTL",
-   "to_flag": "IND",
-   "arrived": "2026-11-12T00:52:53.000Z",
-   "to_end": "2026-11-14T10:09:28.000Z",
-   "from_ll": [
-    10.2044,
-    -64.826
-   ],
-   "to_ll": [
-    22.5905,
-    69.8044
-   ]
-  },
-  {
-   "vessel_id": "d667ecf58-81e8-6818-e751-f7ead4534b9a",
-   "name": "CMA CGM QUELIMANE",
-   "mmsi": "229914000",
-   "from_port": "LA GUAIRA",
-   "from_flag": "VEN",
-   "left": "2026-10-30T19:08:27.000Z",
-   "to_port": "KINGSTON",
-   "to_flag": "JAM",
-   "arrived": "2026-11-11T23:43:28.000Z",
-   "to_end": "2026-11-13T03:12:34.000Z",
-   "from_ll": [
-    10.6187,
-    -66.9531
-   ],
-   "to_ll": [
-    17.8807,
-    -76.7719
-   ]
-  },
-  {
-   "vessel_id": "d667ecf58-81e8-6818-e751-f7ead4534b9a",
-   "name": "CMA CGM QUELIMANE",
-   "mmsi": "229914000",
-   "from_port": "LA GUAIRA",
-   "from_flag": "VEN",
-   "left": "2026-11-03T19:11:49.000Z",
-   "to_port": "KINGSTON",
-   "to_flag": "JAM",
-   "arrived": "2026-11-11T23:43:28.000Z",
-   "to_end": "2026-11-13T03:12:34.000Z",
-   "from_ll": [
-    10.6187,
-    -66.9531
-   ],
-   "to_ll": [
-    17.8807,
-    -76.7719
-   ]
-  },
-  {
-   "vessel_id": "d667ecf58-81e8-6818-e751-f7ead4534b9a",
-   "name": "CMA CGM QUELIMANE",
-   "mmsi": "229914000",
-   "from_port": "PUERTO CABELLO",
-   "from_flag": "VEN",
-   "left": "2026-11-10T06:43:20.000Z",
-   "to_port": "KINGSTON",
-   "to_flag": "JAM",
-   "arrived": "2026-11-11T23:43:28.000Z",
-   "to_end": "2026-11-13T03:12:34.000Z",
-   "from_ll": [
-    10.5323,
-    -67.9849
-   ],
-   "to_ll": [
-    17.8807,
-    -76.7719
-   ]
-  },
-  {
-   "vessel_id": "7d3cf13d9-91bd-a4a9-bd03-0c7dcba0c928",
-   "name": "SPA",
-   "mmsi": "538012047",
-   "from_port": "VE JOT",
-   "from_flag": "VEN",
-   "left": "2026-11-04T18:35:44.000Z",
-   "to_port": "FREEPORT",
-   "to_flag": "USA",
-   "arrived": "2026-11-11T20:46:38.000Z",
-   "to_end": "2026-11-13T22:28:46.000Z",
-   "from_ll": [
-    10.1898,
-    -64.8322
-   ],
-   "to_ll": [
-    28.8341,
-    -95.1513
-   ]
-  },
-  {
-   "vessel_id": "1db4b3305-5a0a-3295-a0e4-c0400490838f",
-   "name": "ANNA A",
-   "mmsi": "352002392",
-   "from_port": "PUNTA GUARANAO",
-   "from_flag": "VEN",
-   "left": "2026-10-10T01:09:02.000Z",
-   "to_port": "PORT SAID",
-   "to_flag": "EGY",
-   "arrived": "2026-11-11T17:40:28.000Z",
-   "to_end": "2026-11-12T05:22:20.000Z",
-   "from_ll": [
-    11.6704,
-    -70.2613
-   ],
-   "to_ll": [
-    31.4718,
-    32.3028
-   ]
-  },
-  {
-   "vessel_id": "cfb5bf7b3-3482-54d9-0781-f7fd34b8862e",
-   "name": "NACC STAR",
-   "mmsi": "255806061",
-   "from_port": "ORANJESTAD",
-   "from_flag": "ABW",
-   "left": "2026-11-06T21:01:18.000Z",
-   "to_port": "ST MAARTEN",
-   "to_flag": "SXM",
-   "arrived": "2026-11-11T06:26:51.000Z",
-   "to_end": "2026-11-13T00:47:16.000Z",
-   "from_ll": [
-    12.498,
-    -70.0173
-   ],
-   "to_ll": [
-    18.028,
-    -63.1111
-   ]
-  },
-  {
-   "vessel_id": "cfb5bf7b3-3482-54d9-0781-f7fd34b8862e",
-   "name": "NACC STAR",
-   "mmsi": "255806061",
-   "from_port": "FUIK BAAI",
-   "from_flag": "CUW",
-   "left": "2026-11-08T20:59:42.000Z",
-   "to_port": "ST MAARTEN",
-   "to_flag": "SXM",
-   "arrived": "2026-11-11T06:26:51.000Z",
-   "to_end": "2026-11-13T00:47:16.000Z",
-   "from_ll": [
-    12.0513,
-    -68.8319
-   ],
-   "to_ll": [
-    18.028,
-    -63.1111
-   ]
-  },
-  {
-   "vessel_id": "8901258c7-7ebb-ccd6-f040-0604b4c099e3",
-   "name": "SAIMAAGRACHT",
-   "mmsi": "246293000",
-   "from_port": "WILLEMSTAD",
-   "from_flag": "CUW",
-   "left": "2026-11-05T21:40:40.000Z",
-   "to_port": "ICOARACHI",
-   "to_flag": "BRA",
-   "arrived": "2026-11-11T01:47:00.000Z",
-   "to_end": "2026-11-17T19:15:27.000Z",
-   "from_ll": [
-    12.1047,
-    -68.9434
-   ],
-   "to_ll": [
-    -1.2742,
-    -48.4877
-   ]
-  },
-  {
-   "vessel_id": "021ad5bd4-4c04-5433-be48-f45f34f0011b",
-   "name": "ADVANTAGE PORTOCERVO",
-   "mmsi": "538010650",
-   "from_port": "VE JOT",
-   "from_flag": "VEN",
-   "left": "2026-11-04T22:42:16.000Z",
-   "to_port": "CORPUS CHRISTI",
-   "to_flag": "USA",
-   "arrived": "2026-11-11T01:25:12.000Z",
-   "to_end": "2026-11-13T23:32:12.000Z",
-   "from_ll": [
-    10.1898,
-    -64.8322
-   ],
-   "to_ll": [
-    27.7697,
-    -96.854
-   ]
-  },
-  {
-   "vessel_id": "2b2bf7b90-0ab3-3475-a209-1ebcc78b60ac",
-   "name": "SONANGOL HUILA",
-   "mmsi": "311066400",
-   "from_port": "VE JOT",
-   "from_flag": "VEN",
-   "left": "2026-11-01T08:54:14.000Z",
-   "to_port": "NEW ORLEANS",
-   "to_flag": "USA",
-   "arrived": "2026-11-10T20:53:22.000Z",
-   "to_end": "2026-11-11T12:05:04.000Z",
-   "from_ll": [
-    10.1898,
-    -64.8322
-   ],
-   "to_ll": [
-    28.8495,
-    -89.3628
-   ]
   }
  ],
- "vessels_followed": 969,
+ "vessels_followed": 974,
  "identity_fields": {
   "registryInfoTotalRecords": "int",
   "registryInfo": "list",
