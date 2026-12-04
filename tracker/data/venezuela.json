@@ -1,7 +1,35 @@
 {
- "updated": "2026-11-30T11:28:44Z",
+ "updated": "2026-12-04T09:39:53Z",
  "note": "Probable links from public AIS, not confirmed cargoes.",
  "tankers": [
+  {
+   "mmsi": 538006357,
+   "imo": 9722596,
+   "name": "STI JERMYN",
+   "length_m": 256,
+   "why": "AIS destination is a Venezuelan port",
+   "last_zone": "Corpus Christi",
+   "last_seen": "2026-12-04T09:39:53Z",
+   "destination": "VE BJV",
+   "arrived_us_gulf": false,
+   "us_gulf_port": null,
+   "us_gulf_first_seen": null,
+   "est_cargo_kbbl": 700
+  },
+  {
+   "mmsi": 563343100,
+   "imo": 9830288,
+   "name": "HAFNIA HONG KONG",
+   "length_m": 228,
+   "why": "AIS destination is a Venezuelan port",
+   "last_zone": "Houston / Galveston / Texas City",
+   "last_seen": "2026-12-04T09:39:53Z",
+   "destination": "USPAS",
+   "arrived_us_gulf": false,
+   "us_gulf_port": null,
+   "us_gulf_first_seen": null,
+   "est_cargo_kbbl": 500
+  },
   {
    "mmsi": 538007411,
    "imo": 9802152,
@@ -241,20 +269,6 @@
    "est_cargo_kbbl": 500
   },
   {
-   "mmsi": 563343100,
-   "imo": 9830288,
-   "name": "HAFNIA HONG KONG",
-   "length_m": 228,
-   "why": "AIS destination is a Venezuelan port",
-   "last_zone": "Houston / Galveston / Texas City",
-   "last_seen": "2026-11-14T15:42:58Z",
-   "destination": "USHOU>VEJOT",
-   "arrived_us_gulf": false,
-   "us_gulf_port": null,
-   "us_gulf_first_seen": null,
-   "est_cargo_kbbl": 500
-  },
-  {
    "mmsi": 538005808,
    "imo": 9721918,
    "name": "MARLIN AVENTURINE",
@@ -267,20 +281,6 @@
    "us_gulf_port": null,
    "us_gulf_first_seen": null,
    "est_cargo_kbbl": 300
-  },
-  {
-   "mmsi": 538006357,
-   "imo": 9722596,
-   "name": "STI JERMYN",
-   "length_m": 256,
-   "why": "AIS destination is a Venezuelan port",
-   "last_zone": "Gulf of Mexico offshore (lightering)",
-   "last_seen": "2026-11-13T10:01:48Z",
-   "destination": "VE BJV",
-   "arrived_us_gulf": false,
-   "us_gulf_port": null,
-   "us_gulf_first_seen": null,
-   "est_cargo_kbbl": 700
   },
   {
    "mmsi": 538012456,
