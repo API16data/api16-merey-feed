@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:35:46Z",
+ "updated": "2026-12-06T22:34:38Z",
  "method": "Voyages from Venezuelan crude terminals to U.S. refining ports by large tankers (Global Fishing Watch port visits + API16 AIS). Volumes are estimates (+-20%) from draught or typical loads, checked each month against EIA and U.S. customs.",
  "attribution": "Port visits: Powered by Global Fishing Watch.",
  "months": [
@@ -218,9 +218,53 @@
    "complete": true,
    "usd_per_bbl": null,
    "high_value_usd": null
+  },
+  {
+   "month": "2026-12",
+   "high_n": 1,
+   "high_kbbl": 428,
+   "possible_n": 0,
+   "possible_kbbl": 0,
+   "high_kbd": 14,
+   "with_possible_kbd": 14,
+   "eia_monthly_kbd": null,
+   "eia_weekly_kbd": null,
+   "customs_kbd": null,
+   "official_kbd": null,
+   "coverage": null,
+   "coverage_with_possible": null,
+   "complete": false,
+   "usd_per_bbl": null,
+   "high_value_usd": null
   }
  ],
  "voyages": [
+  {
+   "vessel_id": "5191c6a85-5584-17d2-f2b9-ea31049fd248",
+   "from_ll": [
+    10.7677,
+    -71.5818
+   ],
+   "to_ll": [
+    27.7879,
+    -96.8433
+   ],
+   "name": "NAVE COSMOS",
+   "mmsi": "352003298",
+   "imo": "9971707",
+   "length_m": 233.6520666666667,
+   "gt": 59852.4,
+   "from_port": "PUERTO MIRANDA",
+   "terminal": "Lake Maracaibo",
+   "left": "2026-11-25T17:52:05.000Z",
+   "to_port": "CORPUS CHRISTI",
+   "arrived": "2026-12-02T07:15:22.000Z",
+   "confidence": "high",
+   "est_kbbl": 428,
+   "est_low": 342,
+   "est_high": 514,
+   "method": "draught 9.8 m (API16 AIS)"
+  },
   {
    "vessel_id": "7fd410223-3135-ef7c-7f94-3225bfb618ce",
    "from_ll": [
@@ -286,7 +330,7 @@
    "name": "ADVANTAGE ATOM",
    "mmsi": "538006198",
    "imo": "9472622",
-   "length_m": 268.53593333333333,
+   "length_m": 232.36035466666664,
    "gt": 61336,
    "from_port": "ARUBA",
    "terminal": "Caribbean hub",
@@ -806,7 +850,7 @@
    "name": "ADVANTAGE ATOM",
    "mmsi": "538006198",
    "imo": "9472622",
-   "length_m": 268.53593333333333,
+   "length_m": 232.36035466666664,
    "gt": 61336,
    "from_port": "JOSE",
    "terminal": "Jose / Puerto La Cruz",
