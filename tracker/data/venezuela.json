@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-08T01:52:56Z",
+ "updated": "2026-12-08T13:07:00Z",
  "note": "Probable links from public AIS, not confirmed cargoes.",
  "tankers": [
+  {
+   "mmsi": 538012456,
+   "imo": 9403475,
+   "name": "ANGERONA",
+   "length_m": 240,
+   "why": "reported in the news, not confirmed",
+   "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
+   "last_seen": "2026-12-08T13:07:00Z",
+   "destination": "USPOA",
+   "arrived_us_gulf": false,
+   "us_gulf_port": null,
+   "us_gulf_first_seen": null,
+   "est_cargo_kbbl": 700
+  },
   {
    "mmsi": 352001337,
    "imo": 9567764,
@@ -15,20 +29,6 @@
    "us_gulf_port": null,
    "us_gulf_first_seen": null,
    "est_cargo_kbbl": 300
-  },
-  {
-   "mmsi": 538012456,
-   "imo": 9403475,
-   "name": "ANGERONA",
-   "length_m": 240,
-   "why": "reported in the news, not confirmed",
-   "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
-   "last_seen": "2026-12-08T01:52:56Z",
-   "destination": "FREEPORT",
-   "arrived_us_gulf": false,
-   "us_gulf_port": null,
-   "us_gulf_first_seen": null,
-   "est_cargo_kbbl": 700
   },
   {
    "mmsi": 563343100,
