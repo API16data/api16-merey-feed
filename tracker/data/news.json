@@ -1,6 +1,936 @@
 {
  "items": [
   {
+   "id": "672ef1a37802",
+   "date": "2026-12-08T20:46Z",
+   "title": "Acuerdo energético entre EE.UU. y Venezuela desploma el precio del crudo canadiense y proyecta pérdidas por US$20.000 millones",
+   "source": "Banca y Negocios",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOa1VxVGdUN0h6S2xySkltWHFuMGNkLWF5TVdGTFJhV0dNYWpyTXVYeFF4Q0Y3ZU1zSGRhWl9wbWJfaXZiaFlRcHktdmF3SzRZWGNUMy1Sa0pyVHAzWm00NkNTRHRyblpWUVRqelBOcHBLSDc2SUxDT1hoenNOU0lDSWFTNUlmdUEwaWxvLVlWZnk0UGtGR29qXzlneGxFR3lLWWU1bVRsQ3RJbGIycmhwc1FOdW1hZmJiZk5JUG91cC1vSnVPVFE4Q1FKNFNyN1FhdTAwdnl2cVNaYjRWejZ4Z2ZhLUVYZ1FiaWc?oc=5",
+   "category": "Investment",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "97144815f684",
+   "date": "2026-12-08T20:40Z",
+   "title": "Reuters: NABEP firma contratos por más de 1.000 millones de dólares con empresas de EEUU",
+   "source": "El Estímulo",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdTZlX1ZvVGJ0bEw2eWtFNkx6MzNjS1pPSzRzNUt5dmN1Z185N044QjdUaXVRVjA1YWI2OWhybUhSSUFhaHp6d3RWRmpTVU9jMzMzQlJFSC11Uk9TcXZaV2wwLWg3X2ZfcHhaR1g5dkM4c2ZETHktbEdVM2pCOHNVUXAtQ3ZNTUtpcjRQNU5aV01JOHFwc25rczBHUHVqQQ?oc=5",
+   "category": "Investment",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "bae22f541ac1",
+   "date": "2026-12-08T20:39Z",
+   "title": "NABEP surpasses $1 billion in U.S. supplier contracts for Venezuelan oil operations",
+   "source": "Oil & Gas 360",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRXJHM3ZCc1EtcEVqR2ptdThvQnlrQmV5cHQ1ZWVYS3dpcENZRTQzTEJsc3NBSnNCVUNIQjE5SnV4UHVwaHRFZTlvMlZMYnk2dW85dlVLWFhnX2ZCbG16RnVCQ2s5Nms2MUZTS2hHNVIxeXltWHFSTVo3d1Z6MFEwU3JlTl9Ca0czdUlrVXEtQWJPV3Foc3l4LUVPZFVCVEgxQjVINnBMSzJWYjB4SFpMWQ?oc=5",
+   "category": "Investment",
+   "via": "Google News: Venezuelan crude",
+   "origin": "rss"
+  },
+  {
+   "id": "05ec9134f5ec",
+   "date": "2026-12-08T20:30Z",
+   "title": "Guyana autoriza a Exxon explorar el bloque Roraima, bloqueado por la disputa con Venezuela",
+   "source": "Finanzas Digital",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQkFHYVBPbFNpYTZGVVhfbV9fMzRJalJseFhuU1ZBaGN6VjhkMXozRHlPRFd4eFN5WmlJb3BEU0NXbGpMYTFwUWpCY1dFR0RvcXVrM3pjQng1NWE1Zkc3ZC1abG9uSVR6VW5kVjdkVzU0WFEtc0JwOU9XMEgyX01mLWpWeWRHVHhzbG9aekpqX1FoMENaZDVJ?oc=5",
+   "category": "General",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "eec1bfaa318e",
+   "date": "2026-12-08T20:18Z",
+   "title": "¡AUGE PETROLERO! Nabep produce 250.000 barriles diarios y se acerca a Chevron según Bloomberg",
+   "source": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1fTmplVmdNaHg3Skdqem5SZy1ITWFjNjQ0T1Mwb3k5elUyQU50NzEzSlotYk9MdWROaDhr?oc=5",
+   "category": "Production",
+   "via": "Google News ES: Faja del Orinoco",
+   "origin": "rss"
+  },
+  {
+   "id": "29dec00a14d4",
+   "date": "2026-12-08T19:22Z",
+   "title": "Nabep destina casi 925 millones de dólares a proveedores de Texas para ampliar sus operaciones petroleras en Venezuela",
+   "source": "AlbertoNews",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMGVITkN2SzJNUDJpSmNuUVUtZVBDNVpscWZ6MTBSZXNvVGhJZE1VT0wyZWNKMVd0WmhGNVVBLS1hTUNCYUZCU1dkV3RCNHk0RWNwN2NEcXM1LTI5QUZjcWNjbVRPWHJFNTJlZDRabDhCZGRYOUtDcmdraXJGUlBER1VWNUpjcGJuaXNQQnNmM1BtMER4TkJCNzBGZ1E3bzlUeDFiaXBUemwxd0NYd0cwaklteHFMaGhrUW9zeEd2N2RSOVpoUHhCb2YyaGVYOEFoZTlQZ2FlekZKcDhUOHdlekltaHNFalhVdDdFVFpESmo?oc=5",
+   "category": "General",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "1771f5881312",
+   "date": "2026-12-08T19:13Z",
+   "title": "The United States imposed sanctions on a former lawmaker from Odesa region over assistance to Iran: details",
+   "source": "Українські Національні Новини (УНН)",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPd3FNemlGT29NZGpvQkJPTHA4cGg4eW1JbUVGWHU0ZWNpalRodndZZ0l6SGZ1WG1POUswdVhIWGkyZUhUdEo5bW1IQ0lRb09FWnZnZ1dMYUhrM1FkTFNhMnFzN3Y5aUhHR1RkQUtHQ1ZySVdiRFN2YzNpUzJkdzVwVnlacjZLc0NHUWstNDhyYUJDbVBUdG5aRXZEZWpiZHM2RTdma2o1eV9wd2h5RFh5dmN5TWVKVzNsTDNYeEZ5QUZMUdIBwAFBVV95cUxPbXp0WkZhWTRKcEhiVUlIbXBzS3g1NzFmNy11UlNqTThtd3FGMFdUVmJLTnVzYnFJd21CSHgwMk1ra18tMFo3UG5FTTZobWhjUWFkSjl5dktrb0laMXdfYm1yY2dQR3phcUlvRkRXLVh4MFpUeXUtRHJtV2VBb21oZVhqOFlYeTV0djVfbjZRNGhleWExdUZyQWd1RTdGUl9nR01SS2FYOVFNZ2wtc1lmbkZ2VHhFanFOX2dOWUtpUFM?oc=5",
+   "category": "Sanctions",
+   "via": "Google News: Venezuela oil exports tanker",
+   "origin": "rss"
+  },
+  {
+   "id": "e3be7b4ac3c2",
+   "date": "2026-12-08T19:07Z",
+   "title": "Bessent Warns Iran of ‘Devastating Response’ as US Expands Sanctions",
+   "source": "BasNews",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vdHpTYXV6YnV5R0hueFVfUmpSdFplYnBVdjlJUVNLMmRFbEJKWkdQYm9sRnBhdkhJcmgyYkZ5akdtU3NaR3B5YXlaU2Fab0ZT?oc=5",
+   "category": "Sanctions",
+   "via": "Google News: Venezuela oil exports tanker",
+   "origin": "rss"
+  },
+  {
+   "id": "9e859f9107e5",
+   "date": "2026-12-08T19:01Z",
+   "title": "China reanuda compras de petróleo venezolano tras casi un año sin operaciones",
+   "source": "Potosinoticias.com",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNlFzbnkxRVcwYnlMOGUxUjI1bVlpUWRTYUZfemwydUtuS1ozSUhfZjBhZ01DLVBHZnYxU3FMR3RSTHdwQTdXTlIyYlBzdDZvQ00xZ0ZnU1hHeFlhSEpFUWpMWWlLRGNwaVBSQnZ0OEVjM1N3UFJENlhaMDNuelhVZ0NBSnl6N29TcGxvTkM3MDNIdVRzRVFYWVFlbkJWaXltSWY1Y2tCbWhMdGtDWElDQlJzYVV1ZzA?oc=5",
+   "category": "General",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "559768914e96",
+   "date": "2026-12-08T18:59Z",
+   "title": "Investigan al venezolano Alejandro Betancourt por un aporte de 30.000.000 de dólares para un mitin de Donald Trump en Texas",
+   "source": "Emisora Costa del Sol 93.1 FM",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbWk1ZTh5WmU3d1hNSElrVy15VHRwd1g4eFo2dE9UOFltUE9oZktVVVhhVDdzOElSNmUwcU5BLUtpOFhjQjlpTXp4Y0J5a194dEhWaklLZHRoOGRiVEVzSkhCUFU5TkVzTHRsU09WNC0xUzhrcWpzSUdoMFVBX01BYTRaSlowTlIxOFpGc080czdkbXliNnA4WS00OTJjeWQ2R2ltYnJjdWdYNW5LblJtS2w0a3Fxc2JvbFBvQ201TldPS0ZPaE1WZlJkVjJrSE5RcG9YSGkzbWpidkdBUEtSMzduT1NDdFgwVmJFc29TQmJNc1VO?oc=5",
+   "category": "Investment",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "b235d525687b",
+   "date": "2026-12-08T18:49Z",
+   "title": "SLB wins contracts to support Chevron joint ventures' drilling in Venezuela",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdlV2VXlScnh3TTRpMEIxc3Z4c0p4VDFYYm1nRTlwVURWenZoYW9IOC1yRUR2MlFnczZtd3ptdDZaTkp4VDFRS3JHYnJqbFRCTHhOVll5YWZYOTV3N2FITEtQdXEwbDhmM3JYemZ0eVNzLXBuVEdiQktkM3lQNE5FbkZRZlNRNzByTzUwdzJaWERKNmtRQlVaWVh3WkJZalY0YXM2clBFVjFoanhNNm96TENMQy1ad1hWcUt6WA?oc=5",
+   "category": "Production",
+   "via": "Google News: Chevron Venezuela",
+   "origin": "rss"
+  },
+  {
+   "id": "5aeab392f367",
+   "date": "2026-12-08T18:48Z",
+   "title": "Venezuela recupera el negocio petrolero, pero la riqueza no llega a los hogares: empleos mejor pagados conviven con apagones y pobreza",
+   "source": "Iberoeconomía",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSFZjWVNZc0pxWVBFTGZGeVJwZnUzZ0lRaXRMMDMycHFaUVZuSDhqbkdLdGVKcDQ0Y1ZIbWNJVjdNTVhkdzE4a0hSZnNlSnVIVFdGVF9VaVRVazM0N1loYzU5T2gyWHB0aVBjQ0Jac1poMUVRcjJCb3Q3cU9ncFE4YTRSRXBxV0ZmeHk3dGlzSHJsdFpaMmljQV9ucWVla1VfN2RSbWtuWXo3bm5hLXhFd2Rzbjg3VGZzQk8yQmp6OGJTb0hFUFVldFNWUlc1dlRXX1NGbDNjb3lqT0JfVmpvM1BTR2l1Nmp6TWVrQXp5eEstZjE1d3I0S0xxLVFwSzJ5MTl4b1NuZw?oc=5",
+   "category": "General",
+   "via": "Google News ES: Faja del Orinoco",
+   "origin": "rss"
+  },
+  {
+   "id": "5578a073372e",
+   "date": "2026-12-08T18:41Z",
+   "title": "SLB Wins New Chevron Contracts to Expand Venezuela Drilling",
+   "source": "Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb2xCTzZ3RFVFcFJLQWdwMVFQT0VXelA3N0ZUMDVkNGdBcWgwWFpYZmhOWHRSRU5JVFplTkxzZURlWUJWbG9JTEl1UmNFNjdaUUxtc1ROdGhRWXhKVGVFUy10dF9JbWYwZWZ4dFdEN1JnSWpSUF94ZzRCaE5CNzdkcWswOUc2OFRVc3RoNUdiQk9VbXFONk0tV2FKZi1kTmQ4Tkx3YUJlQ3JUS0tSVXFodHlHVWdJbDZR?oc=5",
+   "category": "Production",
+   "via": "Google News: Chevron Venezuela",
+   "origin": "rss"
+  },
+  {
+   "id": "e514ebbcb237",
+   "date": "2026-12-08T18:33Z",
+   "title": "SLB expands Venezuelan operations with Chevron drilling contracts",
+   "source": "Oil & Gas 360",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMjZERnp6OGRKcXI5MXVCUWloeTdubU0xZW1vYzFaV1ptNVRxdHZ4ay05Q3RHLVkwX3NKaGt1UDdnZ29WbFUxU3NFaElkaDRkLVF4WTFRZDFTTnRROFlHOUMydDBoZ2djRmpMcFZGbWIwdkhpZFg0QklYWXk5Wm4yNms2aG0tT1h3UXJGR3k2bkJSNHZPQnQ1anFoZw?oc=5",
+   "category": "Production",
+   "via": "Google News: Chevron Venezuela",
+   "origin": "rss"
+  },
+  {
+   "id": "e874e1ec3f4c",
+   "date": "2026-12-08T18:33Z",
+   "title": "NABEP contrata en Texas casi $925 millones en equipos para el petróleo venezolano",
+   "source": "Finanzas Digital",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUHpSV1NQenJKTTVNbm1MSGpmQlN3Zk16dHNfSHYzcnpvdlZPNXZRRTVOeVR4TXJPcjdCUm1vbnoydkpHdV9pSnVpeEJqTGxreGozMWNfSm1xdDVhZXRNTnVpTUs0Uk1LMUVCeEQ0NnBGazlHV1BJWVVUR1lhZzJ0U0RoWQ?oc=5",
+   "category": "General",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "3d97316968ad",
+   "date": "2026-12-08T18:31Z",
+   "title": "China retoma importación de petróleo a Venezuela, casi un año después del secuestro de Maduro",
+   "source": "La Jornada",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbWludGt4Z08xejRHYkhDUV9scVI2OTRYYjhHZDlKczJBbjVKSjBTV0VqMFBVa0poc0pwZ1h2RVhSVUU0YnFPb0Q4RzFHS2g0QVZueWV4U2JtaW85cjRoUFRWRklVdkNoNGw4YUZpTTI4YzMtQXRGdDFBMktSZU5SZS1qNmNCWVYwaFhOVjJyNjYyUjRRTzJLbkw3bGFrMEFGX2hxM2VjZHRfZEtIWlRqUU9BS0VORW5TWHFGRXpVVkxPZW03TVdINg?oc=5",
+   "category": "Exports",
+   "via": "Google News ES: PDVSA petróleo",
+   "origin": "rss"
+  },
+  {
+   "id": "ecce57866430",
+   "date": "2026-12-08T18:19Z",
+   "title": "Bessent Claims Victory Over Iranian Oil Exports as Treasury Expands Sanctions",
+   "source": "gCaptain",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ1JkMVNMODVteU5xYWd4MHRpd2FQMU0xbWdzOHdWTXNmUFNTSUtUckhPTTIzVDFuMW4wU0ljTFd0UWdMSWxmbXVqb19DVksxcGhPZG9BaFdpZ2UyMGRxRE1QYWFZTU54Q2tYWlI5eUJ0THVUcDNxeFBUdWJROHBvcGp0STliSWdzUzQ2cU51aEFxUGhIZ2liTnZzWEdpaldB?oc=5",
+   "category": "Sanctions",
+   "via": "Google News: Venezuela oil exports tanker",
+   "origin": "rss"
+  },
+  {
+   "id": "b69321d35b2a",
+   "date": "2026-12-08T18:19Z",
+   "title": "ExxonMobil evalúa su salida del bloque Cepu en Indonesia",
+   "source": "Inspenet",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYMmpGR3UtRFQ3U2wzX3VaMi03VGZkYUUzanp6UXVIQ0pBN3NCT1hnbElEMVNCMGZCdXBpY1FocFdSekpGS010ZTNGMExFOFNWY3VKa2Y4LXcwOWhaeFVyQThEUlB4VExkRWpMRXBkU2dsVUlTdk4tcg?oc=5",
+   "category": "General",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "3e7d1b907c5d",
+   "date": "2026-12-08T18:17Z",
+   "title": "El régimen de Delcy reactivó negocios petroleros con China pese a la oposición de EEUU",
+   "source": "LaPatilla.com",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObXFCSnhwdTV3TTlCM3hrb0JTNnQtbl9pX3VoTmpuYk9TRnZZbC1lTEtSRnNNa3czRGZjckpzLU00UWY2YWJVdFZPMklYOUtRYXFrXzIwb05QQUNjLXRvLWVzZmpBVDVTYkZvSWFzMklqY3ltc2pwTVdPOVVNOURmdTFFRDFBN2tEYzl3dElLRHZEa04yVk9fdEY0Wk4yX0t6UjRXYzFMUW1qN295M0tHeDBldjktRkVLdEtYRw?oc=5",
+   "category": "General",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "122fd4227793",
+   "date": "2026-12-08T18:11Z",
+   "title": "SLB Wins New Chevron Venezuela Well Construction Contracts (SLB)",
+   "source": "GuruFocus",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPREdqc2V1Q3J1R3M4NFRpekk5X1JhZFdQTnhqZHM3bE1iVlVOdWxTVE9XMmpWdE9aaEx5NW9VdmlFM2ozc2lsaXQ0WnNvV2FSWWpGWUhBRU1oNnNyem5VbVM5VmN3dlNERWNOZ0VkcDN3dk5nN0VfQXBpeG5Sanlra3djdkwzZFZjMzE2NkJuNThfMDNncV9RLUZOaXJkMmpwMDZ3?oc=5",
+   "category": "Investment",
+   "via": "Google News: Chevron Venezuela",
+   "origin": "rss"
+  },
+  {
+   "id": "cd24c72fe88d",
+   "date": "2026-12-08T17:47Z",
+   "title": "SLB Wins New Chevron JV Drilling Contract, Extensions in Venezuela",
+   "source": "Egypt Oil & Gas",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnhHcV9BUFZFT1o1UTdJZmVLN1otV3BPS0NHX3dnWnd2cTNueGpBVWRTUHo0UklDOFpJSHNzTnI3aW1IczZELW4ybmQzMDhsY21pZDRzVG5MTWsxOGVKRmVjVldaMWJxRllockR2OHloVzRmSk9CZ1ExZndRZnlqVWhEbXI3aGx4TXpvYkJJUnNTRTExTkl1eGNsYjU?oc=5",
+   "category": "Production",
+   "via": "Google News: Venezuela oil",
+   "origin": "rss"
+  },
+  {
+   "id": "f6e3ef7ac7e7",
+   "date": "2026-12-08T17:39Z",
+   "title": "China’s Crude Oil Imports Rise 24% as Middle East Shipments Surge",
+   "source": "Egypt Oil & Gas",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVVkwM2lmRnhIaXRKWjBBc1RMZV9DNl9tdlNlcDNuaE9rUkxEVlQ5NUM5eml3RUFrcDMxWHNaV3RJb0pQRElFZFY3VzlQbElBWEg4S0hXQi1IbndjQnMxZmlWbldXQVB4NHA0ZEZlUDVIeHBvLXZJbU1KTEdWSkcxaERBR2FCbTl3LWxkRUZXTUtIeW9TdlE3UkFn?oc=5",
+   "category": "Exports",
+   "via": "Google News: Venezuelan crude",
+   "origin": "rss"
+  },
+  {
+   "id": "5d70fcd7766d",
+   "date": "2026-12-08T17:35Z",
+   "title": "SLB racks up well construction contracts to support Chevron's Venezuela drilling activity (SLB:NYSE)",
+   "source": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONVBmQVpHSEZ1YXF3c1ZXaTNfVlJEWGs0LV9wcG9fbkIwZzNSdkJqOHhia0dNZXRrd0FiM1ZvY09LQTdfU1N6M1RiS1p0ZU5jTElmcVZBVmpoeTJuTDVVbTNSMEliME4yMFNZcGJzdXVGNGFsUmtsLWpfRHRTd2NTcldkTW9rR3ZkcWN4RnVYTnNMaHJMYUk0VDM2S3ZmdloxRlBURHNKSEVac0NKeFhmZncwWGlIemtsd0REa0RNeTVHS1Q0?oc=5",
+   "category": "Production",
+   "via": "Google News: Chevron Venezuela",
+   "origin": "rss"
+  },
+  {
+   "id": "2c6e33b28209",
+   "date": "2026-12-08T17:31Z",
+   "title": "SLB suma adjudicación de nuevos y extensión de contratos en Venezuela",
+   "source": "Descifrado",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOemNFOExPSFJPbjVpVFdQZEFuMk9zRkZONmMxY1FlNFprbGlHdlVLdEhtUEF0cHlqdjgwczVheHRXdWpvOG1rWkZKaVE5YnhSdHNiZE5vRFYwTWVoMUZoUGNyakF4NGVqRDRmZEVyVG4tZzhhSGdMbVp4TXd1WU9nMzBSWW40eVBCbUp6Ylo4Rmtmb0pvbVhFRkg5UFhWS0Zzbk9kMnN4bzZEV20x?oc=5",
+   "category": "Investment",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "a996120890df",
+   "date": "2026-12-08T17:20Z",
+   "title": "Alejandro Betancourt, Trump’s Key Partner with Venezuelan Oil",
+   "source": "Havana Times",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUmlaNFlRTldVX3M0UmFMZ2F2dWtNZkMxeFdvRjRMa0kyMmk0MlFlWndtZTBWclhvU3BMM1FOSHlmWlF4cS1YdmlMeXlEa2Znek40Ml9zY09sVjhGSEt4bEtkbzZFY2V0LV9ZYk10SDBYY05WaW5GZncyQVlRYmdVM2FMQkhsWUhUMDQtZzBBVGdlY00?oc=5",
+   "category": "General",
+   "via": "Google News: Venezuela oil",
+   "origin": "rss"
+  },
+  {
+   "id": "1425ef42a565",
+   "date": "2026-12-08T17:10Z",
+   "title": "NABEP Spends $1B+ with U.S. Suppliers, $925M in Texas for Venezuela Oil - News and Statistics",
+   "source": "IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNajNkRG9oZFYyNDdWRmRMMFQwM1VjOWhsZkd1VHZjdE5LT0ZmVDFLbTNFUE5fbTZUY3V2RjZuSXY3M0hKLUtTTDZnbzV5T1V2SU9WTHQxREFobHNSYm9lNGQtU3A3MkhRdy1yeTBKQmdQWlpjUU9KY25Db2tRa0VSU0VoMFIyNjQtM3UwRG85OGZnOE96UV9EckEwXzhzcTdzYUNXeVVXaE1jX3lNRFJHeWw3UkhsT3d4bjlibnUyWnlVd0tNZVIzTFdSeWFOYWRtUEE?oc=5",
+   "category": "General",
+   "via": "Google News: Venezuelan crude",
+   "origin": "rss"
+  },
+  {
+   "id": "52b308bcd870",
+   "date": "2026-12-08T17:03Z",
+   "title": "Netanyahu, Katz seeking Iran war to remain in office: Report",
+   "source": "The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVFhjRFNUZ0FBdlFaaGhSekc1dk8wOWJOdVVDYmlGSXF3eHJHZ0h6Y2NMT0pNc0JUTl9GbU5kUWhFazh1MWpVM0N1UFZLOFdWTTRuRmpzdDEyNjQyOG1QMG9wZFVVRzJ6bUVrcHNfZzY0QTRibllMNGhiSDJBekpjY1VxaFpMbktTc21veWk5Z0ozTmdxbDlGLUhJWFNXOE5ZaHJxdE5wekgwbklHczRyWGdQbk1LRk0?oc=5",
+   "category": "General",
+   "via": "Google News: Venezuela oil exports tanker",
+   "origin": "rss"
+  },
+  {
+   "id": "998edc914530",
+   "date": "2026-12-08T17:00Z",
+   "title": "Venezuela Energy Week 2027 Executive Sessions Focus on Venezuela's Upstream Revival",
+   "source": "EIN Presswire",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPck54bHVzTEpkcDU1VnR3bEFmZGhRS2NxZ0NUanpzZWxpNkJnV1d5SVcxR3FqVFQ1SzQwYXhHUC1Ldk5DR0UwaGhpejJRSXFyOWowbm42OVNKYWxUUER1OWdQblBFd2htY1NHcTNSdTZnVmo4NUtVRkxPWGZCTGo5RzBfVHNtb2dNbkJuZGM1SUVEX2tPRGRkRF9MSVNjOExzWk5UNkxSa29aRlNvRi1MS2Y4Z3hZY1l5NEtaUFJiTDBIeGJWY01aOXdR?oc=5",
+   "category": "General",
+   "via": "Google News: Venezuelan crude",
+   "origin": "rss"
+  },
+  {
+   "id": "4dc69ef69a64",
+   "date": "2026-12-08T16:52Z",
+   "title": "Venezuela's side of a key gas pipeline is in better shape than Colombia's, ambassador says",
+   "source": "Latin Times",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ29qLUVmaDl3ejNfektJNDJUbnhsU1hLUnFFYmdhajhkUW9aSUtZT2EyQWc2QWVQeXptYlU4a2l5azNJYmJWWExsLU13X3hkZFVjT1pMeWZmd1RkZUI2b0ZFTTAwV2lJVlFSQzJ5X0U4TTMwZ19udXdyTWxteGpBMjJuTmRCUU56djM1SFFNZjB3QQ?oc=5",
+   "category": "Gas",
+   "via": "Google News: PDVSA",
+   "origin": "rss"
+  },
+  {
+   "id": "b592a9727c1f",
+   "date": "2026-12-08T16:51Z",
+   "title": "Bessent says Iran's economy is collapsing as more sanctions target oil transport",
+   "source": "The Korea Times",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR1B3ekNiOTcwY2hKdVdZWEM5di1KQU5wY3FDR0poNFYybzhVWE10SFNjSm5hX01lUW5QUlV1Ump6Sk9GSjdJdkxjOGw0TjB1VTZrS2FCTXA1aWFCV19TMWU2OGhjMmlKT0pvZ1ZoRFgyTkRCdmQ2VEJld09faFNFbzJQQjRjWnlnOGl0VXQ0ZTQzSHFYSTN1cEQxa18xdDdVelRJbjFUaGFRLUZWSXJvaTdzeTRqNVRLUHVET3hRYnbSAcYBQVVfeXFMT1NJYTcxZUlIZ2tZcUtHbGh6VmIwYThwa2pEV2VFam9nUHpZdFd3T2ZKcnozWm93OEk1ck1SRWVlelpaMERJNHZmLWthbTQ5dlVrQkt1ZXkyLWRqaV9NT2dKRy1GWFZWZWFGRFo4M01BTm9VQ3BKTzhvZ2djVVc3RHo2OE5SejJNQktKM2N0OXN2VklnR051TnBwUV8tQnV4WVdhZW9XbEZrRDJ6NGltVmVRLUlzeEx1NzIzVzNJMmlpcWFoNnNR?oc=5",
+   "category": "Sanctions",
+   "via": "Google News: Venezuela oil exports tanker",
+   "origin": "rss"
+  },
+  {
+   "id": "cc1b34ae7646",
+   "date": "2026-12-08T16:50Z",
+   "title": "China concreta su primera compra de petróleo venezolano en 2026 con un cargamento de 1,3 millones de barriles",
+   "source": "Noticias24hrs.com.ve",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPd082OGFKUFlJZUxsM0hGS2IzbVhyZlF2cFRpS2pXcU4xMm1qNUNPQ2J5QlpWMDY0VnpjNHFTZHpxMzFIakpnRzZPdFliUEZNa2pTa1pXclBEcFItVEcyX0tEbE85eEhBMWk4Smw1V29VQzRJaHkySnl4YS01ZS1CaVVESzRLOUpMQ0pqRmdQR1JRR0EweFdyWDJQSGhOQ3ZkUnBmV29SdU8tb2pFMkVGS0ZpdWp6eHdxTW5KSGxIRGdkUVhBbkw3ejNPZjQxVFc5WDBuTVJXUGIzZw?oc=5",
+   "category": "Exports",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "6053f05eb256",
+   "date": "2026-12-08T16:47Z",
+   "title": "Nabep invierte cerca de $112 millones en remplazo de tuberías en el Lago de Maracaibo",
+   "source": "La Verdad - La Verdad",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHFXdTkwTUdSUHVRTUpVdzhHekQ4VWlNelBVaHQ1bnpzdGluUzRTQjFjOEg1RF81UmhpcHdfSjFBQTZQdmZ4WFVqVF83eS01YlBIc0FORWxRa3h0MmYtUDN1QWhSWGU3VkRPYzBKTWRLWnRURVlSdmFwMWxsMlRIOURLX3RzR0x1b1lJRElnV1NRNzY1NGs0YzZQZTZZMUpwNFhEN1NvLTZBQQ?oc=5",
+   "category": "General",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "33b4bda2b250",
+   "date": "2026-12-08T16:44Z",
+   "title": "NABEP tops $1 billion in U.S. supplier contracts for Venezuela oil work, mostly in Texas",
+   "source": "World Oil",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOHJscm1hRWZBR3F4NjhCdFlMUXpjVnlpRFgyVEF4ZllpRFFnVTB0cTFnWUVuamprcUUtXzMwak1mdHZtRXNGTlhKcHVnLW5CQ2NCY09temZuVDgtdTRPZ3NBWFR4aVo5RTJkd3NKMktLQ01QeDhmdXBRck9PcGRkNW5UUDNTeG1fMGFSbTZYdzFpdjV2UGtpaTNjVmwxREhFYUNEY2E3QklyaXFseGlmOXl6YUQ2TzZFcUwwUEhTR2tZNGpG?oc=5",
+   "category": "Investment",
+   "via": "Google News: Venezuela oil",
+   "origin": "rss"
+  },
+  {
+   "id": "2f9801831fb2",
+   "date": "2026-12-08T16:31Z",
+   "title": "Plan Venezuela Renace abre canales de inversión petrolera con 33 empresas de México",
+   "source": "Yvke Mundial",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaWUxQkZTcW1wTm1FM1hxd1UyOEk4WjVXdjlGX2JWVDJlbmJnZVExZWdIeVZKYVFLQkZsU09tcjU3RkxiaUlWSHY4c21HMU9BdUdVYjZ4eDlYYU5vMkZkRjQtUW1XeEU4ZmNnRXZ1U2RITElDVm9hTEpjWjNLb3YwMFJETHBkWjFoS2pMSmYxRVl1MHRUSzI5YXBtYlg2Y1IxQXQ4RlUxNTQwNi1oU2UzbHNB?oc=5",
+   "category": "Investment",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "34bb44db9bbf",
+   "date": "2026-12-08T16:04Z",
+   "title": "Treasury Reports 1,500 Iran-Related Sanctions Designations",
+   "source": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRVRxTkZiWXZEc3FXMjBjU3VZRzV3b3hfTmpWUU5Ja0E1T1NIMk5YVDE0RDREOW9mb2RuNEdja01iV1drUjlXRFQxa3FvMXVnOElKREJBek12dUFGOW1iX2xNdEl2Z0RMTTRESXlVVTB4eDNfbXRUZFFIb3FVRFpOOTFMTmhlZmNsSXplQmN3YVNIZw?oc=5",
+   "category": "Sanctions",
+   "via": "Google News: OFAC Venezuela",
+   "origin": "rss"
+  },
+  {
+   "id": "4f289215ccbd",
+   "date": "2026-12-08T16:03Z",
+   "title": "Latinamerican Oil, Gas & Energy Association evalúa positivamente el Plan Venezuela Renace",
+   "source": "Ciudad MCY",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaUhfUDNvY3RGZGh4VmtTNk9iUTd0RldocC1ENENVcFNZanVsRFJmbmNVRTQzVTZ0RDV2aFltMUpzMEttbW0xMnNaaHpoR3pyNWhiZmRRZGlxOEZEWXFaaTRLWW5xZU5uNHJkU2FISVRsU0h6ai1mYXp5R1RTOTFfdGRKallzQ1duSEtMR1M4YTBEWktVZzljdTRoZkNJMDlJODJRR3BibTNFQThmUjJmRkNn?oc=5",
+   "category": "Gas",
+   "via": "Google News ES: PDVSA petróleo",
+   "origin": "rss"
+  },
+  {
+   "id": "765d00bbd809",
+   "date": "2026-12-08T15:55Z",
+   "title": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTndPYWRUUUcwTFViTlFSNjN5dUtGV3pSSi1IQjVvUFJ2MWpxWGY3dzdCalJ3TnczLVdnaWstMS1OV1pOQTB3bWl2djNDaWNkNVRQTG5lT2t6VDBkaGdtQm9EWmtCVW5nX1JxMlZaekpieFZjZ2xmT2k1bUY1cW5UVDZ1ck04enFRUnBRaDRuLWRXSlRFTEJPSGNLamlhZkx1X1pfStIBqgFBVV95cUxNWHB6NHJfaUZ0eVAwV01zeUpnWUF1ZUNZUUltT3V3ZGQ5Sm95VERPTXo3V2ZYZkQ0QnROcVkweUFQaHZVTUJWdzZlUjNUaV9RbUl6MGo1d1ZoWmx0ZUUzRElsbExCWU1kLXJZTVZuNzFSQWJYSWFfX1JRTHhvbWl0Z3o5Vk5kdHRSY2lZWm92eVFSS3M5aW9MaGJVbDNKNXZaQWE4bGZyQk1IZw?oc=5",
+   "category": "Sanctions",
+   "via": "Google News: Venezuela oil exports tanker",
+   "origin": "rss"
+  },
+  {
+   "id": "6933c570780f",
+   "date": "2026-12-08T15:52Z",
+   "title": "SLB Receives New and Extended Well Construction Contracts from Chevron Joint Ventures in Venezuela",
+   "source": "marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYnNvMk1CYU84SzJad1diaUozcVBRblE1dmpycWNaZ3NnTk1MRER5aVowWXc1UTB3OFVsQ2NILXdpUnhqT3YwU21pajVQNTc2aVJGNXlNRkFxS3hWbEEwRVh2eHkwWldiZmVQNktnRk84Z1BIUk56dVhsNWlPbjZtSlVfOVBaRHNlNnBVQ2JWUXZhSG5iZnhJS2pra2F3TEtIZVFrNVV1TEhBcTJZalNLakRpS1o1T201YktHVDJuUmlSMVVjVDdITExwLVAwSTVmYVVBTTRoV3dEMjBlSEJRSDJjRV9SZw?oc=5",
+   "category": "Investment",
+   "via": "Google News: Chevron Venezuela",
+   "origin": "rss"
+  },
+  {
+   "id": "3a86a64f63ce",
+   "date": "2026-12-08T15:46Z",
+   "title": "India Lifts Curbs on Chinese Tankers For Gulf Oil Imports",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUwwdHM0UXdobXU1Yk40RHBkTmNwN1NadFFGUEVUbkZ2X0pmdnpoWTZuWjEya00tU0ZJSFp0SVlIRmxSc3dGOXE5T2ZMUFdCVThrU25udWc0TzdFOW9YRkdqX0YzOU9BR2NQUnlPUUNmcjJKWExJYlRPaVh6OTRBMnlTa05LT0l3aUZjUXJidmxOWGJHNmRYaWFxS2RnLVFUMEhqdGpnQjVRX2JO?oc=5",
+   "category": "Exports",
+   "via": "Google News: Venezuela oil exports tanker",
+   "origin": "rss"
+  },
+  {
+   "id": "e38e320b6fab",
+   "date": "2026-12-08T15:31Z",
+   "title": "SLB wins three-year well construction contracts at Chevron's Venezuela ventures",
+   "source": "Mugglehead Investment Magazine",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnd19uLWVCTVdNMGVVVlpMQzhfRkRQOVZuM2lqQk9mUXZDelpMdkVlcXB4WDN2dHRDc05SZHBBZElvR092eE91QmhCNUc4SEFzbnNQTDRDeDFQd2xIMkxDSUxVWmpnREVsZm5kbXdSS1VqNXRBNHZwZFdxaHNpUQ?oc=5",
+   "category": "Investment",
+   "via": "Google News: Chevron Venezuela",
+   "origin": "rss"
+  },
+  {
+   "id": "39593aa29d49",
+   "date": "2026-12-08T15:21Z",
+   "title": "​Treasury Sanctions Companies in UK, Moldova, and Hong Kong for Moving Iranian Crude",
+   "source": "The 420.in",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWTZVak00ZDVWN0JzVHlQWDhLSmF5ZV9wcUtkbFA3eDhVenpGeEpJSGZEVUtEMzc3eGdkaWJseThOTHk1eGtqWjN1ajV1QU9fSXZ6QVJrRjFzcW1EdUp2R1VIVGpNWDFkWWZhNWhsQmZMcUdKcW5rbEJ0N1c3dnlZMkNJbDhCR2dQcDhqTzZrRWpPZ3I0ZnpqWDZxNU1XRmM1MWc?oc=5",
+   "category": "Sanctions",
+   "via": "Google News: Venezuela oil exports tanker",
+   "origin": "rss"
+  },
+  {
+   "id": "815e1e84a788",
+   "date": "2026-12-08T15:04Z",
+   "title": "Tanker attacks risk holding up oil trade shuttles in Gulf",
+   "source": "Transport Topics",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEMkdtdUdnUVBlZnplc243cWZTNGhCc0p6UWpMRktKY040X3JHLXgwQy1nU2JtdzZDQnF6RjRmZDIxSDhqRjFua29qNXJGMF9vaVBHd1AxdW5sR1hXRDB4S1NtN0Q4eVByUjg0?oc=5",
+   "category": "Exports",
+   "via": "Google News: Venezuela oil exports tanker",
+   "origin": "rss"
+  },
+  {
+   "id": "432c07d72dbc",
+   "date": "2026-12-08T15:03Z",
+   "title": "SLB wins new Chevron Venezuela drilling contracts",
+   "source": "Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOenFBOExaU2ZCTWJiYzJFdk5EZEVSZm9yVGJybnJhVFBsVWJqa3huZTN0R0dWV1ZGTlFxclhIMUFGNFB1dzFkUWZqelhZcFl1NUlmOUJRemhyN3JLVnFrdWNLMEtxWjNfMWoxVFlYSVlOa1YxMUhacUxnZGwyNDZvaUhZSEo5Y1FRSlBlT0hwdXhEbEtIT2RMZVFlN2JybUZ4dml4eWkxMHVmQTJYbHVydg?oc=5",
+   "category": "Production",
+   "via": "Google News: Chevron Venezuela",
+   "origin": "rss"
+  },
+  {
+   "id": "847ac09ca076",
+   "date": "2026-12-08T15:01Z",
+   "title": "SLB awarded contracts to support Chevron joint ventures’ drilling program in Venezuela",
+   "source": "BNamericas",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR0R6dkxnR0ljZkh6YjBzU3VpdGthQ0gwLXpqWVdvc1NIQ3BzRXNrMWloVkN0RHB4Ti12TFBRbzZSdndHcFBEekMyaURGUVQzN0ZWMEhXUTEwZ1dXdW43WEFzSGU4dmZTWXVuSzNSdDZZYWZ3ZTAyZXpiRDNMdnUzUGdGc2czc2JON09HWjZkcTNtdUpWQWRJN21Dc1FUR2dYd3pGbTFvNnVMeGNmR2lTTHk4MUdXWEtyYU5YeA?oc=5",
+   "category": "Production",
+   "via": "Google News: Venezuelan crude",
+   "origin": "rss"
+  },
+  {
+   "id": "ee2ccb8050b8",
+   "date": "2026-12-08T14:57Z",
+   "title": "SLB gana un contrato de tres años para el regreso de Chevron a Petroboscán",
+   "source": "Finanzas Digital",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaGlpMkpjMDNmUk0zUlBLRlBJZThKV3hNZUdiRVNpN0xRdmxqU2JnVW9fb21YYmlVXy04NmRCVkJ0RjR2ZHJ4NDRIYmtLem9yMUtWQjBwR0h0S2xpaUF3LXU0WVJVZHNocnVoZUdWOC1mMnA1M3ZOUEpJWkZOVXJNSlAzME11OFQtajdmVQ?oc=5",
+   "category": "Investment",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "8d61634f6611",
+   "date": "2026-12-08T14:54Z",
+   "title": "Con un envío de 1,3 millones de barriles de Merey 16: China vuelve a comprar petróleo venezolano",
+   "source": "Descifrado",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOelRuRThpSlF0aDktcEV6UUNJTFFpWE1wdjBtSUhjY1gzXzJycEZvMXloZDhXdU92NDFCQTlYTUVyZGtrY2JRUDN2eTlQXy0zbzBBSEJORHphSUtuNmNPQm5QS1BWTzlFcnhfc0czMWw4akp5NEVtSXB0Z1RLLXJBWV9CWVlZYTZxM2YteXFDV0NQOWJOcVk4cHBTQlpmTUZHd01RaWJ3Y3NBcTFwejNPMnVGMkJqLVdmaW9CZ19IQWR1cmJFQmlON2FpblN4UQ?oc=5",
+   "category": "Production",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "e17a3996add9",
+   "date": "2026-12-08T14:45Z",
+   "title": "SLB secures drilling contracts for Chevron joint ventures in Venezuela",
+   "source": "World Oil",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZExuNzhSbzFVUFVRRENDN2NMVW91OVl0S2Q2NHVVenU2bGdEeW8tMjFVWmx1WE51WDhvZkZsWDlaclExMTVLd1JFVFdNWGlTSzM4TGdEMTIwc0RuajAxdHFfMllUZk85MDlVQUJsajdfQ3FTYWNBVFJuQXgxYnpaeXlfcE1uczV4YXpJMzVJbDJRUnVjaTltVmFJTUdvQjlzWnRRdXF2MXA0WnEycEJaag?oc=5",
+   "category": "Production",
+   "via": "Google News: Chevron Venezuela",
+   "origin": "rss"
+  },
+  {
+   "id": "2d07bb1073dd",
+   "date": "2026-12-08T14:45Z",
+   "title": "SLB Wins Multi-Year Chevron Deals for Venezuela Push",
+   "source": "TradingPedia",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdEpZakM0cDI1SE5SVFdoTUg3NDVhSUhOZGZ5NVBTY20tekpDTDRoM2ZodGhkYVNnSy15eHN2d3c5TDA0Y2JfT0psUnBub0NJZXA1TDFvaVpHVVR0UTBhUUk1V3F1OEJlOWJOSV84YkRGcXJtNWJSREZ4cVBLQ2NQTW1oRnpFbDRUWWdnZTgySWdtY1hkdURFRw?oc=5",
+   "category": "Investment",
+   "via": "Google News: Chevron Venezuela",
+   "origin": "rss"
+  },
+  {
+   "id": "afb0b24c136f",
+   "date": "2026-12-08T14:43Z",
+   "title": "Russia Ships More Crude as Pacific ESPO Flows Fully Restored",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ1lwdGNUOGhMX0dsUEF4QjdONDhrVmFTTnBLOE10NFlULXVmamxIRUJaNHNoazZsZ0dFTVk0d2p0WENCUXJvRjBRa0NHRlpvejZxSktPV3pNNTlaYjBfOTZPUjQwYThLbzUyYzNtZWpDendnYjNfU0p1UDhtSXN1ME9uWnd6YmlYSnpXajAyMWVZOUxXTjRjMmE4MlZpQlZmV2FoNzZoQmNRZkJ3RGQ0MDBucS1TZ25CdkE?oc=5",
+   "category": "General",
+   "via": "Google News: Venezuela oil exports tanker",
+   "origin": "rss"
+  },
+  {
+   "id": "8055e9587e4c",
+   "date": "2026-12-08T14:41Z",
+   "title": "SLB wins new Chevron Venezuela drilling contracts By Investing.com",
+   "source": "Investing.com Australia",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd3N3WWVEWk1vQ0NTaF9CMXp4RW5VZzNEQll1RWZGMHE5MDFpRk9tZDRLZ2xsRWQ2RVQ4VlFhQXo1N1d5X0JuRzhJbHZkUlVaaGNneDdsUmFBb2g4dXN4R0IzMFZNV3ZsRUlVWEZxYUl5X2VqbEk1V3FFb1Q1aUpmRndETGVjUFlOYlIxTlQwUjBBWm9wS2JvVGR3WlBJeFJDZVExc2dwNFBhQkluUjNN?oc=5",
+   "category": "Production",
+   "via": "Google News: Chevron Venezuela",
+   "origin": "rss"
+  },
+  {
+   "id": "9dcab3e84297",
+   "date": "2026-12-08T14:40Z",
+   "title": "Con US$5.000 millones reinvertidos en 2026, NABEP pisa los talones a Chevron en la producción petrolera venezolana",
+   "source": "El Tequeño",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRzROd0Z2YV9yb3RsWW9pZU9LOTduUHFRYUtvNWVoYko1cUNLU0tmWktLek5FV3JyV2dmNEg5WDFjcEh6eC15dVhZU0hqMS1vNU9zMGxYakViS3JuQVVLQkMzeGNrV0gzcl9CUXNkUV9MUWFNVDZVS2FzdFVXSlhUWll6d015M0Uzd2tMZnNCWmNGY0ktVG9YSzdzeEJoRlY1dUhrdFFFNGVrM0dPQkJJRmduNXREeVVlVjlHSXp6WElvSWpXNzZCYVo4YzZzMFVxNTJkeDMtQmluUQ?oc=5",
+   "category": "Production",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "eae300e66fa3",
+   "date": "2026-12-08T14:31Z",
+   "title": "SLB Secures Three-Year Well Construction Contracts for Chevron Joint Ventures in Venezuela",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUQ5NXhxU081R0F4MHM3SlN1enlHSllBX05iV3FHMUlkc081ZnA3UHJhMjdpVFllTkJGcXZJaWZ2eU9YNmV1MDlwQldvUllCVE1VY1JQa3ZiQl93UWR2eWFNT3BxNXJ4V2VxUk01YW52Nk1FeWxmVy1uWkI0Xzl5YU0zVkdOZFktQzA2eno2UnhTWDU1WjVN?oc=5",
+   "category": "Investment",
+   "via": "Google News: Chevron Venezuela",
+   "origin": "rss"
+  },
+  {
+   "id": "6515c5c68851",
+   "date": "2026-12-08T14:27Z",
+   "title": "Betancourt a Bloomberg: Estoy invirtiendo para que negocio petrolero sea demasiado grande para quebrar",
+   "source": "Efecto Cocuyo",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMXZHWE9lS19nQWpUT2tTV2tweFFQS01xSHNLLXY2VENrVF80X21ac2dPYWgtOUNzdzJUM2V5d1VkOU84STNXQmR4Zi1QLTdwU1lFX0VVa2lHXzlZTC1yMXFwQ1BXZjd5QnNZS01yVVBDLU5obXAzNXBlYkRsZzdlQ3hZY2JheUI3QzBxM3RPSHY4UlRFM3VJM0pBbm40ZlZnZE5jbGxwbllwZjBxVm1LMW9MUHBjUW1KVTE3ajBMS1RYM0NfdW1uaW1aTzZOamVsMkNTVC0zX19ESFU?oc=5",
+   "category": "General",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "5ff2f9f33015",
+   "date": "2026-12-08T14:25Z",
+   "title": "China importa crudo venezolano tras meses de pausa",
+   "source": "El Periodiquito",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMG16bF9iSkZkSWxGQkxBc1hVbHNGTU15Slp2ODlQMjdPRHZLZzVQeHU0VXNnai1JM0ZDZnRWcG05bDE1TVhwQkJ1TURtZ2FZN0RhcUdiT3RFM1RsSmpSRWEwZmZiX0JZcnBxRGh4M0hneVd1TnZ2bHY3S0g5aGhXWVlKQzlhVVBuR0tuUE9xWG1ISXYzalE?oc=5",
+   "category": "Exports",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "3d4d51a8c3a9",
+   "date": "2026-12-08T14:23Z",
+   "title": "China reactiva compras de crudo venezolano tras pausa de meses",
+   "source": "Curadas.com",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHVEbkdlakNmV3VGSS1PZFkxX3lRTkxBTGxNbWJ1TTVKM0ZQQVBNR1ZjUzNvWmdlWG9DX0dWZUJvQkl3Smg3N3ZtTU9pTXo0ZHk2LUlOR2JqbEM0b1NKOFVLcEprZHFvVlZMc25uNTltVTlIdnd6QzB2S1pzYjktWkVCNlB3VDFQZFhV?oc=5",
+   "category": "General",
+   "via": "Google News ES: PDVSA petróleo",
+   "origin": "rss"
+  },
+  {
+   "id": "51d6889ee0a2",
+   "date": "2026-12-08T14:17Z",
+   "title": "Rising Attacks Outside Hormuz Heap Pressure on Gulf Oil and Gas",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3h6R0VBdDJ6c09BQWNmWWhIN0VQTkl3cmhkY1dBcmVhVDZ6MEVrR1VTT0FNNDF2T3B0bXVUV21venZIV3o5cWdCNXVlbzRYZGpPVURmbk9nVDU1ckxnRkFzUjVkNWFMekhGbjE1bG9VVk1NOFB3Y0R1NlU5NHEwa1IxYnJxSHZmSGVxcHBvUlozclo3WXo4dnhhbm5FMVNYMDRHeHhISVppbllzeWtBZHVMdkY?oc=5",
+   "category": "Gas",
+   "via": "Google News: Venezuela oil exports tanker",
+   "origin": "rss"
+  },
+  {
+   "id": "d6a0106d3d98",
+   "date": "2026-12-08T14:16Z",
+   "title": "China will receive 1.3 million barrels of Venezuelan crude oil after one year",
+   "source": "Inspenet",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53RWpnc1ZyRXFRUmRSNm80aXptUEZKeUFsOFBwMEJWcVFQTnJXWUlPbUk5eS00VFFRZENQd3l4Uk0yOFdRWkxDSmZaTmZaQVJQSF92cXRNWTBhMUNGUkxuZWJoUmMtUmdrb0tlNUJxcFFuRm1QZkdXdG5VZw?oc=5",
+   "category": "General",
+   "via": "Google News: Venezuela oil",
+   "origin": "rss"
+  },
+  {
+   "id": "0b2eb263f8ec",
+   "date": "2026-12-08T14:16Z",
+   "title": "China recibirá 1,3 millones de barriles de petróleo venezolano",
+   "source": "Inspenet",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91Q2lPc0RmM2U3TzQ0OE9oYXVlTndLR3NHSm5Ka01BWGY4ZkM5Ukl2RzVCOXhwT3RVZ1lhRS1jcHZtYTduTHlSYXJpSTJROHJCdzB6ZUxlRDZwVUd4X1FRR1JnTmxKdW9wakY3UzBqQm01d3F6dzdYc0lWVDZzc2M?oc=5",
+   "category": "Production",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "1fb26003230c",
+   "date": "2026-12-08T14:16Z",
+   "title": "Chevron: Incremento de la producción petrolera en Venezuela, EEUU y Guyana compensa caída del crudo iraní",
+   "source": "Banca y Negocios",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWFBuTkJRSUhKMlJQZGx5aUphV2llZ3pKTGNVVnhRZ01DaTJsUkl2MWFjbUxFZVJZVWV5WGJqNU0wNFg0WVN6bnNCdHdnWFMxQ1pBMW81RG5YLXdoX2R4OHR1WkJYaDV6YXEtamswamYzT0pleUh3MmxFY0VyRVVOazY5U21BUlRCbzR6YjM3eGg4VXFISE1oQTk3OGpPeXZtMzFuZUVkOFNieG1pZklvZTIteFRCbnVtNG40enpHckFQWktnQUM1REhCQ1F2S013?oc=5",
+   "category": "Production",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "219c873052d3",
+   "date": "2026-12-08T14:16Z",
+   "title": "Nabep, la petrolera respaldada por Estados Unidos, acuerda inversiones por más de mil millones de dólares en Texas",
+   "source": "AlbertoNews",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSW9vY3gxYVczVmJhS2dIbXV4eVBBYzc2bjVOT3pKSEx3Y1VueDEyNllFdlo0a19yMmVYUldRdi04LXhNdExyTDhjSlRUSVF5MTRMSnV1ZEZIR0lBdlVOdUtWbzJZb2p2X29HSmttNEZSN3E2OGlNTDFLRlhRTUVlSkhBekNSUDFVV0JTcmg3R0hYNXBLNTRpMmxwT1VPb3FsbkRnTjJ3aV8?oc=5",
+   "category": "Investment",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "919c207f6509",
+   "date": "2026-12-08T14:10Z",
+   "title": "Lluvia de millones: Petrolera que opera crudo venezolano firma pactos en Texas",
+   "source": "CRÍTICA",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVDdkcklaVU5EWkF0MUduQWI4VU1BakxYVUdwS0ZCcEQwZTBzLWlRWXo4RjEtWXJ1NHZpZTAwTTR0RmE1ejU3VHlNZTVsZUU3MWw2WTk4ZVlUQWJEb0tUREVmTF9lMDBtaUh1N1JWZnMxYjE5SFYyQlluWEZwQUJQLWV5T2ttYjV1TExMaWpXN0pjMUhTNkF1MS04SDBXQlRfOGN6ZlVFeXlmeFpnajdsZ0dqT2Rwa1Bn0gG-AUFVX3lxTE45MlF4Y0I4MlVsQ0pqeUU2NUVaT2NYakNhaHR6RXBOT0tUX1BVMEJ4TzU2em02UXByMzZ3Q1NneG5WdkxwT3JzWmZtUmVSQTB5enVNXzRZZ3cyLU90NmpDY0FsbmlVSUU5Y2htaElpWHhxakkybllaZ1VKd3hDeU1uSGlKczBvaGNxNURjZG83dnVOMHh1cm80V2JJcDdxcVJxeWdSVE5BNm1QWTBSVjQxWEVxMDJHaFp5Ty1Ra2c?oc=5",
+   "category": "General",
+   "via": "Google News ES: Faja del Orinoco",
+   "origin": "rss"
+  },
+  {
+   "id": "a37fc422698c",
+   "date": "2026-12-08T13:56Z",
+   "title": "Petrolera que opera crudo venezolano firma contratos por mil millones de dólares en Texas",
+   "source": "Noticias SIN",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMXA0MjNveU9NSDFlczkxaXJRMEN3UXFwYms4d1dzS2NqNVFKVGlIanlwcmo5dzZXYmN3UWdNdGx3b2NXMFlZVFBJMHV3NDVHdUR5TjMzMVJBbm04OURONG0zZTI2d2lSRk1CUDVXN1R5RFFmeFR2aDRpODVueDFsVzRvRTM4YzRab3duZWJlTHVJWFF3NFVZZnRoTXd1djdqcll0UFNwelVOZ2JpZGFaNm12TDNTVUsyTi1sTTZoLWZldTJ0NkNGVkhpLXczY0VB0gHQAUFVX3lxTE0xcDQyM295T01IMWVzOTFpclEwQ3dRcXBiazh3V3NLY2o1UUpUaUhqeXByajl3NldiY3dRZ010bHdvY1cwWVlUUEkwdXc0NUd1RHlOMzMxUkFubTg5RE40bTNlMjZ3aVJGTUJQNVc3VHlEUWZ4VHZoNGk4NW54MWxXNG9FMzhjNFpvd25lYmVMdUlYUXc0VVlmdGhNd3V2N2pyWXRQU3B6VU5nYmlkYVo2bXZMM1NVSzJOLWxNNmgtZmV1MnQ2Q0ZWSGktdzNjRUE?oc=5",
+   "category": "Investment",
+   "via": "Google News ES: PDVSA petróleo",
+   "origin": "rss"
+  },
+  {
+   "id": "37ec3be3f955",
+   "date": "2026-12-08T13:54Z",
+   "title": "La producción de crudo de NABEP en Venezuela se acerca a la de Chevron, según Bloomberg",
+   "source": "El Tequeño",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSWVkSkFVNmZ0dXRyWkpZRDd0QmI0c3V3MVhWcUpwUFpWZWJqVWtXODBxVE91aGptTnFUZTFGSXMxS21VM005MnZkWlZEMzVzaUxqQmJZTDNCUUxIak9ZaURXd2MzSl9yNWRQY1pBdlprcld1ZU1xeUxoclRhNEltZGR0MFg2dWFmQkVFOV9SYXhrdmE0N3dhM1MxaXJadUpnY2J5LXlzbFFNSk1wU3YxbWdveUVOVXM?oc=5",
+   "category": "Production",
+   "via": "Google News ES: Faja del Orinoco",
+   "origin": "rss"
+  },
+  {
+   "id": "c30dbce32a7b",
+   "date": "2026-12-08T13:51Z",
+   "title": "SLB Lands Well Construction Contracts With Chevron in Venezuela",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYUN3NERQdDRUSTRfdi1ZQkpkbkQ1VXdIaExDTDJHOGstcnJvMC1YTDJDM190UTBsTVlKclpuVzlKRGs0b2h2ZzB6ckJRZlFIcTlfWW1RdHozOFRQNXMwYktSSEN0VVFITDFwY0x0YTN6c3ZRc3NmZHhONHlEQW5WNGVqQjBTemlJQUhKT2dhd1VZRTRHNGVtMENDWnI5RDNoU1JCeEozanl5WmlUX19tQ2ZHSmY?oc=5",
+   "category": "Investment",
+   "via": "Google News: Chevron Venezuela",
+   "origin": "rss"
+  },
+  {
+   "id": "a880dfd970e5",
+   "date": "2026-12-08T13:42Z",
+   "title": "China volverá a recibir petróleo venezolano tras casi un año de suspensión de envíos",
+   "source": "El Nacional",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaE5NRlVHU0JsZzA4bmtKb0FLY1daeUgxU2ZWY0taODR5ajRBQTVPRENKckJBQnBHSkc3bEFkUU5sQWRjaFRKZ2hMSmdfbWlsRWo4VGEtbEVjOGptUlVLWDRFRjM0R3MtcG5fLVdESy1yZksyaDVUa3FSZDNwcG04LTNZXzBkS3dQMTlZbUpCZERWVTdQeG5wemFOQ1VHTk9tcHF4bXI0TFlqT1FzTm0tZFpaaXNZM3F4MnhibA?oc=5",
+   "category": "General",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "ce438a224173",
+   "date": "2026-12-08T13:40Z",
+   "title": "SLB Wins New, Extended Drilling Contracts for Chevron Venezuela Work",
+   "source": "www.marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdVlhckhjak9hV1VkazcyZURscklkanY4LVBKTXAwRjNsc3BieTIzQ05yTWpGaWo0WFJLd3h1N3AyS182enc1SVpyY1ZOU0x4dHBVQkRFbFNrcFdudnAteXlaT2lCd2V3UVNWWF9iSDI5Wk9ZMmlUMmw0TTRMYXMycHA3cGtFV1dYZFdKSFNKbWl0dFdwSkp2R3VFZ01ycXBDYmxKMkxnVXdDWU5HYWpnREV0cjMtd2RlbUtZXw?oc=5",
+   "category": "Production",
+   "via": "Google News: Chevron Venezuela",
+   "origin": "rss"
+  },
+  {
+   "id": "50bd403c36d5",
+   "date": "2026-12-08T13:38Z",
+   "title": "SLB wins contracts from Chevron for Venezuela drilling operations",
+   "source": "Upstream Online",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeE1kTG9lWkxVRUJYT01OdGk0d2hzcDFybHlHa0xIa2l0Z3E1am9qOEhuU1dVSDZ1RVR5NmpMQWNzRWZkZ2k3R1R1WDVoa296VTVhMS1DZGNJSkJ1Zjg0SkQ0WEduc0NmRi0zMGp4VlRVQndHV1V4WkhVZFp3MG5Ma2VMTHZ0UDFzd3NvVDJtQ3MyWjc1SzFjckMyVFJZTHZBS3gydjR0aXprUGVmRjVWSF96NnhRWU45YVJj?oc=5",
+   "category": "Production",
+   "via": "Google News: Chevron Venezuela",
+   "origin": "rss"
+  },
+  {
+   "id": "bd8ff6670d15",
+   "date": "2026-12-08T13:31Z",
+   "title": "China importa petróleo de Venezuela por primera vez desde la salida de Maduro",
+   "source": "AlbertoNews",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTEN5b2dndDdzVEtaZktXeGFSUndIdzI2S3g4bC1FRUZPT2F4ZllpdUJUbW5qckFrWkxHcmJYVHlFdkpIVS00QWJndFJZOUdhRmJjcmNzSzAzalNjVHBWeHUzRUJkMnFraWo2UUhXdnlNaV9hRllhVmJZWTNOTnBhYlEwdHpEYzZ6WFRXSjZIMzlpRk11S2laTFdoYTY1MFFIT3NwVWNVeWxZRm1rVXEtcg?oc=5",
+   "category": "Exports",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "3c98122d5e86",
+   "date": "2026-12-08T13:26Z",
+   "title": "SLB Wins Chevron Venezuela Well Construction Contracts",
+   "source": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYThrTTdVTG1PMFcxY190NjhhdXYzME04T0RFNHYzczBNZXFCV0lPa3ZhU3ptakItYktFVmdOelo4aS1uWUVLaklpUkRKbDdzbWtwZEdYU3hnLUlDczlMSzczd2l4aXZIMXFlcktfejZGT0lGVEliVmxoZXR0NEdrTHFFanlpaWJ0amxsMVpnQnhhQQ?oc=5",
+   "category": "Investment",
+   "via": "Google News: Chevron Venezuela",
+   "origin": "rss"
+  },
+  {
+   "id": "19624f3d9329",
+   "date": "2026-12-08T13:21Z",
+   "title": "China logra importar petróleo desde Venezuela por primera vez en 2026",
+   "source": "EL UNIVERSAL",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTVI3VGt5aTQ4STZSbXFJWmZUVWtyY2tQQ2ZjamxuN1lXaVZfS3N5alZ3dTU3RVloOFVuMVFmbDZpaUxTRHkyWWlmYXF4eDd5ZnA0a29SZ0dyVl9LdmdIOEh4Slkta0NqemptT3ZheDJ4TXN1VEdKb1ZHQTFaMnVRSE9Mek1YNUNZNk1wclZSeFhQT2ZJcEpyVjVBUmc5ODFqdnYyMnFwVWNuOFVNRllrREI5QQ?oc=5",
+   "category": "Exports",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "2f3cae7479e3",
+   "date": "2026-12-08T13:19Z",
+   "title": "Venezuela y México estrechan lazos energéticos: 33 empresas mexicanas exploran oportunidades de inversión en hidrocarburos",
+   "source": "La iguana TV",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT3A1cHVJVlRUVXRLZnBldnJpYnhKdTJSMHZQaGRXTEZab1BVLWtyZzQ2VVJWY2ozRThqNkpZY1FBQ05OQmJoam81MUNZNklSVWtCLVFabl9jUWRTeEluaTRTdWkwZ2Rtd2xpOWNZOXNXX01zTlhMbElNWmYzT0tfdFhsY3ZlR2haZHM3VQ?oc=5",
+   "category": "Investment",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "ba15b50c7b84",
+   "date": "2026-12-08T13:16Z",
+   "title": "Colombian Envoy Says Venezuelan Side of Gas Pipeline Is in Better Shape",
+   "source": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeUxGNUNsdnplTlZkY0pXM3Vib21TY1g2ZjhUd2tJQ0xLeDNLYXEyWjlsSERQamtVQlFLNmlFWGpROUIzVGV0WldKRU1EUzMxUjJJbU9jV0JuYnY4eEpuTkg4angyX0RQdUxKOHVzVEltQnlNS1dyQXdPaXA4ZTJiWWo2Y0hYcFk?oc=5",
+   "category": "Gas",
+   "via": "Google News: PDVSA",
+   "origin": "rss"
+  },
+  {
+   "id": "73c70d0895af",
+   "date": "2026-12-08T13:11Z",
+   "title": "SLB secures new and extended drilling contracts with Chevron in Venezuela",
+   "source": "Trend News Agency",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5bTZfMGdWNE8zUV9jYWstQ1BzUFBIQ0M3UHJYUXZreEhnVEV6X1Z1MEZ1bDhDcHNjbUhJMVA5NHJIMUM3Um9VSkx2eUM1TlJWb2ZOYg?oc=5",
+   "category": "Production",
+   "via": "Google News: Chevron Venezuela",
+   "origin": "rss"
+  },
+  {
+   "id": "e2ac064e6ff2",
+   "date": "2026-12-08T13:08Z",
+   "title": "Chevron Corporation (CVX) stock price, news, quote and history",
+   "source": "Yahoo Finance UK",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NeTFwOEdXM1RWdFZlRUFjN0ZGSEtpaGZ4c1VwdENYNDNMb1JxSTlaX2VMdWJhZmtHMTAyRTczWDBVV0tVM0t4bHJmNGZWRkpJ?oc=5",
+   "category": "Pricing",
+   "via": "Google News: Chevron Venezuela",
+   "origin": "rss"
+  },
+  {
+   "id": "e7a14b66847d",
+   "date": "2026-12-08T13:00Z",
+   "title": "SLB wins well construction contracts for Chevron ventures in Venezuela",
+   "source": "StreetInsider",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT3JiQS1DaktPaW5UOFZwZVBCbVhtMmRlWjdjOVFSUFdEekdFZG5ISjNudV96NVEtcG5HdzA1WFVCV2VlOHh2dkxWZmQwU3g0eDNZZWowdXlRNEZkSmViYks4cnBLbHZ2Z3lvUWlMaVp1ZWZHYnNtRmVNUGhZQUtTd3k5ZlpsVWVPUE84WHZCTUhIUEpwUmhJX0Yzc28yQWZxSVVvQ3pKRFJxYVhrRGFIbExVWjBDYjRLc1JDVDBnd2lMVGw1dS1mWg?oc=5",
+   "category": "Investment",
+   "via": "Google News: Chevron Venezuela",
+   "origin": "rss"
+  },
+  {
+   "id": "45bca46eec8e",
+   "date": "2026-12-08T13:00Z",
+   "title": "China compra petróleo venezolano por primera vez este año",
+   "source": "Finanzas Digital",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQUptX3U4cnY3LWN4ZmVkQ2VqWWFlNU9kakFwTm84UHlfRVhHRzNLUWRIUVc5UlpMT1NQQlRDZTNvZzNwQkdEcHppWTNJcG9MMWtEVWNaWF9OSTdYXzdaNl9VTVBNLU9uWWs4dG01SGpMSEI4TUNBbk92WlF2blE4M0ZSUGVUQWxEU1M0UThR?oc=5",
+   "category": "General",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "39039603f0c3",
+   "date": "2026-12-08T12:50Z",
+   "title": "SLB awarded contracts to support Chevron JV drilling program",
+   "source": "TipRanks",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZGFPTkZwUXV1a1Z4d1M5ZU5SbEg0UC1Id2Q2TlFfZ1Yzbm1rbXpjVjcxV2M1Vm1zRlNvdWRfSVdQaFFWUmNFMWx3S1B6Z1lQcVNoQ1ZQZWktVnlYcGl2eURubUVPR1N1RlEweVNaZTZBMTVwVXROSnhsd2xEZXhPbmcxZWJPbDhRcTBTNGhBZGJvQ0c2eUdBRTQ3NFlDSlFBRUx1S2VLRjREb3d4Q2tN?oc=5",
+   "category": "Production",
+   "via": "Google News: Chevron Venezuela",
+   "origin": "rss"
+  },
+  {
+   "id": "015ec35476e4",
+   "date": "2026-12-08T12:08Z",
+   "title": "Chevron apuesta a largo plazo en Venezuela pese a los ciclos políticos",
+   "source": "Finanzas Digital",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOThNYWd0UmNqSWNhbHBKZ1JGaWVVMkFaSC1FMklDQUJ5clRVS25RRlZ2YTROZTgyT1ljSzZVVmoxVjZFRDhUbXdEQWQ2d1JtTm9jQlN4Q2FTSGtXRU5iY2hRNTFjaFhBOGNZUkZCOHNtWlVad05Mb2lZbHkzVUhySFdHbjNpa0x1Z3ROMEc2dTFkNTIyNkhielBn?oc=5",
+   "category": "General",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "e3082d449108",
+   "date": "2026-12-08T11:59Z",
+   "title": "China’s oil giants are winning big from the Gulf crisis",
+   "source": "CGEP",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNHp3S1BtVE85OHhrSXpGam5hVzlaUDU2TFMtdUFlcXRhTDM4M1VseHlFQ1ZtY1kxcVNOVkMyaHRwZ3A1VWdoMTdOaEY5VFFGZm5zdFBPcUtKQmhTNWNKdkdmUXVueUdmZm5lcFNaZ19SQ1BpMlNXb3FaR3pER1hNU3dfSnBsdlJZYVpsOXVBNDlKLVhKNDBMTA?oc=5",
+   "category": "General",
+   "via": "Google News: Venezuela oil",
+   "origin": "rss"
+  },
+  {
+   "id": "f93f6a240b70",
+   "date": "2026-12-08T11:37Z",
+   "title": "China recibe su primer cargamento de crudo venezolano del año",
+   "source": "Noticiascol.com",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMTJvOVJTbG95VW11NVdjRzJINHlxaldLR3RZNzBCREtHTWpSdDlLVUFHS1JCU1lRY1owNkRCNHZ5ZmNET0p2Z0xEUWNlYWVpMEpaTk1ubDl0TnJpTjd6amZ3ZFJkVzFmVnJiM3NFVllWZWxjaGwzSFdsemc4TkFCNXBONXo0WHJyc1ozSlNNLXl0NlIxWk5nTmI2QVlvc0g0VFBj?oc=5",
+   "category": "Exports",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "afff6a47ca32",
+   "date": "2026-12-08T11:30Z",
+   "title": "Trump's Venezuela oil deal pushes Canada's heavy crude discount to US$30 a barrel, threatening $20B in lost revenue",
+   "source": "Yahoo! Finance Canada",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQajAxMGN2Y215MmxwUXVRY0hEQTFScnVqMTVxZENvNzJQTVJQT0dwWm1HcXI4UE5DNmxoYW9jVEJBR1RNQW82WkVKWURENmxISjBPOHMyWnl2djhROWdmQ0R0TE9jb2NNU29OSWxZQ0g3YUVjWEpIZmVkWkhuSjkzUDV6Vkx4WjRx?oc=5",
+   "category": "Investment",
+   "via": "Google News: Venezuela oil",
+   "origin": "rss"
+  },
+  {
+   "id": "899ef8b1be0a",
+   "date": "2026-12-08T11:10Z",
+   "title": "El auge petrolero de Venezuela genera empleos, pero agrava las penurias más allá de los yacimientos",
+   "source": "LaPatilla.com",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPN2tEbXdzLWx5RjBYQlNnODhTWlRRTThERktQWFV5YklqTF9oVURjOGhQMWVKdkpTSzl3OG9oTXZab1lIM2JvamVyU09rNHJSWVZHdURzZ2RwaVRScy1qcWV3dm9zRG51VURHLUZqQklOQ1ZiTTFmamdaaHZYUXcySjNJY0FwVlJNMFpOc0N3YUlvYmVBMk15R1UxMnBFY1kwRjZIRXJMcmNGSGdGU3VmTHNIejdxUFIxbmg4LWhXWENxZHctODBScUZ1bFM?oc=5",
+   "category": "General",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "197c882b576f",
+   "date": "2026-12-08T11:02Z",
+   "title": "Watch A Venezuelan Outcast Is Chasing Redemption as Trump’s Oil Man",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZmN0bWpUX3lCbngzTU9uZGxBcTRHQmFNQzZ6ekNjcWItRGdjbDFaRTV1Xzg2RW45MUVIeExOcjVwUTBmVE93U0otWVJ5NjNXY0p1V1RJSm5Gc2ZoLV83VV8wUG9zWlh0b2lDUjBxWlpVYmxBZ0tpY2QyNmtYSTByRXN3VEQ0S1IzWW52NEY4bVVlazY2RDB1UTJmZHoxcWZDNHA0V0tpYWpLdzBnSTZ5dGdsaGFjSnFvRVNV?oc=5",
+   "category": "General",
+   "via": "Google News: Venezuela oil",
+   "origin": "rss"
+  },
+  {
+   "id": "68840bcbe4ca",
+   "date": "2026-12-08T11:00Z",
+   "title": "Trump's Oil Man Is Striving to Shed Villain Image in Venezuela",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYXN6empselBvVTh4cnM1bjBrT3ZCVjMzQmY2eDVRUExOcF9PclloM29yQ0FJN1NiZHJzWFFnVGh5cjRCdFd5aHJHbmZjdWtKYk9uSlRKRjhWZDkxcWtsc0pxWXJyUUdETnJtUGlKVWFIdDkwX3lvdnIzLWhFQ0thSllYTE1LOExkRkNkcGlnYm5tZlg0LW9EZ0V1YXBtUDJRZFp4YW9kc2poNkJmWEs0ZDVR?oc=5",
+   "category": "General",
+   "via": "Google News: Venezuela oil",
+   "origin": "rss"
+  },
+  {
+   "id": "50ffbd122681",
+   "date": "2026-12-08T11:00Z",
+   "title": "Un magnate cuestionado en Venezuela quiere convertirse en el petrolero estrella de Trump",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcDFRR2RXRFRvS05MQ211ZV95dm5OUmQtdUlhc3RkLXA1T3p0Yl8zWmQ5YUt1OTV6YUxCclNka1ZjRnMzd2xUXzZ2eDdRMFVqbVdZdm9nb2d6eXFOQXJBSklfTUtINUZUNWl5UmppSXI2OTZPamdibEdCQVd6SmlRcWM5S01GbGU4ejFXVDVMVmdxUmpRUDN4QUpMOHUzZVJtTTdlTFRBa0tsendVcHNScExDOHVXTjhIenQwdFNaMmdoTkstLXZj?oc=5",
+   "category": "General",
+   "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "00500dfc7177",
+   "date": "2026-12-08T10:55Z",
+   "title": "(VIDEO) Exministro Rafael Ramírez: \"Delcy Rodríguez dejó sin programa petrolero a María Corina Machado\"",
+   "source": "Aporrea",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9iUVpCYk5xNmpvNUY4NFZhOEc4VnQxaHlRMXNtZjNmTVFNWEMtWE53WDNwSUstei15Mmlod3NPZEUtVUNtTl9PbHRyNGR0b3RnME5LdUJIdw?oc=5",
+   "category": "General",
+   "via": "Google News ES: PDVSA petróleo",
+   "origin": "rss"
+  },
+  {
+   "id": "8116bc606baa",
+   "date": "2026-12-08T10:52Z",
+   "title": "China To Receive First Venezuelan Oil Cargoes Since Maduro Capture",
+   "source": "TOKENPOST",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EY3FnclVFTGVSNThGbmJNcWI2V3NOU2VqQ1FqZU1hdXg5STZsTi1xTXpkMHlNeUp3dG4zbjhwdkYtUEM2VEtfZ2cxMlNBdDBOMkoyVXhyam0?oc=5",
+   "category": "Exports",
+   "via": "Google News: Venezuela oil exports tanker",
+   "origin": "rss"
+  },
+  {
+   "id": "3659dd95d726",
+   "date": "2026-12-08T10:49Z",
+   "title": "China expects 1.3 million barrels of Venezuelan oil — OilPrice",
+   "source": "UA.NEWS",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX0xLV0RtajVkbTR1cklKRjRnckVDUExkVW0xcFNzVjYyLXg5Wlo0Z05BU2hyRlVyVU9KYUlaYmFqNDZ6QnMwV2hlVFJtTFNOOHJrZHN2VHd0ZTJYZndHX3pXNUxDZFllSkpKT0c3aVpaUmw5NVBoYnNvbnlTM2dVNlIyRHFLSkZLamplRVozSE1JWkMwZFBDWQ?oc=5",
+   "category": "Pricing",
+   "via": "Google News: Venezuelan crude",
+   "origin": "rss"
+  },
+  {
+   "id": "eae2579e8e95",
+   "date": "2026-12-08T10:30Z",
+   "title": "China Set to Receive First Venezuelan Oil Since Maduro's Capture",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNHgzNlZzMFVZcEk3a1o0dUFVd1BsR2VLeFdnVlJKcktIclNRZWpONlBQNndnZjRwOHFoenc3dGhlQWJodWVGeERJbjByb19RWk85NnJ0RmRtVEQ1bFI5RmxocWJnVDg4amlBdWFTUUc2TUpDckltVVR0OVE4cnc4NDcxOEE3c3dBcmpxM1YyM3NqWXZfWDlXcDZFdTRUM1hBU3Q2NWVxdVJ3QzFZYXVnWEJOWmdtUVdLcGZv0gHAAUFVX3lxTE0wMmJWNkxDbllWUkdoSXlHNHZYaFB1Ymk0MUU4RnR0Mnd2UE1VRG9aNU1BRXZzV24tVUNsTzB6SjlnVkFKT050bzU0Z1R1NkR3eXM0UkpIWXJGWnZSRHh5bnc1MnQtVG43cHZpTHZpUkJpZWV5U0tWcUFodHE3VVBzcjdwMHl4U1pmSEg0REYyQzZDZnRKNWhZQjgyd2R1TFNGMEE3UG9seEtGNHVYOUdndXE2VXJ0VTQwUF9yb1hZNw?oc=5",
+   "category": "General",
+   "via": "Google News: Venezuela oil",
+   "origin": "rss"
+  },
+  {
+   "id": "63acfedb588f",
+   "date": "2026-12-08T09:59Z",
+   "title": "China Won’t Have Claim to Venezuela Oil Revenue, Wright Says",
+   "source": "EnergyNow",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSFdSdllvS2UwLXM1VUg0UFltZzJ5eFFYRkxNbW0tckV4WlZDZGJSbEZfVkx3WGJmYXZxM21RUi1GTjN2aW9oOTk4ZGlDME9tSmxlZFY0ZUwzRzA4SGllTWhOLTRicmpMOWljTjg1T2VXd3ZwWkhad3hzVUdOeUM3THoyUUVUbWpueWJNWG5QUDl0UQ?oc=5",
+   "category": "General",
+   "via": "Google News: Venezuela oil",
+   "origin": "rss"
+  },
+  {
+   "id": "c270856400e4",
+   "date": "2026-12-08T09:15Z",
+   "title": "Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbTVkS0RPSHd3RE81OHJXX1MzTVp5ZTZhZWVoZUQtU2xZR1ZwV3c1Z1lIS0pEZXpTeTJZc2ZzMjFoWWV6Yy03NnZsTk5DMnFRTXJIRUJST1d4T0Q0bEdZS2VfTldlaHEyUVhHOGxiMFlUYWQtWjFGTUpRUVVGV3lxZVJJeTBJVzY1TGtoVjZXVzdPdFlDT0p4aWhRRUpobHIwME5XRmx5OWx6Y0N0TXpZT0V4SdIBuAFBVV95cUxNT0hlOVZTZDV2NkZSTnZIOWJtTjhiOVE0M29rUEx3YUFyOGIzWkxPcHgzc2dlVDB0VWFUSFFiSHlyekdwNC02TkUyeGVobGtLZndMVGlNSXRtYU9ub2pwVGc2YTlWSG9QNmtoendQNmNvNnlnZWJUNm1ZZGxndGU5MlJLcWdIdkRUeG1RM2xoMW9SazBJb2U4Mk5lbWJvbjNtZXdmaEhSRUNzSTZjcVNXbXpsQTZvLUNF?oc=5",
+   "category": "Exports",
+   "via": "Google News: Venezuela oil exports tanker",
+   "origin": "rss"
+  },
+  {
+   "id": "9306c005764e",
+   "date": "2026-12-08T09:06Z",
+   "title": "Govt welcomes new OFAC licences for BP, Shell",
+   "source": "Trinidad Guardian",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWm9SRkdnakdsNk9aN3ozQzVmcTVpaDZJTERSV2M2X3VjZ1NKWnl2WTBtUnVHdHBDMklkVnN1WnI0MzVJeUdienVRbzRrdWhQVmJPTlhXZEpFVXVMMlJrUWxyNENySmpKall0T0RWaS14OUdwc1M2eld4NUs3RjRnMk5WUFltbmxsQWhsY0RqTlpPWVRSMGtkM01VMG5JZjJQMU5rVw?oc=5",
+   "category": "Sanctions",
+   "via": "Google News: OFAC Venezuela",
+   "origin": "rss"
+  },
+  {
+   "id": "1ae209971ccf",
+   "date": "2026-12-08T09:05Z",
+   "title": "China's December gasoline exports likely to rebound, diesel steady, sources say",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdDdLd3YyMmhHRkVuUUQ4eVM4VHRybDQtZ2FTYkc0cFRrSWRVNFZ6LWtCYkhGMTlaZnM0TWtqdHI0MFU0N0M5NlhES1NxTXIxck5NLW1hRENjZ3l5RFphMVJOWmNzSGQyZ1RDaU5OUHF5RlBFX0VPeDhvQVBZVWtSSno3dWI3Yzc4TGFXQ21fanFfTklHczdjSl9OaVF3SUppOXpFMHFDcWpsRVRmUE9SalhzNlBuVTRQTWs2ZjR3eUdqWU0?oc=5",
+   "category": "Exports",
+   "via": "Google News: Venezuela oil exports tanker",
+   "origin": "rss"
+  },
+  {
    "id": "3e5686c56506",
    "date": "2026-12-08T08:02Z",
    "title": "Chevron to Exercise Capital Restraint in 2027",
@@ -111,12 +1041,32 @@
    "origin": "rss"
   },
   {
+   "id": "8f05b5a9fda4",
+   "date": "2026-12-08T03:01Z",
+   "title": "How the Iran War Is Pushing ‘Shadow Tankers’ to Go Legit",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUjZ3NWNjSUdNYTlsakFyQ1JUZWdmU21XUVp4MDYwaUpBTEFua0VvMmxPNWFHUVNKemdDRDhqUFQ5bGdKR1NLSW8wNE1sanRSc2tKTUN1UDFSY3AwbjVTbVptdUJOMWVOVjNqWGYtVXF3N2xIdFNvcmhfSkdGM3B2blpkQTVSaEd3dFJ6SElWU2pYT3I0SjZzeVAzbFBidmZiLVE3OQ?oc=5",
+   "category": "Exports",
+   "via": "Google News: Venezuela oil exports tanker",
+   "origin": "rss"
+  },
+  {
    "id": "9179fa5e7665",
    "date": "2026-12-08T02:14Z",
    "title": "Oil Price Today (December 8): Brent crude dips below $90, down for 4th day as supply outweighs attacks; an",
    "source": "The Economic Times",
    "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOMEtKS0RNb0ZCV1laTFlmQlQzRzFHT0R2djltQm9hd0toaUJRczROTkVCanBjZlhpYzkxRmRTWWJIQnlRdE95Mm5icDluMWRILXRGVU13WEJKN1dURGhna3l0Wnc2ODRIVHd6VTdjemx0cUVNWDljNGY5ZzJ2YTZzRWJuQmZ4MHN3cGM3TWh5SFk0SWowMGZTbm1oLWVITnJzZGV4TjNoUXBsdWpBZE1SNXZsNktPQ1lYeWxQZ0ItVDhrRWVZZVdxNlR2UVZmMFVWMnFGY2FsaXgzNjhXTmMtbW5DV2Y3NG9aczBpT3hidWI0ZDVWRV9VS19QZW5KQUxudTlXNVBxR1Y3YnVPc2pxVmlUU1lZVFZ6X2puZWtKT1RKeklmSGhmcVlB0gGvAkFVX3lxTFBOTV9UZF9ueUNLZmh6a2I5b2UzUktuYThja2JIWllQU2xwVkFNUl91cUxyU3FzOTZ3N2lfdVdkOFJBeW1uQm5Zb1l1MkJtTWhsUzdkZS16NHZJN3BVT3g4cXVrZUxXejNEV2RWbXFsRmI1ejdQNnlnWV9oQVNDNThmZmNxVVBjZDd2M0lXeGtGbWFOS3Jzam96UGp6eUR4eF9yZlh5anNmWC10eHFtRUNXX2xweVdhZGRqU3hvbGdJZTZ2ZUpDNkJmMUZZMlJQMTkzajdMZU4zZUk2S1VUa2F6bnhQcW4wa2VwRWVTcGp2bFk5YmR4MHJQR2xxNDFZa0IxV2FzajByeEQ0RGN5YndjdXpIYXE0QTVXb3l5Ulhjam9GLU1BX1RzSHNJbE55WQ?oc=5",
    "category": "Pricing",
+   "via": "Google News: Venezuela oil exports tanker",
+   "origin": "rss"
+  },
+  {
+   "id": "0ea540a0b4d5",
+   "date": "2026-12-08T02:03Z",
+   "title": "Oil slips for 4th straight session as resilient Gulf exports weigh",
+   "source": "Investing.com India",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYUtnVWVha01aMUJhS2FaWFppVEFzTndtcHNmUlRHRFJoTTVjbXhHWllsY2hoN2d6WnVoc05lS0U4Nmd2cnZaRDJINWpGRF9kcXg2Z1Q5X2QzaWN0R1BzRnIzOHdjRHNCcVhwZWJoS19WQlA1aXNqMW5yZ3pudlYtRlBmcnVCME03d1VQMjROZ05xaXlWSmpZRU1VYmsycFZaOTBnN1U4YzRNNUsyWG92T0RhMXRteWNaOFFraUxB?oc=5",
+   "category": "Exports",
    "via": "Google News: Venezuela oil exports tanker",
    "origin": "rss"
   },
@@ -181,6 +1131,16 @@
    "origin": "rss"
   },
   {
+   "id": "dd6b9de74f1e",
+   "date": "2026-12-08T01:11Z",
+   "title": "Chevron Expands Venezuela Position, to Invest $7 Billion in Next Five Years",
+   "source": "EnergyNow",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUmR6VzBwejRCZ1Rzbmk5azQ1WURJQnBhR2Q3N1F5ejlpNnlpRWRxaHQxQTZIbnk5TkxEMWgwcGs4ZHVIaERqMUhJdXN5cDJaaDR3RE5FNHg1LUdsWS1LODNLV1VzOEsxZmx6cjlZRnVoUWgzU1M2ZFFqdWQ0azNjMEtuTU01MTM1MzFSMUdZSDV2U3ZDQkJLZVdFNWR6bGxlN1FFMFRR?oc=5",
+   "category": "Investment",
+   "via": "Google News: Chevron Venezuela",
+   "origin": "rss"
+  },
+  {
    "id": "7f3a5ca4d13f",
    "date": "2026-12-08T01:10Z",
    "title": "Chevron mantiene su apuesta por Venezuela y ve señales favorables para el futuro del país",
@@ -188,6 +1148,26 @@
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY1Q4NHlsT3ZoR3NBWGlwYUotR194ZzNFYVlSNG1VZHFVLXA3LWNwYTJXbEZTQy0xV1BNMmg0b1A5OGNTZFNFRE4zSGNfQzVKQzVBeFBUbk5qYkxkMEVvU1ZxZ3pJQ1JuQ1QtSFRSdktHaUNNSEx5WFlnY0t2Sm1vbTdzVWVTcEZ6TnVlVFozSDIzNEhXTWFDZlZDR2JBdmptRjYyN3RQMFRfU2x5RjREZ2tNbzhYcnlmWnVhMEtuQmtFVGs?oc=5",
    "category": "General",
    "via": "Google News ES: petróleo venezolano",
+   "origin": "rss"
+  },
+  {
+   "id": "a74e543057ac",
+   "date": "2026-12-08T00:50Z",
+   "title": "ENERGY & POLITICS: Only Democratic Government Can Provide Stability for Oil Investors, Venezuelan Opposition Leader Machado Says",
+   "source": "EnergyNow",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVGxyaHB6bzFZSFBTcGlYT0N4ajdYMjhTVkFlMkZiNUF5WWJ0SjN6dmxxdV9hRTcwS1luWTQ3TzRQa0ZyTTBQOVBldmdBU01iRDNxenJPZWZpVXJhcTVFMGdqZTJ2UjZTZXctR0tmSGJ3ZURoT0FadGZiclowZU9ERF9idXczRWJTRDJ4aV9OSXRfWndVaUc5WldvTmxnUWFDV1lFdlRvaDdRem9kdTk5YUx2UFNJQmRIT2RJRXFBb2wwa09wbjI5T3hDSFNNZHhrMXc3aw?oc=5",
+   "category": "Investment",
+   "via": "Google News: Venezuelan crude",
+   "origin": "rss"
+  },
+  {
+   "id": "40012af9fec9",
+   "date": "2026-12-08T00:33Z",
+   "title": "Venezuela’s Heavy Crude Could be Swapped for American Oil to Fill Emergency Reserve, Wright Says",
+   "source": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVFNPUnFjY3hlVHhPRDJGUkpudmpoWVJoekJDNE15SldjNFNTbndKWlV4OWtIRGZ6WlQtcGpaRVVEazFOUWVRMmNMbkZ4Unh0TXNQWWxXZzRvVmFnM0tIVzFOUkRYSjhZWUpja3loOS1jWWhfZ0l1ZGt3OVNGSnBMR1hQLXpiZ1N5b0JwU0h4dXpvVnQ3M1RIVXFoVngtVGt5OTdET0ZYUldFMHpnSjF3ZklTa0Z5aXl1TEZ4bVRkTldlU2c?oc=5",
+   "category": "General",
+   "via": "Google News: Venezuelan crude",
    "origin": "rss"
   },
   {
@@ -338,6 +1318,16 @@
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR1FkcFIxVkRyNWNZTGk0RHh4QVlrNG0wWlg4SXBIWmFhNXJtUm5GSko4THZ1OHBkb1h3bFBzYW9XcUVGbTRDT2hPR3AwNGJIczBQNjFNcTdNekU4QzVETEhIWTJoSHNDUlVuZGJ3YWJSSFNYS3VOSW1yVW4ydmVsQVFXa3E1dlg0enR1OTlOcFpHSkp4MzE4cVZR?oc=5",
    "category": "Exports",
    "via": "Google News: OFAC Venezuela",
+   "origin": "rss"
+  },
+  {
+   "id": "236610f08c2e",
+   "date": "2026-12-07T20:33Z",
+   "title": "Venezuela: el petróleo beneficia a unos pocos mientras el pueblo sigue empobrecido",
+   "source": "contrapunto.com.sv",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONWRpR2xFQ0lyNTh5d2FDVTY5LUxzRkxpaXlWRVdObnpVbjZoVGR5ejJvRkFKWFUwWGltalZ3V3FFNDU3VDdONmpFSUwxOWpNakdKcWJqVVhXMUdXLUNad0tRNTVpeERnNG5pYW9ySkU1cjdiMFpaM01LelVfZlFtaFpITlV0SlpxQXhZRk1TSG1KTzZVUW9oLXhyVmdJak1uNzNxT2RXTk5vWDZXS2JJVTVidw?oc=5",
+   "category": "General",
+   "via": "Google News ES: petróleo venezolano",
    "origin": "rss"
   },
   {
@@ -588,6 +1578,16 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNWwtU0tYTVFOWFAxbmpsZ2tiUno3T25GU1ExTGMyU2JmMmhmTXZDTVZ3Smh6a0dhT1Z0NnNNX015WE9JVGFpb1BrelFnUWdmekVPM2ttdEZqWEJaMkEyWmQ3eE1DWHhMQ2cxYk54V2lrUFdvbF9lSHhGWl82Vi1MRGZ1d2pvOU05STlsY1RWWnA?oc=5",
    "category": "General",
    "via": "Google News ES: PDVSA petróleo",
+   "origin": "rss"
+  },
+  {
+   "id": "6eeb3babbaeb",
+   "date": "2026-12-07T12:38Z",
+   "title": "Venezuela oil push brings jobs for some but hardship deepens beyond platforms and fields",
+   "source": "Naharnet",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdDhPVWtVYUF4Z3RvUHhhNVZHTk9wa0dlUVluUTJFdjNzeWVWVDRmSVpkdUVtWnFoQkNWNFR1UV8tRDJDWFFUckhGYlNWcHBfWjEyMlJpOTc4MmpMODc2VVZwSG5Ic1NHVTY4ZFlQdGhwTElaa3htY1FTRmJfcU9xTkRsNHlCRlY4SWJ0VzNCUW92dkFtdzY2c29LVnhqcDIyejl1ck4tU2RmMjFTTzI4NmY0cndYdmtINzRkNTFXaVhmSTVPX0JuWQ?oc=5",
+   "category": "General",
+   "via": "Google News: Orinoco Belt",
    "origin": "rss"
   },
   {
@@ -928,6 +1928,16 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTEVvdncxUGkxaXdKb3BNX21kdFV2MWU3dlpsdU9GRG1MNVVOdV9fclg3OHhjQ1VnRTJ3NGFVbzFqWEwyNUt2SnF5cGxBYU9mc1dQVjdkY3BJZ3ZyLXJDOUhwblozNG5IeEdtV1JBc1FLYmxnR2h3elNsYi0yRkVfRUo5QlNxMWZ50gGcAUFVX3lxTE9HUEJjd0RSdC1sODNqOWpNRnNVV1NYMFktdUJITnJvNGJvMjhfU042eTgyb05Za2s0RkJfWVJ5Tm1PWWJTdnB6X1QzbkVZdi1GVjFoalNiV04ySXlxVUVLeTYtWnp6NGJGSUpGNEpHTFBBenRrNTJiQVRCQzNCekhNbG5OWmtiM2FnSzlnREU4Z2hKMWZiSVhZeXprNg?oc=5",
    "category": "Investment",
    "via": "Google News: Venezuelan crude",
+   "origin": "rss"
+  },
+  {
+   "id": "96415f619a95",
+   "date": "2026-12-06T23:34Z",
+   "title": "¿Tensión entre Washington y Machado? EE. UU. lanza fuerte advertencia sobre acuerdos petroleros",
+   "source": "NTN24",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUVRSZENPT0I2X1d1Q0J6OTFHZEJ0LWN6R0pnWFpUZ284WkZjM0JncERRVTc5VjU4RVRSLUpMUS1GaHNzSWVQdHRNMlQzSDhwcE56UmpGN0JlZzlORFFMTWZvbU55akV4R2xCZDh1eWlRVU8xYVBGT0lYUUp1OTdRSXFsSUk1WTVMOWROZm5FcldyRmw2OXdxVnQ4cE5sMU1QWWZQM0hIbEQxdTJFSlZLandYb0dxQW1xSGE3TWpwSE5laXZsRTdxNVVVREpUdEJwWGlzWUg1SdIB1wFBVV95cUxOY0I5ZllVU1d6bl95TkY1OHEtLWNQT0NEajJoMGQ1bGFPaTNhS2lpX2NIbWJxNXA4VEFSUFQzTXJPMVNXT1lRZUxKNllqOU85NWNqb21oMmN6TDhGMzBWaDZrMkZmR2VTVnc0VjRfeUFHTlJxZExhT0RuNzVlNnpMOHBSVGFLRkduRXhnYjhvakVpdnhMaXdxVFotRXdDY1FHdncxd0VqLUhXSFRfMW5uYjJGcXFGVFlIamkzcTJSVDZwQURpbkNjUFpIeUNsMTJ2d096NVVJMA?oc=5",
+   "category": "Investment",
+   "via": "Google News ES: petróleo venezolano",
    "origin": "rss"
   },
   {
@@ -1347,6 +2357,16 @@
    "source": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUE93cFgxRUphX0dIWTBEa1FiRFZHM3ZLQnp5MEtuYmc3MF83MXh6SFdoWXRnSUtZQkhrQWNjMUUxUEtybmpPVDBLOG43QmVLbDY3SWQ2YmpxSl90cVczWjVlbkF5WDFtV0lRYTNzQ2poeXU3ZmhxWmtYNnlHT0FTdlBWeVc2UWkyMFVxZGtPd0MzWXZvZGNQSHBNd2E?oc=5",
    "category": "Production",
+   "via": "Google News: Venezuela oil",
+   "origin": "rss"
+  },
+  {
+   "id": "b2a3229ce4bf",
+   "date": "2026-12-05T17:50Z",
+   "title": "Trump Touts Good Relations with Venezuela, Says Oil Magnate Sargeant Does Not Represent US",
+   "source": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbFBjamdXQlNiMnpETTY3UXV2VTk5Z3VCV3g1TEQ4ZnpQd3c0OEJKak5nWko2R01oWVRIWlFrTGF5TnE3Tm5tMXQyejJKODhHUkJpN3l3X2tfRHRVejFsNVItaFFKTkRrOTE2WVJNQTZ5RDdadjVGV0N0NDBGLW1Ed3NlVXk1dlUyREdCNEc1QnFjdDQ3THhnZF8yZXFTdXpvTS02MXBhcW5zdXNwLVVaWU9lUUVoblRNYmd3VA?oc=5",
+   "category": "General",
    "via": "Google News: Venezuela oil",
    "origin": "rss"
   },
@@ -2437,6 +3457,16 @@
    "source": "Quantum Commodity Intelligence",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNlQ2SDhaRXdUNks1cGVwclVNTmgxYzFya1pvTHc5bTZfcWtjOVQzSFhMdGdmbWg3c3VSTFhDSkV0OWhwZFhOMHA2SXJXcHRQUEthWUVKR3BVVTB5OTFrZjdpRmxCN0hPb2hNZlRybTAwNGd3YVdVLUFrQUJNWE5sYXJPVW9FaGx5RTRiVWg0b0RJSjIwWExrWDJ5U05haTA3WHRyMUY0Y1VYa2dQV3c?oc=5",
    "category": "Production",
+   "via": "Google News: Venezuela oil",
+   "origin": "rss"
+  },
+  {
+   "id": "334ae4af5ab2",
+   "date": "2026-12-04T13:22Z",
+   "title": "Oil Executives Rush to Complete Contract Migration in Venezuela, Sources Say",
+   "source": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSUg0UWFGdjBrZXBYUGllNWd5eURBNHM2MGpYajJPY2ducXBlQU5LTERjcmJHbml3dWZFcU9VMGcydUJHZDdhSlMyUlBiQldfSGYtdTFSZmYwVnhhYW9heU9mV1FvTkNUclk3cGh1VGdNSjZsdkk0cm5VWUxfUVpLZkdpVzFYVzdITGpBMi1Oa1IxSWJUSTVrMUNSY1dva1k5Z2ZfeVRBa2txdw?oc=5",
+   "category": "Investment",
    "via": "Google News: Venezuela oil",
    "origin": "rss"
   },
@@ -3778,6 +4808,16 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1JUT1JFYTFacFdBb2xIcll5RU9hNWpZNUFNMDlyZFdPTm91TjhUX1JIRHJKUFRVMDVGOENvcWtnN1BQdUF3UGxlcVBrR2JONEFkUno3bHQ2N2tqNVF4WldoUi1nTENGVkM4OXdNMFJ2anVJcWtGQzAwdHR5cE1yNWNKY1FpTllQZjl1anJ0aGhjSUhQbno1Q0p3SWV3WHFSMS00NTUzUVV2NGs?oc=5",
    "category": "General",
    "via": "Google News ES: Faja del Orinoco",
+   "origin": "rss"
+  },
+  {
+   "id": "ab2e4bf1da2b",
+   "date": "2026-12-03T12:32Z",
+   "title": "Venezuelan Oil Output Could Return to Pre-Blockade Level by Mid-2026, EIA Says",
+   "source": "EnergyNow",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTTJKY0xwM2JPakVPLVY5bzZlQ0l4dWlLZHI3Y01SVl9tWnIwenJxRnVLanN1bXN2NDFsdEdyUGxyQTJ4T3Bmenk3TXdWZ0dWWmQ2VUNaNmdfUURIb1hqY3FaV2VaZ3F2YVd6R2wyZXRvbk9FZGRsTzd3VmFsTlZMYnRXTVZlcFpjdUZBb25kVG1Cc1NPYmJ6SElGNFB5MGtpcUY1UHJQNXJrNDQ?oc=5",
+   "category": "Production",
+   "via": "Google News: Venezuela oil",
    "origin": "rss"
   },
   {
@@ -5291,6 +6331,16 @@
    "origin": "rss"
   },
   {
+   "id": "e96fbb8a39b6",
+   "date": "2026-12-02T16:23Z",
+   "title": "Venezuela, petróleo y España: el pulso que decide Repsol tras la captura de Maduro",
+   "source": "MONCLOA.COM",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWnA2dk5pUWRzREMyR3lPQ05ZUWgtc08tYjlaLUVnT19hWjlJZFRzYjFTZE9EcV9oY2F1ZUhIWnd3T25sWjR4NFRock4yLXlyTlpxc0w1djJtWlIwM2lsMHJxTWZpc3JwS0JLMVUtVmVGaVZfYkVRNUd2RnlKZW5LeDNVLXVzM2NvODRZ?oc=5",
+   "category": "General",
+   "via": "Google News ES: empresas mixtas PDVSA",
+   "origin": "rss"
+  },
+  {
    "id": "c1de14842835",
    "date": "2026-12-02T16:12Z",
    "title": "Brent Tops $96 as Iran Reports Two More Tanker Mine Strikes",
@@ -5631,6 +6681,16 @@
    "origin": "rss"
   },
   {
+   "id": "822e46df223f",
+   "date": "2026-12-02T09:43Z",
+   "title": "GeoPark asume la operación del bloque Bare, en la faja petrolífera del Orinoco en Venezuela",
+   "source": "PRENSA LIBRE CASANARE",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQc0ZLZUhrZTV4TlJSbVYwZEtIeTM5VmpsQjRMUWxVZXhkRi1heU1JcVNMNHRfQVplUFEzODNHNjVHdUVQNFR5Y2ZvcklzVTdlM0FFekdzVmZXeTlVTkhwT3NMU3NERHlnYzdUd2MzVmkxSlh3T3o5ZHVpbDA1a3c1UllyWDRpZ3ptTG05d2duSlJpaUJJQmR5V1JsT1g4ZUZDVFBsTElKN3FXSDFRaldyMXJuRF8tVVBlT1R1ckoxcF91NDZuZGZDTEttQXFjeVRNZl80UVMzbWNDa1FxVkVZbnhSSDFNSjQ?oc=5",
+   "category": "General",
+   "via": "Google News ES: Faja del Orinoco",
+   "origin": "rss"
+  },
+  {
    "id": "1349f91da156",
    "date": "2026-12-02T09:35Z",
    "title": "¡PETRÓLEO EN CIFRAS! Aquí están los valores referencia del Brent, WTI, Cesta Opep y crudo venezolano || #02DIC",
@@ -5871,6 +6931,16 @@
    "origin": "rss"
   },
   {
+   "id": "f4ab8326a29d",
+   "date": "2026-12-02T02:30Z",
+   "title": "Delcy Rodríguez Releases Venezuela’s Economic Data, Revealing $237.5 Billion Debt Challenge",
+   "source": "Speaks Media",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN0xiYld2OWVqeEluTTNTMm15TDRGMFpmUVNlMmQxWVdhaEEwT3pNMFhrb2tCMEJpT0xBNEtYaXdQajZMYUt4cjVxSlA0YjZWaG9icU1XWDQxUm12Tk1RcGZYdlFBeTI5ZUR5b2E3T3pCWjR6UkVMRms5akZobVVBaUlR?oc=5",
+   "category": "Debt",
+   "via": "Google News: Venezuela bonds restructuring",
+   "origin": "rss"
+  },
+  {
    "id": "d58cb5d314d8",
    "date": "2026-12-02T02:26Z",
    "title": "Delcy Rodríguez señala que Venezuela suscribió acuerdos petroleros con 44 empresas de 16 países",
@@ -6018,6 +7088,16 @@
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWDhfNVNOTzRseEQ4bEYtZXQyUUotaF9JQm9MYnRldVdRLTN0NU1WYW5GdUtROXo3emR5eDdSZHBZd0JjNWY5a0tLLWF5RU9zV2U4dXR1amtvQTVjV2RRNmx3VklhZkxsLXhkZFRhQ3lST18tT0xYUGZOTkNrVHh2ak5mNktBTFZZamx2MlFEQXNFTW9jQ1YtVHZHcmxxMm91Y2lsbE5RbUl5alNyclNV?oc=5",
    "category": "General",
    "via": "Google News: PDVSA",
+   "origin": "rss"
+  },
+  {
+   "id": "766843046363",
+   "date": "2026-12-02T00:14Z",
+   "title": "Warren Buffett, billionaire investor who built Berkshire Hathaway, dies at 96",
+   "source": "Iran International",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rZW9ud0RTaVNScDRNZ05mYnRtbEZRYTFxelkzX1dNUmFYN1N3TU1KQ1FVck5sUUpxd3VpU19vSjJSelgzVEZiZ2w1Zk91b0NPdEE?oc=5",
+   "category": "Investment",
+   "via": "Google News: Venezuela oil exports tanker",
    "origin": "rss"
   },
   {
@@ -6551,1086 +7631,6 @@
    "origin": "rss"
   },
   {
-   "id": "f465493b7ca5",
-   "date": "2026-12-01T17:19Z",
-   "title": "Venezuela asumirá presidencia de la Junta de Gobernadores de la Opep en enero",
-   "source": "Efecto Cocuyo",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY0RDcXZ2V080aTNYZWJmanhQNFZ5LWo0WU1sOHVkNkY2Q2hIel9HR1NCUENvYTROV3d2enlNajhhZUVmRWVzVFRKQnY1al9MOWxZQUJ1Y1I5RnBKc3gyckdBZlQ5cHJSb0dkZTJqbXg5TW1uY0NPMERIT1FoeDJvcHhMenFBUV9YYUQ4cnlFZEhRWFpOX2RjTjlMbzhjWDQxUmo3c2J2U3VqXzJFczFxLWRB?oc=5",
-   "category": "General",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "5cc38a5b14e5",
-   "date": "2026-12-01T17:02Z",
-   "title": "Crude Oil Rises Sharply; ISM Manufacturing PMI Tops Estimates",
-   "source": "Benzinga",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEFWcnNWRnN6eUxJM2p2dGNiQ0J6aTVTZVNTdDE2MHZ3R3BDQ0hWYnRoRm1HOGVBMWVGNk5odEY3NDhZb19vUzVOenJGMHkwZVF0ZWlseXRfZ0ZPcm5Rd0FDSWJzcWRvWlN6UGFXZjZ4OTFXWWNHWksyN1Y1VjE5WlJTYlM3VnFHamZEWVlJR3pxNFdrNzdKNWxaM054ajBSMU5feTJTTnpGMFlfSnAyWkI3YTVBTlY5YVhaNTBqMHo?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "2c0ec43a0a61",
-   "date": "2026-12-01T16:53Z",
-   "title": "Venezuela’s Oil Revival: A New Driver for Tanker Demand",
-   "source": "Breakwave Advisors",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdUxFdmQ5XzlQOE1VV0djbktUMUlFck8xOURwV29acGhiTjN6ajgzdWVWOHV5RE9pRW5TcmxrenF6amcxS0xfelNQTUxwYkhoLTBFeHRQR1V4MGtHUGNHaENpM0VrbVF2WVYyVE5iem1iQVNONVZDQTJPcTg0MnJZd0QyMHNjZnlibFI0NS1wcHZ5TjFsS0ZSZnJBcWc4WHA2RDI4QXNXODNVdw?oc=5",
-   "category": "Exports",
-   "via": "Google News: Venezuela oil exports tanker",
-   "origin": "rss"
-  },
-  {
-   "id": "ad86a8452765",
-   "date": "2026-12-01T16:24Z",
-   "title": "Fire at Venezuelan refinery prompts worker evacuation",
-   "source": "HazardEx",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWkZjcnNWcXVEbDVTVkxtVVNtNHZxZVgzTzBwLUIwTC1TaHVmX1NfQmZQZDZyeGI4RzhIMGZNV1VQcTVYdkFKTHBHZ2Q2R1NtQTZzeFppSVZ6R00wLUh1N3JHTUk4NEZwUGtsSElVOHkzYXUxMlB1NXZaVV9XblRLVmhiQ1JidERUTHNlN3cyXzd0aG1GMTFzemM3RGZkR0p0X0tKYlpjNzltdw?oc=5",
-   "category": "Refining",
-   "via": "Google News: PDVSA",
-   "origin": "rss"
-  },
-  {
-   "id": "be3afcbc4951",
-   "date": "2026-12-01T16:21Z",
-   "title": "KEY PLAYER IN THE DEAL – The Venezuelan Billionaire the US Investigated for Money Laundering Now Has a Pentagon Oil Deal",
-   "source": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOY1VtQW9rZ2owR05rWDhLd0czUDV0WlRFb0JwUGg2Y2kxc05IcVROd1NjVjJWQ0xnbnVKNEZEczhwQzJhTTEtZUx5LVczbW5xTnFPZWg4ckk0SURBLXlBV2xsZkxoaHdBdU0xdnVmd1Fkd3VUV0NQMzhrczNBWVNCMy14ZGN0MEk3eEpqb1NLMHlIcktQZW9uYkR4Mm5KYURvMnBjODVCUzc0Yl9lTU0tbTFxSm1USlJReDgycDV3WVJ6MG1J?oc=5",
-   "category": "Investment",
-   "via": "Google News: Venezuelan crude",
-   "origin": "rss"
-  },
-  {
-   "id": "2d059725e6bc",
-   "date": "2026-12-01T15:33Z",
-   "title": "Trump Energy Chief Says US Aims to ‘Set Free’ Venezuelan Economy",
-   "source": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLUZ1REg4S1pEX3Y5cVlCTy03b2QxclRuZlQ5bmU0a3ZGbDdEcWhtYndHNWRaa0kzSk9xaDRsdGxYNGZISFRrdnRUT0lOSm5Uc05fVE1UeF9qWldXYkhRSVFuel8yS0trYzl6OXdGdUFIR0pvb1dlNzVKTnFlWVlsVldsaUhhQTVaNVJjZFBzcXhGbVVBTEFQNA?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuelan crude",
-   "origin": "rss"
-  },
-  {
-   "id": "dd43f916c294",
-   "date": "2026-12-01T15:26Z",
-   "title": "Venezuela’s Largest Nickel Mine Draws Competing Foreign Buyers",
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbWtmRjl5aDctNTZZSVVuZFhRTjhrM2xSSVhaMzlsNlYzOXhCT0szQ296bmVEbEtsQUFBWXMxcDNTbld6Yzdmb29mSFhfYnRsUUcyWHFHZVVJa3dDUnA3Tnptd0J5d2U1cFJxMklianQ2dTVnY3g5ei14NDBsQV9CZVp2b3k1RnNsb3BTeTYxeEQ4Qy1zVlE2UHpydUNmekd5ZlN6ajIwWFFudTR6UEVtbGdkSEtONlJKbkx2WQ?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "b942fa614f1e",
-   "date": "2026-12-01T14:54Z",
-   "title": "Report to Congress on Venezuela’s Post-Maduro Political Transition and U.S. Policy",
-   "source": "USNI News",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRjBJaTI2Q3kwNDBaNXpSZUJjUGMwVUVnbWdQRmhMM2Rmby1kQXVhZ21za0RadG45UnlHVDBEbmdQX0NsSy1teUt2b3BjNGI1dFZrd09JR0U2dU5DRVQ2aFdrNFhVOEtJNnlrWG9nckZNbHVEMzZ5b1UtMXY2SVBFM3hPcmRQdzJ5Skhkbi1wV1h0UGo3d2VrVEtZM2VrZW5lbTNkWlg2bC1rSTZNaG1EYXI0Yw?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "469db9793b90",
-   "date": "2026-12-01T14:47Z",
-   "title": "Arabia Saudita descarta una ruptura de la OPEP pese a las tensiones por las cuotas con Irak",
-   "source": "Banca y Negocios",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLU5RXzgwOWhpSkNhSlRVejJmSlkxcDEwWmtUNG1FVDdSU2phWnd0NUEzcWF5Nm11WjZhWENXQ01lcS1XM2EzSW1iOHFXU2JOQXh0Qi0tYjBrblVrdWJsdTNaN3lyZ0xzZk9yejI1d09JRUdIb2xqeXBzUDEwM2g2cGJTYkdiQ1BzMkRwdDVRZzNJZC1paE14YkdxdWZmTktvcFM5NFAzMTBqcDdKaVZlUmM3Zldid0J1MW5fVmtJYTY?oc=5",
-   "category": "General",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "975767148250",
-   "date": "2026-12-01T14:33Z",
-   "title": "Paravisini: \"reforma de la Ley de Hidrocarburos busca crear condiciones para atraer inversiones\"",
-   "source": "Aporrea",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Jc0FrWGhMOFR2Tl9sZjVMZ1gzU2M4NzgweFhySVk5MC1vOEpzbGFNSEZRZ21SLUFjN2l2cllsSk93X3dtbXhKSU9meDdfb2lWaUZZMkt4X2JuQlHSAVxBVV95cUxOM2xMT2ZPa1JOYUlDYWQwU09VVnlWak54bXpYZ0ZJdHczRU0yT2IyS21fVUlGNXVDcTNlbm1EMVB3NldkR2VmN1dJNkFWNV9telBybWJLb2ZTbkNVMw?oc=5",
-   "category": "Investment",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "54584cd049b6",
-   "date": "2026-12-01T14:19Z",
-   "title": "Países Bajos respalda a Curazao en disputa por deuda con Venezuela",
-   "source": "LaPatilla.com",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQVhHbElhV2oxSnd0ejhjTUNnMzlWZmpPSHVoRmo3MmwwbjBfMVc1SjZGLXRaZGw4c3NWZmttNjRfeFp0TWxzU1dVQl9oY0FpTW90U2pwQVRZT3BDN0RhakhzSFJuTjJNTTdvYjVndmF5Q0ZTNFgtX1RPN1dHVUlxLUdkN0VZR2hPNlRTVURudnBtNHF6Z2hja0xUN2NmU01Ienc?oc=5",
-   "category": "Debt",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "ca38f89a6d1d",
-   "date": "2026-12-01T14:17Z",
-   "title": "Repunte petrolero de Venezuela reconfigura la demanda global de tanqueros",
-   "source": "Banca y Negocios",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdklSR0tuVGxVdkxCT3I3ZlFyZUVtSDc5REY3c01OblNLc2R6ZEtQOHNyUERjNU1PcldCYjhDX0tEdGNwWkRUQTllanlNQXozUGM4alRxUkNSWkYwZ2dHU3Flc21CV1VmbFBtUjhuQkFrRXVTRnprRXp3ZnotSldfaFc1OWVibHJsMkw3WlgzYTVPVmdJVWRuSlp1NG0tNnA1UTVVdVBzMEU?oc=5",
-   "category": "Exports",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "7b52c0f5fc3e",
-   "date": "2026-12-01T13:55Z",
-   "title": "Lo que dijo experto petrolero sobre plan de recuperación de PDVSA presentado por la extrema derecha",
-   "source": "La iguana TV",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTNmhsUWFfaTZIMDlTR1czTHlSdXNabTJrTGV6SUFBY1JVTV9Ca0FHNlJueldFMExrUUlfRlNVV19KNG5qMW9IM08xaXNkRGdzc1NWSmhER1RLSlBWeW00WFhrTUZlYnFPYjRnTk9tS2tmQmZXaVUzRA?oc=5",
-   "category": "General",
-   "via": "Google News ES: PDVSA petróleo",
-   "origin": "rss"
-  },
-  {
-   "id": "1e68cac70ac8",
-   "date": "2026-12-01T13:17Z",
-   "title": "Venezuela suma 6 meses como segundo proveedor petrolero de EEUU: Una racha récord en 33 años",
-   "source": "Banca y Negocios",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV1JIRHhWYmVkOXJsVDJaNjI1OVBHdUJFSmpOek5LclFZS3ZTYnhhZll6QU9EMnN1XzRhZ3BoZTM3cm5PckhWTXd6ZUZkNTd2bmJUd0FyUXRoWXF1OGZ0Z3NaRVF5YWdIb3g5c1NZMEhvbmk4eFRWYU9IcGhvdDU4dXllMVE0VDFnSUtGYVJMTjU5bHVSbUxVOE1mVGEyd1BEZHBNdGN6M0FYSWllc0F0bVBQMjFVR0JfSmlvNklNQWw?oc=5",
-   "category": "General",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "fb9786a28a5b",
-   "date": "2026-12-01T13:05Z",
-   "title": "El vapor que duplica el petróleo: el método con el que NABEP extrae más crudo en el Orinoco",
-   "source": "Libertad Digital",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQ2ZYQ2RqSWZVdk1ja0hYOUhfSzh2QzdTeGQydk0wVDBOOHBQT1ZmMnQyeDRYcUVoZ0EzUVNwZ2lIbk1TV0ViSV9Bam15T24wcndpbC02M3VLX2dPbjlSQkF2a0Z5aU5DMUQ1MFFiVGJQcnNBLTJreG5zV3FVbzZjdmdSSnR5Rl9tUF9FTG1NenV5RFRaSWowRW1PbjhjZm51b1VjRjNTalktVmxIN2FyVmFvNnl1QTlwbXlWdFN5Y2hmVDNlVnFLSjA0NFFncjhFZ2Nwc2xjUU9DRzR5NXFCek5oRFpfWEFUYjNr?oc=5",
-   "category": "General",
-   "via": "Google News ES: Faja del Orinoco",
-   "origin": "rss"
-  },
-  {
-   "id": "681fe21cd33f",
-   "date": "2026-12-01T13:01Z",
-   "title": "Trump Administration Discusses Taking Stake in Venezuela Oil",
-   "source": "EnergyNow",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT2xRdFJUaDZpcGpQUm9qSUZyN1h5cmFnd0dlLVktOFVqanRsQ0UxSzI4MEl1YWRzLXVyUk04bWYtZk1HMUsyRmxzdV9HQW9nQVFhZUk0bFdRa3p2MVFtM3A0LU5MdUs2eHVTc3dPeEQ1YU5NR0V6Q2Q5VUREelVmdHhFel8yRUFVZmFEZk5VWWNUdzUxYnBwYkxFOFQwZ2NXQmVGZEdWZw?oc=5",
-   "category": "Investment",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "82e2c8717040",
-   "date": "2026-12-01T12:30Z",
-   "title": "Chevron, Shell Closing in on First Big Oil Production Deals in Venezuela Since US Captured Maduro",
-   "source": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdVJYLTVsYzNudVh6UzN2TUNKcTNrWlpDSHZCanMxLXFXTTY3aHQ5enBwZVF4WGk0WFFOLVc2bUd4eGk3ZEVBWHlndC16WUhmLVVpeHRwTTNjdTE1cUFkMlp4a0RjcTVPM2dUYW8xTlJnVHZKMWNNU05qTzA1R0EtTzBCY2JlS2pzSHEzdUxIVEJ6VXc3aVdwd1NlMS1VNUVJUTRaTTA3ZGxuTGM5ZEJHNklJVnhuLWNTSjhzanFBTkVubmhfRlZuSVdvaEc0WHJ0aFBmUmRR?oc=5",
-   "category": "Production",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "b3f3c5ddde1b",
-   "date": "2026-12-01T12:10Z",
-   "title": "VIDEO | Venezuela 2036: Sueldos, pensiones, inversiones, petróleo y desarrollo. Exclusiva con Alejandro Terán",
-   "source": "La iguana TV",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRW9tdVdJcGtMaVZYRVZaeUNmaXJCRm5oZDlvTUJYcmdXQnQ0NlRYUFcyUnVhWG1yRzdkSUNYRi05RWZ2dUdQQUtuNHlRSWFNbVItVlJ1ZkJSLUJ6ZlN2SUhwQ0NCeUZpOVZhVHdVMzdmQ0QxeG9EMF81YlM0U0ZXaW5keEE2TDZwUnpIRVVRMzEwbkEwLS1lOFlVUHRHVEh2aGlsSFJmVmFfaWc?oc=5",
-   "category": "Investment",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "8ab230201f5b",
-   "date": "2026-12-01T12:04Z",
-   "title": "Venezuelan miner Gold Reserve launches $12bn Citgo challenge",
-   "source": "Quantum Commodity Intelligence",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTlNnT3cxRVlScnFoY1IwdjJkM1N6eVc5NHNrb3JEU0dPZkZJaDBNbzRseW9WN1Z4bnR5SF80SVBXcjRFMnpLNWZzS1VCZ1lHeFVVTjd5RXpDMUpPeVpWY1NkR2h1azRyN3A5eVNiaHZEZEZ1RkNMa3d6VjJRQnFvcU1VSHNtTzJYX3MxSDdEWWI1UlRuU25vSnZpMTdTalhPZUJjTg?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuelan crude",
-   "origin": "rss"
-  },
-  {
-   "id": "daf3e578242d",
-   "date": "2026-12-01T12:01Z",
-   "title": "Rebuilding Venezuela's Oil Industry",
-   "source": "Energy Intelligence",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aLVdJdUt5b0prbUhjZUwyNHQ0MTUwREx6UlNVUlZma2w5SEgwZm92V1pxUVh2MVVNWWlORGxhTWFCd0dMdGhQNmJHanprZjU2Ui1PZ1hvVTE1VWlJOEJvd3luazdmTklFRU5WcjJadURxUQ?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "798cfbf8f3ff",
-   "date": "2026-12-01T11:57Z",
-   "title": "Xclusiv Shipbrokers: Venezuela’s oil revival reshapes global tanker demand",
-   "source": "safety4sea",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ1dyd1UtaWV1Y1FCZ3pySjZTeUhGSmt2ODl0ZWNPbzZpTHA1Rjdua0RuVHQwZDQybEF5dFkwTVh0QUJVVHBEejNnVnM4TUNQWFpwZFNqRkZCYXJ6djdhU1c1UzFDMVBQX0VrYWs1cHA3eUs4d1Z6OVc5cU0zcGJWemI4eF85cXFXTkRDSWtweTJBU1E1Y0ZubjBUYkE?oc=5",
-   "category": "Exports",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "650dae0980f6",
-   "date": "2026-12-01T11:26Z",
-   "title": "Oil Prices Rebound on Middle East Shipping Threats After WTI and Brent Suffer Steep November Losses",
-   "source": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ2FGQTQ1aE5NX2VFTUU2eVdmNFRoaHJ2bTNtUWh1WGV5U0YwSHZmSUJFdmdXeGFSTFlGQ0RJN01zeUdRNW82aFJ6c1B3b1VkbGpWbldDZnJGSVNYOUtvWHNXMGducml0TnNNNFFJdGxVMzh2V0EyekVuMWFYSEp4UU5TZ1pZU1RuVGJuQnNsckc2aWRkYmtrX3J6WFhwZWFuX1lFSXdfb2xkZWV3bXZSQllVdHVhQjdLZEtQNTdmLThGSXM0elF3bVJB?oc=5",
-   "category": "Pricing",
-   "via": "Google News: Venezuela oil exports tanker",
-   "origin": "rss"
-  },
-  {
-   "id": "20542dbfb55e",
-   "date": "2026-12-01T10:50Z",
-   "title": "Plan Venezuela Renace: deuda gigante, inflación y apuesta petrolera",
-   "source": "Curadas.com",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUDhpRGx4XzRoOEE4dEVyWGkwbXF2MWlDeExFZnpQUE5VamI4M2k2SlV5cGM4NVQyLW1tbDZKRGpyR0hZSGRKUkl4WENWZlkyWEVSMmhvaU5tRHhKSndndFRVQ1hXZjVoYXRjbE81bVRSYVpFaUtXSzl2MnpOMGt1U1Zocm85NUpoZEEzc2FPUGo?oc=5",
-   "category": "Debt",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "2c7886abc16a",
-   "date": "2026-12-01T10:34Z",
-   "title": "âVenezuela Renaceâ: El acta de defunciÃ³n del proyecto bolivariano por una cÃºpula transformista",
-   "source": "Aporrea",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZN08tY1NCSVM0LTA0SkZBTjl3MW5vWmotdVh2ZG03alc4N012YWI1YWRzV0x1SE9YaU1Ob0JfNUFVY0p1OUV3cl9UZGRfdFhEbkVKLXpSdXFUQdIBX0FVX3lxTE84Z19odm12RWw2cHdXaTRHaFNRVnRZdUdBcXd3TDdZVElBTUo4RGptejR1ZncycDVsVjBQVE42WGhSbXZGOS1aQ2pmRE1zWjRrMnM0c0xxNTRYRjIzdjd3?oc=5",
-   "category": "General",
-   "via": "Google News ES: Faja del Orinoco",
-   "origin": "rss"
-  },
-  {
-   "id": "ee25feba5e29",
-   "date": "2026-12-01T10:33Z",
-   "title": "Tal día como hoy se fundó Petroquímica de Venezuela S.A.",
-   "source": "DiarioVea",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRkh2Vl9lVXFFUGlOXzR1MVFYaUlaekdRdkZuWEdyUkdjUDRtMjJObzQtMmtoZ3FZcU9CaktSdlJvaHRleE5VdHFZdEo3TDVCbFdGbFhEOGh1SUFPV3NLVUowa05yYnU5OEc3YzdmaFhKV0o5TW9WMkpFd1M3MXZtSmpZT3IwWUgt?oc=5",
-   "category": "General",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "9ce9718fe41f",
-   "date": "2026-12-01T10:07Z",
-   "title": "Brasil y Venezuela valorarán la deuda pendiente con miras a acuerdos en energía e hidrocarburos",
-   "source": "El Periódico de la Energía",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbVBZWDd5eC1lQnpZTTB2WTNBcUpqYVRJZlE1dUVKYWQtYTNVX2NRRndoUkxSVkZSX1FBRTAyVzdkdk5MVVZXOS1uZGZFODNFNm50WjhnMElNQnMtYUpLb0JXUHRGVEo1dThnLTlsUHRiU1ZtNTZZbEE4SXZyd0dZSDVETVBvb2pBWFF6dzVNRllUeUNzcWlxSktJUDJ4aUJUTmVSYWNadk1RNjZOZlZsVXFRWGhncUhicVJLeVZiYUtuX2VqUldWdWc2TQ?oc=5",
-   "category": "Debt",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "9019ecb66d6c",
-   "date": "2026-12-01T09:55Z",
-   "title": "El acuerdo entre la petrolera venezolana Nabep y EEUU otorga hasta 300.000 barriles al día para Venezuela",
-   "source": "LaPatilla.com",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYjFQWHp2RTBnZzAwb2prSG95YlMyX1A1MEhRblJMVWNMVmwzS25CbUM5cU1TNzZxMTFoZDhHeVF4TVpqQUZfX2w4aTBpVUpIOTVSMGl6bGFBdlhabjhnd1NHV2RDeXdneVJVWG1tQ3FoZm1VTHVreENSd3JZclY5ZUo4SkVzSmpYZEZMb1RaVlVrVUhpVHRpak1KWF9FQkV4Njl6a0Uxb05jbGI2NUNaODllZHB6MmxYaHFhYU9TUXAteTdadHdfTkVPR2hyWk8xTXN2Nmln?oc=5",
-   "category": "Production",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "13394d6f9208",
-   "date": "2026-12-01T08:36Z",
-   "title": "LAYING OUT PLANS: Venezuela Opposition Targets $200 Billion Energy Rebuild, Eyes IMF-Backed Reserves Boost",
-   "source": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMXBTR3BnbWxSYVlqbWxHRHJnYngzS1ZCblRXUG5GNXRRcmpjM0NDdEJRNFlLREtBVTc4MjgtdmNITFBUQ0dJUHlUXzdQTzEzaEVIbm5qWmcxUjRBSW14MERuQjR2bmNxalZaSmhvVkhSa3FkVTlZelVKZlF5LVN4UHRndHlYdUpJU2FZeEJBVnZJMWFkRks5SG53cUduUDBaTmtiYnFVNkx6Uzl6ZWdra3BoeVNsRnBi?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "4e822902a658",
-   "date": "2026-12-01T08:18Z",
-   "title": "T&T could have access to Trump’s Venezuela oil, says analyst",
-   "source": "Trinidad Guardian",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVkRUZGoyQ2pPbXZIbXN5NE9BVWo4UHV0a0F6YXJCTzBmbHdaWFlmNUQwSEIzQWcxM3cxSUNJeGdsMzZtLXRQWkZHb2wtVHZ4SHNkbEVMWHFtVXRFY25vTHVkOXhLUmNYQUVfMThvSk9HbWxFM2dhLVlCa1RxY2RlVE5lNkdqckg4U09wN2xvWnVkTDNMTzJKWlFyd3BwSm1QbGw0OTNpNG9sVmF4ZDVGaDlSZmt2Zw?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuelan crude",
-   "origin": "rss"
-  },
-  {
-   "id": "d36caf96ed48",
-   "date": "2026-12-01T08:07Z",
-   "title": "SUPPLY REALITY: Americas Have Glut of Heavy Oil Due to Freight Squeeze; Asia, Europe Scramble for Barrels",
-   "source": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbmZNamtwdlY4UG90SU9na2tYLTNGVE1XbmZPYlJJVGpMNF85eXR3NUdJTjZuNUFIMml6aktNajBVemZPLWt2dkxfdE5jUHMxOVpMS3BvUXJLNFBGUmZUdGRtMFFFa3NQZk5xa28yMmNtS09Xd09HM2NFbGJXY0NMQksyRFNNaGIzTFJEZ2RKSmdyRGtZeWZmNWZaQmFEMU95UTR5SXdsUU1Wc0kwRUdRS05JTUx6TmlTY2c?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuelan crude",
-   "origin": "rss"
-  },
-  {
-   "id": "a82d3a12c1a5",
-   "date": "2026-12-01T08:06Z",
-   "title": "Young has questions about OFAC licences",
-   "source": "Trinidad Guardian",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN2RYc3otWWlTbjNlMXJaZzZuM2FZb3k4ZFJoQ0oxTUd4aExqd052Nng3OWZRYm8tdl9OaWN5Mkd3VjFTN3hvZzZmVi1PSWppNEp2U3B5NjRsSUdKQ3RuMUpQc1htU3VYS2s5WG5zb0lCbWZNOG5lcHZiQVFXZlNYRTNaZmNIeWlhSVA0V0pYLXZ0T0RlYXh3TS1TYWE5dw?oc=5",
-   "category": "Sanctions",
-   "via": "Google News: OFAC Venezuela",
-   "origin": "rss"
-  },
-  {
-   "id": "8a38bb68352c",
-   "date": "2026-12-01T08:00Z",
-   "title": "Venezuela's rival reconstruction plans agree on oil but differ on $237.5bn debt",
-   "source": "IntelliNews",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT29RdU92aGlKRUlUdElVVWZnSzFQOUdLQXQ0OGZ0anBsM2ZWMHFVa3NGOVFCVGZNUjl4WjF5RzVhdU1QbnVfMVk4RHVISDhqYUdleFpBSjZqWlFaQnRPSWEwZk51cldiUjB3YWc3dk5xTGtfdmxHZVdxZGNHOUI3WHQzYWk5Y1dQQmJUZU8xY3A0ZDR2MTRXVml4X3VSdU5wZjh5elpEVFFfbDdPRy05ODZsc0pncmpPWExhVWxYUFhCVTVLZDZjaU9tQQ?oc=5",
-   "category": "Debt",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "a8b3c208baf6",
-   "date": "2026-12-01T08:00Z",
-   "title": "The four Greek shipowners set to carry Venezuela’s oil",
-   "source": "Crisis Monitor",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPanhMeF9ibXZxc09tWDVBT2lOQWJISUstRHdGNjJqdkdQc3I0T0E5cHhrcnBiWWM5RWtvS0lvYmthVkJacmVzVkkzOF9yWkI1VkhrWV9NMy1Bcld6eVRCQ3VQRURiQW1kakJYczBpX1Nnc1Y2RUdqWmV0b1FGZV9ZblRldy05dw?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "ef3cb5c4c31d",
-   "date": "2026-12-01T08:00Z",
-   "title": "Venezuela - Oil, Agriculture, Manufacturing",
-   "source": "Britannica",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqV3BpUVFEZnlkeEdBZm1adWs2WERmQzBvNHFtYVJTVEZfTVFJbEExLXA3RTFZY092cUlnUE16Wng2YndDNTA0Z1hobWh6LWJKQUdoVzQ4eU9PTlZuSV9N?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "a0ee83b85e4a",
-   "date": "2026-12-01T08:00Z",
-   "title": "U.S. banks warn Treasury over Venezuela oil fund transfers",
-   "source": "qz.com",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNHlSYWZ4VTB0X3JMd2t5S1d3YldENkh3STJIODlrM0VDZUFYd3pDWGl3Z0FkZlRWclZCVTBjT3ItdmR1Q1Q0emtFY3cxYVlxYnh1OFdvZjhEUUlNYnFDaHoxMFhJbWdkbUlPY3dad0JZOTNPM0Y4emJHWkFRNlJXMFRzZ0M?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "6632d0ceb9c2",
-   "date": "2026-12-01T07:16Z",
-   "title": "Longer shipping routes, higher freight costs: India’s oil bill up 50% amid West Asia war",
-   "source": "The Financial Express",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQ3V4a2traTViaEZXZS1nWDJXRV9DSVNfVjYzc3NLdEF5NDdVOERfSzNqZnVyNmozQnlIYlBaTlJkUWozakRfRHc1TERrZTN3RGF5X3pHeUNvMzlpSzl0bGhkLW94eWpUVzhuV3U2UnpHYTdDZVBKODJpSU5SeWMwdmNUTTZVaXM4QzQwLUVOVm8xVlFETWlvbzFuenI4a240aEsyN0h6djV4VEFGSzVVWmJjTGxGaHBJWk5uaVdycDZJdGpLdEVudERhM2d6Ql9HTExV0gHaAUFVX3lxTFA5b3dnWUhlMkM3VzFLZ3JxbXZYenZFMXMyU3lfTEYwajdsQlZfNUxUazNsVkRWSjlRWHZVUDVwZTV4eGc2QzA0Q2ZxSDRBMVotMEdGTkEtUXQydjh0MGxqZXZXUjZJNlZSM01aYWNXdWdkNkN1XzFDMTU4X3JYZXhCSEJHMTYzdTc2d0wtNzV1c2FOeWpuVVNINzRmX1U5Y09wWHBVVm92WjAwWWJlelZla3VYMmVGNER3LW9pRjE4WHkzb0RCS0FSdGhkb2hLRnJqV0txdnpPeHB3?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "9123b4af3935",
-   "date": "2026-12-01T06:00Z",
-   "title": "Oil Prices Climb as Iran Intensifies Attacks on Tankers",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQnRFNDFLajNGS1pXU1V2dko5OURrZVozZDVveDI0V0R1cU9nZGJBVUhwTjg5NzQ3Z2hXdkJkRExnU3VPVTNXM244VkNCZF9CM3FxWHJYTWV5V3lEZ3dHdFRoSzZUSW0zNkhJRzQtWEJndDRRNzlITHI0dnFaZUttUm0xdGQzSmpfdVpTekpyZ3dIeFc2eVZrSjBJUlA4NHFfMnRoanJ3WUZ6cE9iVHdKSVRKbFlQd9IBtgFBVV95cUxNQnRFNDFLajNGS1pXU1V2dko5OURrZVozZDVveDI0V0R1cU9nZGJBVUhwTjg5NzQ3Z2hXdkJkRExnU3VPVTNXM244VkNCZF9CM3FxWHJYTWV5V3lEZ3dHdFRoSzZUSW0zNkhJRzQtWEJndDRRNzlITHI0dnFaZUttUm0xdGQzSmpfdVpTekpyZ3dIeFc2eVZrSjBJUlA4NHFfMnRoanJ3WUZ6cE9iVHdKSVRKbFlQdw?oc=5",
-   "category": "Exports",
-   "via": "Google News: Venezuela oil exports tanker",
-   "origin": "rss"
-  },
-  {
-   "id": "6b53e325efae",
-   "date": "2026-12-01T05:46Z",
-   "title": "Venezuela asumirá la presidencia de la Junta de Gobernadores de la OPEP desde enero",
-   "source": "Noticias Venevisión",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS2Q3dEZZcTd3Q0ZHZE83aEpqMXpmY1hoYTN6UFNvMGdQNTQ3b1BNRU55V3JJd2xfdk9GM1dFVXh2aFNyTzNXWTRRVnFiRzg2UWh0RmZVbmtJNU5WSjJrbzFwX0wwTjB2emVOVXJjLWFfWkZNZk1rY0ZkLVBDSWF2eU9aN2JHRFV4dklqeGxZMDBUNGZSb0ltZ2x1ck5rdzNsQThRbG0teXZrbzNlV2Fad05kYmNKYlNfS05qdjlQVzJpZW5fVEVPdGM4TXI?oc=5",
-   "category": "General",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "062b083c1d68",
-   "date": "2026-12-01T05:30Z",
-   "title": "Brazil and Venezuela will review their debt to promote agreements in energy and oil",
-   "source": "Demócrata",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORFNjZVAxYm1mTXpWR0lNMHZ5NG1vTjBGbDltN0VTTUc4bUV6eG91MW1GUkNDamswbDlIZ2tXcnQtMWQ2Z0xwY3dTblI0V0xhb0NtYUFCdjFuUzhyZlM2d0N0Z2lhRGNXUkFTSTBmb2YxLU9EQzd2Q1JfSGhRRW5SZ0lobmJGSkRya3A2YldOUGRZeVFpa0diZTBkLVdYbGI1RFZOYnA3TnBDTFhqQWxwbDByV05Cb3FrYm1oM2F4V0VXRGNw0gHKAUFVX3lxTE1oRno5VHBVUzh6T2YyRUp1N25VVXVqTW16WmVVaUN6ckNsZmFZbVlyNVFkTkdEb2dCekNKdkstdnY1OWJvRTJSakVBWVk1VWhfMzd4ei1nb3gxT3lDa2JpOVFnbVZkUy1Za3pLaUNMUXlEazRodmVFeGIwX0pCMjB0NHpXbTA0eFdCQkQ0U2VmOThjdDVmZFFFUkE1WlNkUHRrTnAwS2MzdWxSeHkwSkwyZWFzbVh4aW9CMnJmZ1owM0tpUUZ6dXI3MHc?oc=5",
-   "category": "Debt",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "579596cecb06",
-   "date": "2026-12-01T05:30Z",
-   "title": "Brasil y Venezuela revisarán su deuda para impulsar pactos en energía y petróleo",
-   "source": "Demócrata",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMzVyTGhfOS1yRVVVVDNCMlQ4OFFzVE9HaWI3dWNZWVBLUU5xdm5mb2VnX0ZWMFVUaU1yY1hycXQ1Q1FqRWF4WFFLQkQyRWp1U2xBNC05MWktdzBLODNMdE05MFZITkVaUkJYOFJxVVM5U0daU2x3YXNkaU5JYVRvb2RqbUFIUTl5MVROaXc5WVhtblkwRmFCRnJuN2F0YjFQZVJuQmc1UjhKWkJkcGhpUEpreEkzVnI3ZklKNzdtRVZnUdIBwgFBVV95cUxOMzVyTGhfOS1yRVVVVDNCMlQ4OFFzVE9HaWI3dWNZWVBLUU5xdm5mb2VnX0ZWMFVUaU1yY1hycXQ1Q1FqRWF4WFFLQkQyRWp1U2xBNC05MWktdzBLODNMdE05MFZITkVaUkJYOFJxVVM5U0daU2x3YXNkaU5JYVRvb2RqbUFIUTl5MVROaXc5WVhtblkwRmFCRnJuN2F0YjFQZVJuQmc1UjhKWkJkcGhpUEpreEkzVnI3ZklKNzdtRVZnUQ?oc=5",
-   "category": "Debt",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "8863cf9822a8",
-   "date": "2026-12-01T04:59Z",
-   "title": "NOPSEMA approves six new wells for Chevron’s Gorgon Stage 3",
-   "source": "Petroleum Australia",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb19heTdNdzliMkpXXzI0ZWotMGdyVDJLVFR2cnBYeDNrODVOd0pCVTFqdjdEUlhQYTEzQm8td1BoWHM5UU9fcWtNakQxbXpJSGtVNU9PQlFyUHR1RXBKMzhudzJCRDVwUjB0T0FoYTFUOU1BUG1GM00zTFFlTGxPZlRiTTc2SDBYdUJOQXBKLUc0LVNFWWdyS0JMbEh6QU9qU1c3Yg?oc=5",
-   "category": "General",
-   "via": "Google News: Chevron Venezuela",
-   "origin": "rss"
-  },
-  {
-   "id": "4cc3bdb6b174",
-   "date": "2026-12-01T04:30Z",
-   "title": "Oil Prices Fall as Middle East Producers Sustain Crude Exports |",
-   "source": "Business Post Nigeria",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQekJkbENVeFAwUk5QZE9qTWg1Y0JRVGxoRVVNakNfTGV6YkhvRXFsSEZKYXdDN2w0bWMxd3JCOTZaVy1VTnhCWWRwaWhjSjhrbHFYZHpmaHRRbFNfMDJySS1ZVVB5RVVIMldOZTMyeDM1alNKbVhMLTRiMEdkMS1YVTlnaGJnNENvSUlYTFljWUxITTk1cUF5V3B1NA?oc=5",
-   "category": "Exports",
-   "via": "Google News: Venezuela oil exports tanker",
-   "origin": "rss"
-  },
-  {
-   "id": "f468df96130d",
-   "date": "2026-12-01T02:59Z",
-   "title": "Chevron to Fund $7 Billion Venezuela Investment With Revenue From Existing Operations, CEO Says - What It Could Mean for Canada",
-   "source": "EnergyNow",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeXVJQmN6VW5qWVllQms3WDJLNmJzcW9pSFNJYWd6M2YtZnFPeERKUXg5S2NpSWFIU3QtbkhuVktMOEUxYndVY2FZRUhtdU5qaEFlbDV0VGY1eUo1UjNMblRkMXhuekpQOVR5cnQxQkFZS2J0SWNIRHdtdWJ1dVVibDBIVE5ubXU5cjVBS3pEdWs3NFB4aUlaX1h2M2pUcTY1Z1oySWtMbjJBVWZNcS02SVZ4R2JrV2xtVFA4NVlUUnE?oc=5",
-   "category": "Investment",
-   "via": "Google News: Venezuelan crude",
-   "origin": "rss"
-  },
-  {
-   "id": "5e62470a03a0",
-   "date": "2026-12-01T02:47Z",
-   "title": "Venezuela and Brazil Agree on 10-Point Cooperation Plan",
-   "source": "teleSUR English",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5qbWR4cnRVQTFtSlIxQnVzeFlmdVNTWGNhNXJUSkNPS0hUZ01OM1NTMzZCSG9PZThQbWw5UTFQZkNYRGNtY0tMRGcta3ludnhqbXZiSHhTeFFQRXF4d2IzNFRlQ0JQd05scmNnXzgtYnlYY2pMN3FtemtvQQ?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "5a4e54b9dc21",
-   "date": "2026-12-01T02:40Z",
-   "title": "Venezuela’s Oil Exports Unchanged Amid Stagnant Output, High Freight Rates, Data Shows",
-   "source": "EnergyNow",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUGpmdk5ISThNMzRVUTdqUDFqaWdxQzJndFp2c1RNTFJZR3lJam5oVEFrQmU3a185Nmo1Vk10R0hZOHRxa1BaTEhXWExZUExMMjh5S2JZNU1lYmRMeU9VYkZwRkc3X1FsSEtkLVhnRG5YR1pTSWpOTDlDUFg2azBpeXZBSjVGdi1lS2F6NldPbTZwNV9IMVppOUREaENqSV95cjZHQkFEcWZHRzM4cDg1T0Jmaw?oc=5",
-   "category": "Exports",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "3e6480e23abc",
-   "date": "2026-12-01T02:22Z",
-   "title": "Venezuela Says US Sanctions Largely Contributed to Its $237B Debt Burden",
-   "source": "Orinoco Tribune",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS3Z4X1RSRHBiUkt1R1ZRLWlqMjFJeHBvNVRLSmtEbEcxLTFsckdGcjhiWkxOUFBvNUFrUTcxc2dZZVJzXzVXdmU0N2lmVmRIUjFyYjJzQTd4M3M4LU1UYVREaE1iVmIwZW42QkxYT2xSRWw0bjFfeDVyNmlPU2hfU3o1RGpyWHp2ai1sTk9TRWd4aWY5NjQzSUR6aXR3bV9Y?oc=5",
-   "category": "Sanctions",
-   "via": "Google News: PDVSA",
-   "origin": "rss"
-  },
-  {
-   "id": "34e83a602a67",
-   "date": "2026-12-01T02:16Z",
-   "title": "Venezuela’s Post-Maduro Political Transition And U.S. Policy – Analysis",
-   "source": "Eurasia Review",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcDRjZ1JtQzZ4eUM5YjFXNlZDcTN2MUVIWnJleHFsU1NqRHRSWXU5RWUxbWVDdWdtQUlXUmM0dWxHVVo3NEl6Y0NGNm41QXlfbEN0VUpORDk0ajUzeWw1VFhTZ1ZmQWxnanhiclc5TkxaMVh5b3hnendpbTRrai1tM1RKWmtpQ3lRRVR0cnF5QjRBWVBKamVlZHUxNzdQUjlzRmpsUUVrblJJcU0?oc=5",
-   "category": "General",
-   "via": "Google News: OFAC Venezuela",
-   "origin": "rss"
-  },
-  {
-   "id": "3c49f4495038",
-   "date": "2026-12-01T01:42Z",
-   "title": "Brasil y Venezuela se comprometen a abordar la deuda pendiente y explorar oportunidades en el sector petrolero",
-   "source": "AlbertoNews",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbGZuVklNZTFPQ0NuOVNvVjRVa2U3LVVHNG5weHUzSnl4R0lHVlhuMnJtY0pnT25RRlg2OU5JdDlRR3dvSHVzQjgtdjlFZXhoOHpnSE1XQ2NabFV4TWFkdDAzLXplY0ZDMlVGblVrRWw2cXhRZWs1Z0VSbTFnazI1U2pKVWFuN29XSzV1bW4tZ2RuM01vVkRXMFozRUdwMWdWdXhUWDlneVZlRFNhSVk1YlBCSFlxMUdKZFl1dXYzUkphTHp2OGpCa3g0a3JsbzhXT3NFUXU0WGhPcEtJMzc1OHZ6d1pGdWlrWXlOd0dvbXFySExvTXc?oc=5",
-   "category": "Debt",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "66d92e169f1a",
-   "date": "2026-12-01T01:36Z",
-   "title": "Un nuevo derrame de petróleo se registró este lunes 30 de noviembre en la avenida 44 del municipio Cabimas, en la Costa Oriental del Lago de Maracaibo (COL), obstaculizando el libre tránsito vehicular y peatonal en las adyacencias del sector Ciudad Suc",
-   "source": "Instagram",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTT0V1TllSc0dyQ0FuZ1VkX0lKZFoxNFFld053UEJUMlBuMHVCeHlRLWhqc3lLRUxvSmNyTGlveU1nSHNRVUFOLW0yRVNFWFJ0a19mbS1R?oc=5",
-   "category": "General",
-   "via": "Google News ES: PDVSA petróleo",
-   "origin": "rss"
-  },
-  {
-   "id": "cae5549dec1f",
-   "date": "2026-12-01T01:18Z",
-   "title": "#EnVideo📹l Experto petrolero David Paravisini aseguró que, a través de la diplomacia y la negociación, Venezuela ha logrado reactivar su economía tomando la actividad petrolera como eje fundamental. Asimismo, indicó que gracias a la reforma de la Ley",
-   "source": "Instagram",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tdkFHMEkwS0ZVNHZKOEQ5VzF3OHlfMEg3ZXVGOUxMSjJyN0xzOVBCVlhSRGNlU3A0WklCZmFuc3ROZm5ZVURVeHJCRUF2VzN0ZjFNUWln?oc=5",
-   "category": "General",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "784b8cd2b44e",
-   "date": "2026-12-01T01:16Z",
-   "title": "Brasil y Venezuela: la deuda y el petróleo marcan el acercamiento",
-   "source": "Urgente24",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lTXFCV0kxNHBzQnJMelY1ckpGeWVhTzctV2g1VmcwSE5odnFNVVBVTHlrLW5lcVlmXzJybWtJc0ZzblBzQ1c2cmp6Qncwd0dXUG1OMkZQLWNJd2xPN0NScm90cVRmUEVxN3RQM9IBckFVX3lxTE9QUnBKVTMzZFRVU2pvdUczNGVKdk5CUlI3Z29DUEEtUWpycUJOYkVVZDdMWnQ2RFF1TnVVTjlnbWhnWDFlOFhXVnZJTnJQdUJrZmVBajFMQTI4ZFo4d0dhMndSc3NFejdSX3k1bk5DckVPUQ?oc=5",
-   "category": "Debt",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "e4eb2e510575",
-   "date": "2026-12-01T01:10Z",
-   "title": "Informe consignado ante la fiscalía de Nueva York vincula al nieto de Raúl Castro con Ramón Carretero",
-   "source": "Howl.Link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9GZGQwdFdfcWo4SUhScnh2OVNYMkpaWjJLdVpLSjMxNTNuc3pyQ2hJZzN4SUdPSVM0cGxj?oc=5",
-   "category": "General",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "b99e3d3035e6",
-   "date": "2026-12-01T00:36Z",
-   "title": "Gold Reserve bids $12.1 billion for Citgo, asks court to void Elliott sale",
-   "source": "MLQ.ai",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaV9KdE9DSEljRmNlVVZUZl84cFBYcndRNGFHcWsyZUxMV2hxbmpnNGpJSnEzWWZjR0pMVGNNaWMzVTdxTl9jNkZDWG9tYzQxZDJxSFV0a2pIeGFDeTVTYUQ3d3dEWVI4LXl2VlJJZ1B0dGlWcWNhdHNDT3JjNzUxTU5EcFJFN1RFNEY5MEtRMldHS3BrMHJ3?oc=5",
-   "category": "General",
-   "via": "Google News: OFAC Venezuela",
-   "origin": "rss"
-  },
-  {
-   "id": "dd6413dc09e5",
-   "date": "2026-12-01T00:16Z",
-   "title": "Menos regalías y nuevas licitaciones: así es el plan de Machado para atraer inversión petrolera a Venezuela",
-   "source": "Bloomberg Línea",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRkZPeEJiekNXTGtWR2wwck1HYlFTOXI5ZHFTelBuRGhuUlhPdF82WHlIckR6TUVZUXBPRzhtOWlybXlSS0N5RjZ0TEVKaWVUYXRIUXk4S0FseHowOEdCTFVCZ1pCdU1OQkI5VzlJYlFWZGVXT2VxQVpGalJUTFNBajkzNTFiRW45alRIVlI4LV9hMUJMUjlUMkdDYWFLUWcwY19YVTFULThwWGtsM1hWaHBxNW9NYmJDNUp3YV9JVV9pZ2NkTFVkeWQ5aEtHTXAyRGFDcERTNHlSdU85UGw3Ny03WUxUZ1JUSTdFaW1SN0xiZGdw0gGIAkFVX3lxTFBLZmdBbEN1NmVXN1BQUTlNTmlHTW5pRm9TWVVuOUV0a0lZdlQxTjBwcVVFbmhkcVVHbzJpQUxhd3g0NFE2OFR1NVlZNXk1ZUJXTjFQM0FkUjUzalBqc29mNU1PMVRWNFU0VlhSM3VNMkhIX01oTEVYOU5SaDFlaDdadmZQZy01aUhQUDMxWktVRnA1SDZfWlVrNUhqRmtEYjVZTXhzTlZNcEpHeVB6eEVqaGZMTVNqNlhTaUJFX25CUWJxekRHTEQxQU9qdnVCNV80RXlKYVc1VTZrU25yX29sYUJmZW1MYl9MQkR0WGEtTG1pMTZTandmS3d6SDlfUFQ4ak4wamhWVg?oc=5",
-   "category": "Investment",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "d3934391ebf7",
-   "date": "2026-11-30T23:57Z",
-   "title": "Italian steelmakers extend Christmas halt due to high energy costs, industry group says",
-   "source": "Mining.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZllFMWIwMXhtaWMzV25DVXZ6NFdfbWpITWhXTjhqRGRBdE5KVnFfWXgzQnpDYjFBSTFlczdSQVVoUEluUDkzRHYwQllkcmQ2dmE0Ul80NDQ1cld4WE1XdU53TkZJZDl5TU9taFQtbFR6QXZ3SmQzTTVmU0ZYbHdmOF9ELWFsYjB6Qm5fd09HQk5UWV9CWDVhM2VBSDVkLVJib01Ob1NZdUpCYWtlVTVTbjlpNjU?oc=5",
-   "category": "General",
-   "via": "Google News: OFAC Venezuela",
-   "origin": "rss"
-  },
-  {
-   "id": "d22a4fbcc36a",
-   "date": "2026-11-30T23:11Z",
-   "title": "Gold Reserve Files Motion to Set Aside CITGO Sale Order and Submits New $12.1 Billion Bid to Acquire CITGO",
-   "source": "The Globe and Mail",
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxORW9DUzNGWVUzcm1JTDFaSEhHNW9mcHdHamltbU56NE1DaGJuRlJFNjFNRmpzZGh3NXJCYkFscEVGX3JxempyQncwanNySE1BT3RMTDhLblF1WkVsTEVtUFV3Q1B3Wk1SQ212QV9xRFBxak13XzZfYTduQUJuZFp5TURTcnp6azhnNFlfbnhYOHV4SGhNWURVTl85YXVUOHFDblVyMUJ6Tlo2N3RONDdZemdfaWFBY1dlcXdfbE9kZjdlS0Q0NmFLaExjWVdCd3RaaGZFQ2NLcUxxaURMU1RPOGxyWEUyLXBXbmg0cXJPSy02aV9uYXY4QzdNYVNWQjFOR0VNUVFLbXZScmZPQmNzSGxkRUNqeHk0cUN2YlJn?oc=5",
-   "category": "General",
-   "via": "Google News: OFAC Venezuela",
-   "origin": "rss"
-  },
-  {
-   "id": "f3a477e731ce",
-   "date": "2026-11-30T23:02Z",
-   "title": "On Venezuela, the New Yorker got the facts right, but missed the regime",
-   "source": "Washington Examiner",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZ2Y1ajJvdVA1dGhRLUxJOTFfVHV3Zi1Ld1hvbHR2UWVabFpoN0pBV3lrRXJmMjQxd2g3X3Q2LVFYdUVxanRNelhsWXM3UVpBdjNwX3piTUtUbko1RkJERHIzaFBYbEJWMUF6MnhlV1JublVibDNZMndVZlBsY1NDMVdtT2JFQ09WQWhHbDBGSzNja2N2eGl3Ql82TklVVExkLTlQRmtQaURCSDd2NUE2YXFNQ0UtU2tTS1ltUUxGRkswc0dBeFhmcEo1U1lTRmY2dElCTHgtNW04SWoyYjc3cUs3dGNnSG9ob3JRcGM0ZW90QkFUQ3BEQ2RR?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "314d65ad45d3",
-   "date": "2026-11-30T22:57Z",
-   "title": "Brazil, Venezuela Agree to Talk Trade, Debt as Relations Improve",
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNm5UMmh4bmQ3d09sdzM2QzJPMEctOUlfMGI5TUhvRUhzU2M0SVpETzBUVEhnUkMxOWNNMm9zUXRLNjBCeXlLRUJtOEdVWW9HQlZzdzdsdU1kR1NLZHhxdXNDZElZV242Vi16TV9kVkdTSVM4NEZPQi1SX2tuZmlLU1VIRldvZ05nMkFjVG51UkRCTmNNV0hNUzV5TzlJYUR3aWFCYURtRGNNVDVudlBWWWNaOA?oc=5",
-   "category": "Debt",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "faae409ed995",
-   "date": "2026-11-30T22:47Z",
-   "title": "Argentina’s state energy company to build $24 billion LNG project",
-   "source": "Mining.com",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPN1VkdzdyX18xbUxPZFRDbF90VklVUS0tckdoZGQyRjNGUHRlMVJPcUtYZTIwRjJIN1ZIYURFYnZUUnUtS0E0THJZOVZzdlpEQzk0LXNQM3BuYnJtTHFlaVo3YW4zQXVzdnF4YWJQRXFqNkpaelZEZ19TWkhaR0RnZnRfcVJYZkhQQ2FkckhGczk?oc=5",
-   "category": "Gas",
-   "via": "Google News: OFAC Venezuela",
-   "origin": "rss"
-  },
-  {
-   "id": "bd0e33a42904",
-   "date": "2026-11-30T22:34Z",
-   "title": "Proyección energética: Venezuela presidirá la Junta de Gobernadores de la OPEP desde el 1 de enero",
-   "source": "2001 Online",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaFlPNHdkNmM1dF9LWlpsMG5VZXhVNEpTR2xFSE9CRmJiRXBJNXFmMEs3TTc2V2FwS2swY05IVGwwVWNib0d4MEZRcW8wQ0ZFQldmcXhsWVFacjNQT0I2RHplaVU3TkNUUXZCV3dEVkRqOWpGMGJtLTBmQlB3c3dnYWx1OG14STBiMF9zX1FfdnN1d1FfZ3laM0FZOVFfaFdJNHpSLXRQSExJS1JqRkdmazV4Ym11aXpYRzkzZUFzb2c1c0Z5d2U5WXYxVWE2bHhVYXg4ODZuMzZDZnJj?oc=5",
-   "category": "General",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "65ee6f121d79",
-   "date": "2026-11-30T22:33Z",
-   "title": "Is Operation Southern Spear a Modern Form of Gunboat Diplomacy?",
-   "source": "International Relations Review",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTTBuczlXSy1KZVF1WW1TRDd2cTRVb0dmaV9uXzgzejNXVjZ5cl9mZWxidjdhR3pQSmFlS3dJcldqMmlaTG9MVnd3V1JTVE5GN1JpNEZZU1ZtcWZybkYwV2xSZ2x6cFJsZ2pTa2RYX3llcDR0SEdld0pOZHctVUVJemJDU0Jzc05IYjB3eGpOeVRteTAxWGRyNlp2elBxYWdfWXZLVjgtQ1B5NkU?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "f1a94fd589e5",
-   "date": "2026-11-30T22:01Z",
-   "title": "Chevron posts strong Q3 2026 earnings; remains a Buy but edges closer to Hold as returns moderate.",
-   "source": "Pluang",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOFRvOThDU2pGRTJmTmVtS21BQl9lRXJvTlZFdFk1ak1oTGpIRXlQbzdpVlNMeGlsampDc3otUzdWUGFYRWpMMDFKbzNlVGdaZ190dU9xem1rYUNyT3dmOXduRVAxRUU2OWY2NVZFbENGUXpMNFJPZWhUcUlsb2dYZA?oc=5",
-   "category": "General",
-   "via": "Google News: Chevron Venezuela",
-   "origin": "rss"
-  },
-  {
-   "id": "d6020179817e",
-   "date": "2026-11-30T22:00Z",
-   "title": "Exxon’s Windfall Oil Profits Reward Its CEO’s Contrarian Bets",
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFh6dUxDRVQ4NVNublAzWGE3a2U1WlBuYzM3ZjFLRGJfa3JVV3FfeHc1cjAzZVQ1WHRReEJjZGRsby1TcTM5WDhBdmY1X1hoajM0SC1tRUZ4ZzlRRmlZY0taVjlIY1VRWmNIUHBwaWVRZXMzNWNnbXdBR2dna2ZCekJwYU0wdTVlczhCUUJ3amJVaUgtRlZBUnd5cm9odDVzSDhxRkp3Q1NXUDFhZWFvRVB3?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "1cecff92e6f0",
-   "date": "2026-11-30T22:00Z",
-   "title": "Venezuela asumirá la presidencia de la Junta de Gobernadores de la OPEP a partir del 1 de enero",
-   "source": "Comunicación Continua",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZVlpT2ozUW1jMlJRdy1rMXlWZFg4NVVlN0szMUN2YWhBRkgtVklfaWc0OVlnSHBPUXR0WGxRaVd6ZG1vU1VURERhbVNqNVdoeDUyRUl1OGlzMXQ0c1hzczUydWc4enE1MFBtZVp5eGNsVlFyVUhaSzE3QjBxYk5nTFZMV0xPamhfanItdllJQ0x1MTdZRDhFNFpZZmpNcG5kSmZTZUNXc3JmU2x6dEh5QXlGam5uZ1E5aGZkSm05RHh3RlJ1LWlidw?oc=5",
-   "category": "General",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "03c1f70282e5",
-   "date": "2026-11-30T21:51Z",
-   "title": "Brasil y Venezuela se comprometen a abordar deuda pendiente y a explorar oportunidades petroleras",
-   "source": "Yahoo Finanzas",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMHhvVFp5dFdMU1BxR1RPZnYzNjBIMURiaGVoS2JFSWozOXYtNERpVUd3TEE3NXV4Y01mT1pXQVA3a3hJb1VLNkxLQW1ZWUtQdDJmaUxhR0xOWVpmOG13Q0kzeXBZTm10SEhZcFRIUWlXWWN1aDA5c3hkN2p4RDdlenprdElGZHY2Tk9YUGw1LWNBWkxEMFZiaE9YcHE1Ti16?oc=5",
-   "category": "Debt",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "69a8d5cbe191",
-   "date": "2026-11-30T21:46Z",
-   "title": "Brazil, Venezuela pledge to address outstanding debt, explore oil opportunities",
-   "source": "marketscreener.com",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaFB2WWVmNi1pYWNvT0FLNERIN192Qm51c0N0bFRWa2lMdWNTaktQcTF6VW9XNUtlS2lmRmVVeENWUlRmakoyLW5vbHM4ZGg2aHVLWWtMWlA2VHNEN0V6NkJZLVpXWEI1LTZabm1DemVtNkVyVWxRbUVsVElCU3k3X3lVNFVYU3lPT01HOWpJM2k0cWxiYWlEU1ctRkRZT0JwVk0xcWhhcHlEOThENEZzY2dDWVRyVjZybFhIRUtSU2l6X1J1UHd2SUdn?oc=5",
-   "category": "Debt",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "a44a8ea66ca2",
-   "date": "2026-11-30T21:37Z",
-   "title": "María Corina Machado propone reforma petrolera en Venezuela para atraer inversiones por US$300.000 millones",
-   "source": "Portafolio.co",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOckVXTjhPaERKT19uTzFkb21PMVZwM1ZQSHdvbWhKS1ZEU3gyaFdJV3pVcVBOSE94NzBRVE84TWYwS3dSdWgxYUdqNW9Md0hjaTJvNi1vVHRwQXJrcjdXOFd5UjRjMVZwTmNpU2lOc0tCSWluRlc3T1ZHczQ5cnZMM2JPdWdlNmdMU1pGQUlOUU9uXzdGMjVvdTZlSWJDTEVTRzhneUo5Y3h4ZldGTGlpRlN5OFhYNWlSSXdCR1E1NUZ3YlE5T0g3TXVXcFRJSFJWMnRMNVFYZEtyMHRkejI3dktZQjlVa0dYdEHSAe8BQVVfeXFMT3lPVl8zU1o1OU9LdkZraUNqZ2FCSlVqcEQtMGJNTnFwSERLWDJnNlhqRS1aakdiVjREZWpfem5rd1Y2T0t4Q1ctak1zU2I3cHB2UUp0ay11RjFpYkJZaFpPNmZTYThxOHNmMk9QeTVfRy1DQzFYWWtGODJMcEtELXprS0FaWkdibU9KNVo0djRiVG5TQzA4a3g0WE5pM2dSYU1iVWItUG5kRlljYmFxd3A4eEJta25GeU9SXzhDLXE1aVBCQjU0V3UwckV5TW1rWHBkazBaM1ZYRGUtSURzLUF1VnR4SThvME41ZkdDVVE?oc=5",
-   "category": "Investment",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "1a5691007e8b",
-   "date": "2026-11-30T20:54Z",
-   "title": "Venezuela looks to oil investment and IMF support for economic recovery",
-   "source": "Oil & Gas 360",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQmtpXzdLTllJS1duenltX3FiZ2NDZ0VJNUJ5LUJOdm5lMzRVNEk1RzFRM1VySTA4cXE0S2ZDMVhrY21oZGZVdkxoNmhNZUJDYWZ3MjcySm5IUzBWOE9nbm1pWkdOZGFnT1BFb3pUeVBCWGlfY3ZIR0ZTaFg5blpfMVdXaFJST0dkYlpNbnNCWHpBa0JLQUV3YTF3S1lla2VSYkJB?oc=5",
-   "category": "Investment",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "64240e8e13e3",
-   "date": "2026-11-30T20:18Z",
-   "title": "Exxon, ConocoPhillips Seek Safeguards to Return to Venezuela",
-   "source": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUENGYzhvUXJWUGRWaW5NMFBTM2NqTkhuOVk0M044TDM4U2VUbHJYSHFJYUQ2aDZYWXFrRzRPQV9tSURRZjJGSFlaeFE0U3FSbmJIc3ZockRMczdKUkJsZGVPcEhCZ1hvNzhTdUJXQTc0bVlqVjJ1cFhfZEVtTkszZS16RWdZbWxLZUc1X1d5RzlPVEo1?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuelan crude",
-   "origin": "rss"
-  },
-  {
-   "id": "11f31be24f6d",
-   "date": "2026-11-30T20:05Z",
-   "title": "Machado Proposes Venezuela Oil Law to Spur Investment Boom",
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQME5XUlZydk5NdTRXbm5YcjlVMHpjS2NrX3NjeElCX1c5SGJEa0NDTlo3ZkhJcU9FeVFycjh2WmVqdy15bXRLLTlSY2dCbzhMX1NzSklOa3JqT1Bzb3kySWJua3p5WS1BZVVyanZiUURIM2FnTVdzYTVYeGdRNXZLNWFqZy0wbW16UkJ5ZVZpTFlxWW1jQVBJZnRONklTSEpwMFhsbXBUVW9BeDJyc1JGSFNZdUNNUQ?oc=5",
-   "category": "Investment",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "cb83d56709ee",
-   "date": "2026-11-30T20:02Z",
-   "title": "Oil and gas in the capitals: Investment and projects continue moving forward",
-   "source": "World Oil",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQblIwcFBvRm1YWWJlTUpYay1UemI4QUpvcVF3QjJLU3ZUQXo2Yjc4Ni1jdEJuY3Z2MEZSN3BZdTJBVkdnelNaUG5JVVN0TXhpcGpnbHpvWE9saGxDcS1NMllKTFoxT2hDNnFtSU5VYzJNMEZZUmQ4Yjc1TG5pUzdxS0h2OW5wZXZVdUJ0RUM4dHR1bzNkeFNPUzVKSlBxQ2lXZ1kwVjFTdzdSenlZcDlmdnR3V3QzS0ZGVU9ISEhfX0ZaLUpzSEMzaUtZYV8?oc=5",
-   "category": "Investment",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "bdfcf3e55f50",
-   "date": "2026-11-30T19:24Z",
-   "title": "Chevron Is Keeping Its Cash, And I Like It (NYSE:CVX)",
-   "source": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUllSRGFtamd0ZDhHcV94ZnlIams4bUNxNVI3VGJXd3NiZVhLT1hoZ3VTZTIxcUlKWW1fTkJWeVp6VklLNGZKRmk0RFVnSEJHaUxtcUY3NmhVNXNJM0Q3WkJ0cTRqQzJKeHpETkRpSXZkZDl4R2R5WnNGd0Mwc3pjbHRKNUZ5aDFHOFhjbk5EQkdoT0JlRGw5eHAyNld2bWEyNjgwbzFYaTNEVTBvWlE?oc=5",
-   "category": "General",
-   "via": "Google News: Chevron Venezuela",
-   "origin": "rss"
-  },
-  {
-   "id": "cb9ff03584f5",
-   "date": "2026-11-30T19:24Z",
-   "title": "Venezuela se afianzó como el segundo suplidor de petróleo de EE.UU. al cierre del tercer trimestre de 2026",
-   "source": "PETROGUIA",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOR2MydDdfTnlVTFg0bEJBTV92TjdJZjdkOWExYlVMcTBmdnJwZG96Q1ZQVEZvWU1mR1ZQRW1QOENsZldPTEtpLTM4TUtqUXNGaXVjUng0Q3dkM3poX01QWGpUcXNRSXpMaFJ6ZV9EUGx4dG9tbFlWV1AyWG1vOW96d1RXa3c4N2tFdmdUdlZTRWlwQS1TcGVyUEM4R0lIcmhuWF9mNE5BNHYzQW14WGp6Zi1PSU1WaTE2YloyVEI5ZUtOeFNUVEZKOUJ0MTVMS0NzT0V1NEJXWlA?oc=5",
-   "category": "General",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "450a397b83df",
-   "date": "2026-11-30T19:21Z",
-   "title": "Cámara petrolera en Monagas prevé crecimiento para el 2027",
-   "source": "Noticias de Aquí",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVWpqZUd0bzNxc09WTDllV2ppYjQ1Vm45UHEzdFd4NGRXWUFnZjdkV1JEOVBjQUJ5eC1Fb0YxejhnR0tacHhlRkoxdnZYWjdhcFRncTZGczBSWFo5eUdBZlRGUm8yX1p5TGg4SWRIVnFINDFJdV93bnNjbTkwcVdyZjlUZ0JUaTAxQ2VDMEZvT0kyMGNmRXJnVFZ4c0Q?oc=5",
-   "category": "General",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "01f8f99b9bb2",
-   "date": "2026-11-30T19:14Z",
-   "title": "Derrame de petróleo bloquea el tránsito en la avenida 44 de Cabimas",
-   "source": "La Verdad - La Verdad",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSGEtRVRhdGVMU3cweWdfeU5FLXBScU43SnROc0Zfdml6VEtvM3ROMGdqd09YdDZ0alFXWlhiYXJ3NXNQaUNZR3gzbGFIR2dVMnV2OTlpYUNKQUtkdzBKVUZWb285TVYzNmxhM0FqUG1Db2V2NjY0NTZDY0JTOXdqVGZ1OUFDWWdWaTVNaDc4Q3oxZHc?oc=5",
-   "category": "General",
-   "via": "Google News ES: PDVSA petróleo",
-   "origin": "rss"
-  },
-  {
-   "id": "0ee3f6326981",
-   "date": "2026-11-30T19:06Z",
-   "title": "Venezuela asumirá la presidencia de la Junta de Gobernadores de la OPEP en 2027",
-   "source": "La Radio del Sur",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdHgxOE0zbmxndlRYNTZYQy1hVk1ZTy1JNUsxekJERFh4UHluUm1GOXNfb3VETjVZMHZ2bkl0VU01SzZ0NTVMRXVaaHE1NzJFX3phNkZxUC1iTXpSRWJXNUhVa01hZG9WWWtEci1qVU1fcjh6ZUk0QVBQZllKSVFJaW5Za294bGxZQzVhS2tyM294U1NvLTdzcWRGaU1OZ1NUelQ3cW1DN1dMNGgwbXVuZl9OTQ?oc=5",
-   "category": "General",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "9449ab454d1e",
-   "date": "2026-11-30T19:02Z",
-   "title": "Venezuela asumirá Junta de Gobernadores de la Organización de Países Exportadores de Petróleo",
-   "source": "Correo del Orinoco",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRHpNc2l2bFhtNU43andtR19HXzVvWHZlN1hDY3F2SzdRdk40c1hlTnd4RWJJTlhSN1hEWGJRbHRUaU1RSWxreFdDYlVHQ0ZOU3Azd0RQSlBvTFdXQ1hNX2hBQlZuUUF3RjN2aFkwTjFiQTdPbUthSWtPa0dhNFgyZ3k5N0NLVWE2QnZJVXhlUWNyamFlYlNlNnlybTZZWFNIb2FsSjl1V3NGMVl3TGF2eGt3Sm9Mb0pORU1oV2gtbEFaeXJDeThYanp3?oc=5",
-   "category": "Exports",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "b525cb2dd5bf",
-   "date": "2026-11-30T18:55Z",
-   "title": "Trump reverses course on Cuban oil blockade, allows Russian tanker to pass",
-   "source": "DD News",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcWVBZ1ZkRkpYUFhYVHUwUGtvdGRFWkx2dUVMYUVNemRFbVFLYVUySjEwTVpCSVQ1VzdZTjBrRGlyN0VQSW9xV1BjMWdrSWlaTXhFY3pkT2NQTk02V0Q1b296MzNiamhRaTByUlNGNXBEZHM2ejQzczFBTWhHUmpic0FHTDJSamktZmpOTm0yWkRPOEhPQ1UxQmdqR3VpZkpu?oc=5",
-   "category": "Exports",
-   "via": "Google News: Venezuela oil exports tanker",
-   "origin": "rss"
-  },
-  {
-   "id": "83a730080b2c",
-   "date": "2026-11-30T18:39Z",
-   "title": "Venezuela asumirá la presidencia de la Junta de Gobernadores de la OPEP el 1 de enero de 2027",
-   "source": "El Cooperante",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTktGOFhKNHRUSFZEdGZxekFpbGVleUpEcXN3WERUNmY5WkpldFI5cGpFYU5yVHhsUGJMOWtKQkNRUVg5QjVqUC1EcVl3cUxhVTJmMWpFZGR3QlhjcDRzMGJtSXoxTEdrR2VLMzVZbzlTTmtPRmxTaWJtNFdCLTE2amRvMU11N1poUVVxSTk0RDlCTDJELWZBVzk2ZGNPWEpwREJNMzl0ZVU0dDdPT0MydGVHc2s3STdkMFpB?oc=5",
-   "category": "General",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "1661fb58fa46",
-   "date": "2026-11-30T18:38Z",
-   "title": "Curazao será sede de una cumbre para analizar infraestructura, financiamiento y exportación de petróleo de Venezuela",
-   "source": "EL UNIVERSAL",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZnBQSWMyYzVxVjZYYnFGNEhJRVJMekdDOTUycmlfWkstLWtHVXZwM0RCd1Y5UVlreTdNSDJCbDRpb3BCMUhPWGR1TVl1SEh4RFpvTjlSWVBjak5WSTdlMFJqdmtNZXNSMUtld2JMRlpmYUdXV191Y3hUVnJObURsYm5BTmRTX3NMMHkxSmpJUWFwVlhDb04tcnN3Sjk3a2N3MHZOUW15SE5mS1R1Z0tWYjMxU3BvQXpKRzZTcngtS21ZSmJrT3BWTXlLNmVzNEd3VFpkMUZSbGl6bmxq?oc=5",
-   "category": "Exports",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "2d0252645b6e",
-   "date": "2026-11-30T18:32Z",
-   "title": "Venezuela presidirá la Junta de Gobernadores de la OPEP a partir de enero de 2027",
-   "source": "Banca y Negocios",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQmY4eFZQQlhjLVlaUWxnczlqMkpwTjliM0RGOUZCdzVPVHFPVTkxT2R5MVNmZURzdG1PRHl2a25vM1dhdGJESHdzX2d2dm9VNHJQTUJrMk5PUUtRdHZuLTdiWHJramhxWWd5UnhuMkZHUTZXeWh5d3FwUnJGRnFPS05SQ2htRDV5b09jQ0hVOXpIbGtCaU1xQ1NId01kNENwSWdSMmZCZ0V5dEg2SWJGS2lobw?oc=5",
-   "category": "General",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "d4dd1a7946b2",
-   "date": "2026-11-30T18:21Z",
-   "title": "Quakes rock Venezuela, killing at least 32 and injuring hundreds",
-   "source": "DD News",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOVJPaEpZZk1LX3p2MlRkb1Frc290RnFiTm1WbDYzNGU5azZqNUJkTEFDdlBSOXdZSFcwSEx3dnNwNThiZm9WcllSZ3ZsSWhEWXFwbXk1TmpVbW02T0ZPUXpTLS0wSHdrZHRobmEzbXZ3ejAweno5VWpZNWEtUV9Ic0JzSXBUX2t6Y01XSUxIdWp5QlE?oc=5",
-   "category": "General",
-   "via": "Google News: Chevron Venezuela",
-   "origin": "rss"
-  },
-  {
-   "id": "a9b6e1950f9d",
-   "date": "2026-11-30T18:17Z",
-   "title": "Canciller de Venezuela visita Brasil para abordar comercio, seguridad y energía",
-   "source": "Banca y Negocios",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdzladWY3aHhMeWVYQWNNREZPV2lSeFBCYWhNOEJiUkNfYkx2aW9sS3k5ZGtVN1IwbkdrN2ZrQXVoeFpwQklQejJQR0tEUXV3OE5VMzRnYzZES0RveDU4aE9WT1VPQVlnOTI3cjNUYXN6YWN1aWNZS3NKRGRNNm1xeFZmRmdCOFBlVWRuZXJiY0ZjY0loRHNQMWZvSjIyV0FYMlJKbVZPaUVIMWpCcHpn?oc=5",
-   "category": "General",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "ca4e320092d9",
-   "date": "2026-11-30T18:00Z",
-   "title": "Alejandro Betancourt: Washington’s Oil Man in Caracas",
-   "source": "Venezuelanalysis",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWkt4cXRNbVJYNFBVbzY1VVJ0N0d0QlVaVnNxODZZY0x6Q2x1THhXMzVtQzhYR3JtZy0xdHczcmxWalJzZnNPb0tJbXBFc2MxYjNQYWl3TllZenpDMTZTNExnNWljcktsOFdSemtabWxjRGUyS3ZEUllnODVDNVhtbjZmR0lRNTdvNmR3VGE0Z1Vvb2s?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "9f506b2c0810",
-   "date": "2026-11-30T17:59Z",
-   "title": "OPEC faces fracture as Iraq considers exit over oil production limits",
-   "source": "thecradle.co",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc2RYUEJvREJDRkEtSHE5YXFMakE0NThOX3FjTjFGRFBLN0prUmpSQ0tLU2pMUU1kbEZoQ25Lb3lCSnl2TFZKbDFERmtBYjRydnVQelRtNC1DTjI1OTBBVnU5dUI1WGRGSVByVkZTQmxXR1ZmYU5XWXJzWXFOSzZ5S1VadnhwUlMyeENlRF96YkQ0SGdZdkkwNHhxcVlPSUla?oc=5",
-   "category": "Production",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "e40c71071431",
-   "date": "2026-11-30T17:53Z",
-   "title": "Venezuela opposition targets $200 billion energy rebuild, eyes IMF-backed reserves boost",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNUlRaEpmalQwR19BSUhlVlJXRzFSN1I2dERNNkRzQ1BKaGF4bGpkT09GMG9wRmJ5d2IyWlFKQVdTMld5UkFyOXdqVWxZRFNBaHFpTjFIRXF5WngtbnRVQ0doMElPZ3BIUThaWkVEdkt0VThORWdWQW9oYUpIRDJzS0xQa25fLU5kM1Exb29rRlNqaFl2eURITzZEWWhXU0J0RDlGRmptQ3BnRlF6M2ZHREZMcmszdw?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "ab6ab5c002aa",
-   "date": "2026-11-30T17:52Z",
-   "title": "Venezuela opposition targets $258 billion energy rebuild, eyes IMF-backed reserves boost",
-   "source": "The Straits Times",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV3dhQlRPdEw3TDhCNUpfeDBvWkhZaEQyTUhSZy1jLUNLME4zX2lMQVVuM1hZWVNqUDFmWGRPZ2I0YXNYZE9tS251UXVXbGhiOGJnZEhObERFbWFkajNDWENkQXlDaU1ycWVVZ0haSm5sUnNCNzg4UjR3cHRPUEl5SkJxRm42V0lIWnBwOURqSDhkYWxuTENkYThFT21PeWNldTRRR205a2FOOFJ5WmZhNnEtZXoyaFNMR0RxSlpn?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "12564a6ae9a2",
-   "date": "2026-11-30T17:51Z",
-   "title": "Curazao será sede de una cumbre sobre cómo llevar más petróleo venezolano a los mercados",
-   "source": "El Cooperante",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNExseEFkMHlUUnFzVFhoRzl6V0lJc18tbzFDSWFUM3J3Q0hCVC1jZHVsSDBvcjUtdXFuZ3AyVGZ2UVFIdUZrWnNBSFhnOWxXRUwxQVc3aHlycHg1UzlpWUF3LWJlaFZjVy1mLWwzVlVKY0N4bXRIdmFEYm5WbHV5NGJkSlE2YmVjamdoaWNmYUhKRzVuSEZoYW4xbWNqUTMyRDJVRlBNbTcxd3VTWWZqcFRZUHQ?oc=5",
-   "category": "General",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "16a7d91897f4",
-   "date": "2026-11-30T17:49Z",
-   "title": "Venezuela Oil Officials Set to Make Rare Appearance at Houston Area Energy Conference",
-   "source": "EnergyNow",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWJ2NzgwUzJlVlBfemRaUTRRcEtwWXlXdmVrVktCVWpRQngzQVg0VG4xUmQxM0d0Uk9tcnpNQTF1c2U4QTBFaS1ZaTE3anFmRUFLM01PTVNGRVBKQlNTcWlsS3JMNU9abFpVa3FOOU1jaUZOa1UwZWQ4QXFPeUNGbE9WSHV2d1dReWdtdWFOVF85M19BQWh3ZWwycUVTa3BLa2lUMVNPcTRSX2pDRnRQcXdrT3lDZw?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "522e1f120122",
-   "date": "2026-11-30T17:47Z",
-   "title": "Afganistán, Kazajistán y Venezuela: Petróleo, terrorismo y poder bajo tutela estratégica",
-   "source": "Diario Las Américas",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQX01lbjZtd05LQk5FSU4zX2FUTndNRjlCRFBDd2ZyUVo3WFp2d1VBRXlaTkM2RkozRnloX0ZnbE9sWjJLWm9tOGw4VXQ4Vy1BUGZqRXpnN0RZOXlRdXhYS2JmVEN4RHFVLVcwZWZZUTg5TTA3dTFvaGJRcmdaRTJDV2xFcUlFNS16OUhweXRkclo1a3dqREVHaXNSQko4aXlOU0pLczNQVTV5YURFbERXSjhmcmROV1U0cVMxaVJwOEZEZzdFdGhGbVZwMNIB0AFBVV95cUxNUjdQSVYxT01VNEVUelgzOXQxZHM5aXNQbnd5VXJWT2R3cnNlVHdQbjBPT0FIT0dpTldiUU1QWDRvbC1ESFM1bklRa3Mwb1M2MkQxbW1qZGdrX3lZMXdZUEdNVTVobUlOMGVjM01wdXNMQUFYNVdxSmdwRTBJdTJCZzdzNC1DbjFXMDBVYmRGbUtEUWJxQ0RSSlZsZWFCNlRuRU9KdzdkNUdIRUxwVDd3QzgzVmhOYURSam1SRzZRX2ZfYUJtVC1idGlhZmRJNmVO?oc=5",
-   "category": "General",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "37487d79d486",
-   "date": "2026-11-30T17:19Z",
-   "title": "COMMENTARY: Trump’s Venezuelan Oil Flex Move Sends a Message to Canada: Build & Diverisfy Now! - Stewart Muir",
-   "source": "EnergyNow",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSTIxTmJNM29oRTZGb00wU3gza01ENEhaTkpidzI4akRtdWktQl9LNVlld3NTQWMzUndVOEsyeWlLRl9rZlM1cmhtRTZCQWlsTlRER254Q1pKUHJPdkQ1dnlVamFkMHdhMEs4RThBS1g0bkZBbkhQWkJac0RYaEpOLS14R0toTUFqRWFFV052M3ExZ1c4ZmVUc0R5eWxSdkVmaFdoUWZPdHFZQjNCdWNqQU51LWxxcmVsdE5GUmdaR0U5THJDc0JyM3NFOVB6ZjVqcjd6VE1mSnJWYjdlOXl0VjR3?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuelan crude",
-   "origin": "rss"
-  },
-  {
-   "id": "4b6c501ca399",
-   "date": "2026-11-30T17:15Z",
-   "title": "Machado plantea nuevas reglas energéticas para atraer capital a Venezuela",
-   "source": "Howl.Link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAwUXhheG5DeXl6RjJWNldqNlFMdVBUTzI0aG9xMjlwa1ljaS1sVEJ3dDRxaHprSzJnUUln?oc=5",
-   "category": "General",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "25fa1a9ce80f",
-   "date": "2026-11-30T17:05Z",
-   "title": "Crude Oil Moves Higher; US Dallas Fed Manufacturing Activity Declines In November",
-   "source": "Benzinga",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRzJSS2k1R0dwZ3V1anpEVDlBaG1XMG9mdVh0WVZIbVZ2MXhEWDV4aDY3NElrTmsxc1BySVR2aWpOd0VtLW1tYkt0X19VZ2NKWFRBWndnZjd0RDQ0NU1FeTFpajc0TnJqQ2Jma2oxSFZ4UEJLVXFnUm5tTTZKYkx2d1RoQk1mVU9aMmtrOWVvbFJtSE1EVko4UlFCY2lxR29Bb0JfRUlMNmVlNGdUd2dNdGtYY2pSQXVtbTFWTHAxcVVfZDk2RzU0cmZOS3otZU1GZlN5TG5hQ1cwNVU?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "e3156dd837f1",
-   "date": "2026-11-30T16:54Z",
-   "title": "Globe Investimentos Hires Ballard Partners to Lobby on Venezuela Policy",
-   "source": "Legis1",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YWU9wWVlwXzJRTHQ3enVEaExYdHNRTnFLVlR2dzRjcFVTZEdHVkFnNFBsYVkyNkRiUDJqZFVzdFVSLTE5NVpraVo5dk5JTk50NmNCelpULU9lTHAtb0pNU1RpLWpQa1dqTWs5UW5IUE5MeW8tUjlZVA?oc=5",
-   "category": "Investment",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "674acbe0b497",
-   "date": "2026-11-30T16:42Z",
-   "title": "Bloomberg | María Corina Machado planea una nueva ley petrolera para desatar un auge de inversiones en Venezuela",
-   "source": "AlbertoNews",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY0hnTDhQSkZNRGdDM05ycVpLQUMtX2RDcWJjeFB6T0VlY1VEUV84aTdCQ245WGRpZ0o2U21nNHcwbTFLQThKRGRDUzBuU0prQlFqUWRNMTBFZ2FwOGozYjFmZXBSM2d3d1p3ZV85ek5QWFRjY2w1aDlvdkp2MkRKVlYyTlZkU0pBcTdhaTRGUFVRci1LQTRKWWp4ckIzbW1tUWpCMndmaC13UVVPNzA3VDhObmpFbFE0Nm0xc1dmXy1sQ3ZoZDJNY05GZWd3WXQ1M3REMHE0aVdpeUFs?oc=5",
-   "category": "Investment",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "1b403e323574",
-   "date": "2026-11-30T16:21Z",
-   "title": "US Pressures Iraq and Venezuela to Leave OPEC",
-   "source": "Orinoco Tribune",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2aUE2Yy0teFRHNEdKT1lSOHR6WHR2N05mN2FxUFp6SzFnS2ZON2dnaGZqR2Y5U2ZJaWY4eDJuVHRRdWJGbWFvNHV0djZHTkJvNlUyUWR4RGNKMWEweG41Y1F3X2tORnVoOTdIV3AzS3EyZGZJT2w1YUtOaDZXZw?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "0a9a7c02a133",
-   "date": "2026-11-30T16:08Z",
-   "title": "Chevron (CVX) Stock Trades At A Discount As Its 123% Run Continues",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc1V1UmRiYi1NNHUyVVVNb2p3OHJoTHZBRU1QaURtbjFJc1lDV2MxTVVzNGhEZy1jUlo3VUlqRU9id2EydDhTZnl3SWZMbHZKNUV6a3NtNzdxa2Y4WUVwUHJVYTBHMG9zLWdvMjZ2M09FUUVrQ1lPQ05kX2oyVmNVUWJZZk9JbG1xUE5WZi1VbUlRNWpObUZnTnRJMmZzZ1E?oc=5",
-   "category": "Pricing",
-   "via": "Google News: Chevron Venezuela",
-   "origin": "rss"
-  },
-  {
-   "id": "80aebbfc42af",
-   "date": "2026-11-30T15:56Z",
-   "title": "Venezuela notes - November 2026",
-   "source": "Latin America Risk Report",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFUHZiUzdkME5KWFFkdF95eEpOcTlnTjBNdXdFS0Zic0pLS0VucWtDSDE0Nkc4dzF1dEZtTTdYNURJdTc5VHQ2cTNGU0MxM1k5b056ZGJpa2hBOExuM1ptR0Z6N05QaHM?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "3bd449314da7",
-   "date": "2026-11-30T15:42Z",
-   "title": "Plan petrolero de Delcy Rodríguez exige inversión récord de Pdvsa y da mayor protagonismo al sector privado",
-   "source": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcXlUZTAxeV9tdFJQT1Z4dTd2QlFTcUZ6QTVmNFBsaU5hVktiVjJXbWpGWWZNYmNEenhjazd4QmV0dGN6eDRJMnhPbzdfTUR1cVlrOHIzdUpZa21qM1A5Zk15N2d6SEtWc0lvdnB3NDBQc2diZDdna0tBVmV1ajdPa2hmNVdnQWR1eEhheGw3UlJ0N3hWWGZUMkpyTUZCUDFsdGFwSWYxT3BHcVpFaVcwSUNkY3Y4aXVuWmNiN2t5V21kNUJTd2Q5VHZPUnZiYTdHNXg5cGFzNUtZSTdUSkVFTFBBcFFvRllY0gGDAkFVX3lxTE5PS3dpUV8xN1F4YkZCZXlpZHM3WGlGQU1VcEh5WjAtVS1tdDlGYlVHOTgySjg1bjFGd2R1XzN2Tmh6V1dab0F4TUVoWXhrRjFoMlhZMWZKUDA4RGd2bng1aWR6MFd6VHJ3bnZLbFUySm9Fa3ROalpaR296QjRkX0RxWkFlNHVMaTFwelREeU1CdDlmZEZ4YnZPS1VMMHFKMUhGS1I5Yl93N2dJUEk5N2o2R3dQYmJiWmJUMlZmMkJCbWlqZHI2UnhFdEt6aldUWjVRQXk3SzBNalU3dkh5X0VWMFh3RVpGcGJtaUl1LVJjOGI5eUNBazJaREJOXzMxcDBYNnM?oc=5",
-   "category": "Investment",
-   "via": "Google News ES: PDVSA petróleo",
-   "origin": "rss"
-  },
-  {
-   "id": "e62698f93f29",
-   "date": "2026-11-30T15:40Z",
-   "title": "Venezuela’s Machado Plans New Oil Law to Unleash Investment Boom",
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOFRIR1VMOHVHZGxUMzc5ajVyM0NqQnVBZmJRdVFweWdDbzFrT1NsbW9fSkEyX25DNkxsRTgwTThCYTMtZWIxNG94ZlBlTXlRTW1ndzRRR0pSaE9leUxiSkNyYnkwNllNNVQ0ZkV5ZFBBOVhHbWY4aGZGLVFpNXI0ZDM3TkJYTEQ4VTM2LWFXSVpoSXRvSnozYi1OQlRpd1VMOURIemp4MGFnLVhfV2VtMVFhRkVIVk5GczlmUGF1emUxOG9aWXdjWkIyb1FRMUhBdGZKaQ?oc=5",
-   "category": "Investment",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "9037c5b023a9",
-   "date": "2026-11-30T15:36Z",
-   "title": "EL CANGREJO APARECE EN INFORME SOBRE CORRUPCIÓN DEL CHAVISMO: los vínculos petroleros entre Cuba y Venezuela",
-   "source": "América TeVé",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYXZDVko0SVhSbUJTMkZzN2xWMkZ1Yy1MeVlLRk93bXlMcjRaZWh6aXpOc0hhaUJBZlNlbTlHVVlCd1VYQmVqYWlqeVBUdUtmRUhCOFBYTy1sWHRHd21ENHlBbVdIaDNaNVQwTGVZUXFLbEoyaWFuczEtNkc3U2lPdmVkZ2NyM3J1djd6Z0JBNmg1S2dBWl9zdVZDNUNxQWNMTzdqRWpJUU9PX2tINEY4RzVzUVA1eEVYRnFfR1licHhXbFduUVR5U3hVY3BmUDTSAdQBQVVfeXFMUGNwTmppZXBCemRqY1lsdmVKZlo3eEl3ZWtPcWx4dFdWLWVsbkp1OThVcTdLQ1dobVR2YXFMVVRKUUp2bzhGeTgwLV90cUMyM0x6OEJPbmdmWmxrWlpqenZzLTVQS1VVQ0ZrRk44QWVkUk9XT0RnOEZBUjByN1k3SDBvOTJXcFdQNmlRaENjTXZKd3FfZFRsMC1XM1I5QjBHSFhaYzNrSTZwNUFyZGJjNVhJRGcwX3Vkb08xWDJZTHJ1Zi1qa2xLZHZFY3AzUU95c1NCUUQ?oc=5",
-   "category": "General",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
-   "id": "cfa935686d5c",
-   "date": "2026-11-30T15:35Z",
-   "title": "OPEC’s grip on global oil is under threat",
-   "source": "Troy Media",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qS3FCWWVXaFRiY25jU0Vhb3hrOUVYcjhSZGtpdV9BMkZHdm1lMllIVXlUSUV4eGltSEtiRnJ5dzFhbjNCSGsxYzlUOUN1eFN1WmoxSEcxRlNKZEhBT1BWbE84N0R5VGJTaHFZUWhUYm9JMHIyS2p2bVI1Mzk?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "2e7da08e882b",
-   "date": "2026-11-30T15:30Z",
-   "title": "Neocolonialism in Caracas",
-   "source": "The Week",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Sa3N6ODZVS2JXUGRhN2IzZWQ0TGMyalVPUWdrQl9TWTlsdUZZSWZFWjdzb2Q4M0pKa0N2V0Jia0lSWnlmRVhRbkxHNEhHaWNiRElfWDNCR3NaQjg2Z05UY3N5SDIzNnh0WVdZZ3Z2aDJhbnFZ?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "2fd2f644a5c1",
-   "date": "2026-11-30T15:29Z",
-   "title": "India cuts windfall tax on diesel and jet fuel exports",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeGYzOVZVLWdWa3FPc3VZVlJyOFQwNmlIVVVfM3NsWFRUTGNsSjBjcDdfclpjNDBHZDV0cWFLel9oWTUwbTNtLWl2QURRRFlLMjh4clJVdVRDSF9MV05jU2ZLOTdOTWlUcEVZallMeS1OOVNqOFJ4Wi1RWWZyUEIwZm5BYmdPa0hEa1B6OS1MWmp5RXNxbGZkbUs5dHJiYXNRMURPZ2cxVG4?oc=5",
-   "category": "Exports",
-   "via": "Google News: Venezuela oil exports tanker",
-   "origin": "rss"
-  },
-  {
-   "id": "f45c4ccb12c2",
-   "date": "2026-11-30T15:06Z",
-   "title": "Oil, Corruption, and Power: The Intricate Web Tying \"The Crab\" to Maduro's Circle",
-   "source": "CubaHeadlines",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYM25lSEZLOWlWUGxWWE5Fd0pxa09JZ3VKT3M4XzNtWTJPNGc4Z19IdERjZy15bHVsV3pFTE9DNjNsN2Q2N3pnME9qUnRhcVFtTGRJeDMzc0Y?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuela oil exports tanker",
-   "origin": "rss"
-  },
-  {
-   "id": "6c8b89e9b08b",
-   "date": "2026-11-30T15:04Z",
-   "title": "ConocoPhillips Says Venezuela’s Bid to Woo Oil Firms Falls Short",
-   "source": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORGxJeHNYV1ZBc1c1TlM3akxpZDZ1NXBfZFktSzg0VE9rUHpYX29abUp6Nlo1SFpKblhiQW5ReHFrVElvMmJkc1g4eHNWeHhGX3UwM1pibkl6QmZoX3RyTHRsbnhZOS1kdm42ZHY1Yl9meXp2UlFHV3k3S0kyOE1OWHM2V1JFVkpqeW51MmZYWGdDenhrck44d3pB?oc=5",
-   "category": "General",
-   "via": "Google News: Venezuela oil",
-   "origin": "rss"
-  },
-  {
-   "id": "5c35cb59f678",
-   "date": "2026-11-30T14:44Z",
-   "title": "Venezuela asume Presidencia de Junta de Gobernadores OPEP desde enero",
-   "source": "Radio Miraflores",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdlBVYjJocF9mMExsZ0c4dHR1aHg0akdIVUZCTXluVGo4UWR2X2lUdjd3dnhjenNPYjdxQThGa1JpcHgzb3lTNDd3ano0R3doTU9qVFVtd2VtQ1BLV0N6RjhLQUxUQzJMaFBlYkYxVnhranlPSktWanQ5NEIyM2FvLVRjOENrem8?oc=5",
-   "category": "General",
-   "via": "Google News ES: PDVSA petróleo",
-   "origin": "rss"
-  },
-  {
-   "id": "8cfd0402048c",
-   "date": "2026-11-30T14:12Z",
-   "title": "El Cangrejo bajo la lupa de EE.UU.: petróleo venezolano, millones y negocios entorno Maduro",
-   "source": "Cubita NOW",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ3dubEV2emNPLTJFZnlYbkhqLXBxMmdzTXBOcnpJOGdhZ3lnMHc1QUlFbzNSVTI5WWltV2NfX3oxeGpaXzdNdm93T2hVSU10YXFVSHlwSWRhcnI1QmNUcm80WHgzLWtFOG9NdU1xUnI3V2xPRVNDb2VFS2JrWm5sQXNrMWFqSHFseXhDdEkxRlFtZDFCSGRMU19GczhCWk52ZGlEeWdIaDVtUkJnMnR3SDg4ejRYN0FW0gG4AUFVX3lxTE5Dd25sRXZ6Y08tMkVmeVhuSGotcHEyZ3NNcE5yekk4Z2FneWcwdzVBSUVvM1JVMjlZaW1XY19fejF4alpfN012b3dPaFVJTXRhcVVIeXBJZGFycjVCY1RybzRYeDMta0U4b011TXFScjdXbE9FU0NvZUVLYmtabmxBc2sxYWpIcWx5eEN0STFGUW1kMUJIZExTX0ZzOEJaTnZkaUR5Z0hoNW1SQmcydHdIODh6NFg3QVY?oc=5",
-   "category": "General",
-   "via": "Google News ES: petróleo venezolano",
-   "origin": "rss"
-  },
-  {
    "id": "c-n38",
    "date": "2026-11-25T18:00Z",
    "title": "PDVSA and Siemens Energy sign a start-up agreement to rebuild the power systems of Venezuela's oil fields and its thermal power fleet; no MW, budget or timeline disclosed",
@@ -8073,7 +8073,7 @@
    "origin": "curated"
   }
  ],
- "updated": "2026-12-08T09:54:00Z",
+ "updated": "2026-12-08T21:42:41Z",
  "feeds": [
   "Google News: Venezuela oil",
   "Google News: PDVSA",
@@ -8118,31 +8118,31 @@
    "featured": true
   },
   {
-   "date": "2026-12-06T13:03Z",
-   "title": "Venezuela’s Oil Exports Surpassed 1 Million Bpd for the First in 6 months, Shipping Data Shows",
-   "source": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa0hoOUNPLV9BSU5MdjZYMnk3bTNMbjhKQXBjNjRjenh3b0F4eWU4a1RBaWtBM1BUUzdVX2FBLXNlRkRsTVJxejg5VjJGMFpmVEdVQkE4czF5ckpSOU1qYWJqZk14UmxoWlhzNXJXU0xTa2htZjFzcFhlNC10M0lHU21DWk9tTjdlYW5LUEpnT0pWSjhobUdpQWVtdHllblExclctR2hNQllzbUpTX3dCQWs3Tm1kZnZfRXA1V1hSR0g?oc=5",
-   "category": "Exports",
-   "angle": "Cargo flow: the barrels API16 tracks and verifies",
-   "key_figure": "1 Million Bpd"
+   "date": "2026-12-08T16:44Z",
+   "title": "NABEP tops $1 billion in U.S. supplier contracts for Venezuela oil work, mostly in Texas",
+   "source": "World Oil",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOHJscm1hRWZBR3F4NjhCdFlMUXpjVnlpRFgyVEF4ZllpRFFnVTB0cTFnWUVuamprcUUtXzMwak1mdHZtRXNGTlhKcHVnLW5CQ2NCY09temZuVDgtdTRPZ3NBWFR4aVo5RTJkd3NKMktLQ01QeDhmdXBRck9PcGRkNW5UUDNTeG1fMGFSbTZYdzFpdjV2UGtpaTNjVmwxREhFYUNEY2E3QklyaXFseGlmOXl6YUQ2TzZFcUwwUEhTR2tZNGpG?oc=5",
+   "category": "Investment",
+   "angle": "Future barrels in the pipeline",
+   "key_figure": "$1 b"
   },
   {
-   "date": "2026-12-07T11:00Z",
-   "title": "Weekly Recap: 2027 capital spending and record Venezuelan oil exports",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbUpYXzJHd0ZZTjEzckxqVnJYbnBabllfQXdFb3NEX3Vka3NlSlFuYVFoT3VfZEllaVFZbWtKY1VjaVNEOTlVQTNjOVNpeEtHanVwRXNtZEV3SHQ3a2Jid1pLZXBwU1BfQlZPMEpFM0d6SEF1UzI3d1FNbDNZR3FUeFhvMkVvWVZuWlBnaGdUWkM5QzVUek9jdkRpMmt1bEVobzh2RjZuODZHZUM2dHdGYzdHU3JrUU43VW04cjFJX0RscDNDR0Q1dGdR?oc=5",
-   "category": "Exports",
-   "angle": "Cargo flow: the barrels API16 tracks and verifies",
+   "date": "2026-12-08T15:01Z",
+   "title": "SLB awarded contracts to support Chevron joint ventures’ drilling program in Venezuela",
+   "source": "BNamericas",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR0R6dkxnR0ljZkh6YjBzU3VpdGthQ0gwLXpqWVdvc1NIQ3BzRXNrMWloVkN0RHB4Ti12TFBRbzZSdndHcFBEekMyaURGUVQzN0ZWMEhXUTEwZ1dXdW43WEFzSGU4dmZTWXVuSzNSdDZZYWZ3ZTAyZXpiRDNMdnUzUGdGc2czc2JON09HWjZkcTNtdUpWQWRJN21Dc1FUR2dYd3pGbTFvNnVMeGNmR2lTTHk4MUdXWEtyYU5YeA?oc=5",
+   "category": "Production",
+   "angle": "More supply: more barrels heading to market",
    "key_figure": null
   },
   {
-   "date": "2026-12-07T21:23Z",
-   "title": "Continental’s Venezuelan oil project targets $6.4 billion investment",
-   "source": "Oil & Gas 360",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYktfbFByWjVUMGFJa200bnl6ZjJVUnF5WjhSdS1Jc3JXckNxZEpVakFtdm1MNWJNbEJWN1h0WTRUZFYtLV84ejhsVmcwQkdId1pGX3JJbFNUOC1NWHlvTnFCRFZSam9KVG5uYkc1ZWE5ZlphbWl2T1hMV1RnQnRNSXFycUF3MWdWdFJ4X1lkZFlucTBwUVRwZDVPMHc?oc=5",
-   "category": "Investment",
-   "angle": "Future barrels in the pipeline",
-   "key_figure": "$6.4 b"
+   "date": "2026-12-08T10:49Z",
+   "title": "China expects 1.3 million barrels of Venezuelan oil — OilPrice",
+   "source": "UA.NEWS",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX0xLV0RtajVkbTR1cklKRjRnckVDUExkVW0xcFNzVjYyLXg5Wlo0Z05BU2hyRlVyVU9KYUlaYmFqNDZ6QnMwV2hlVFJtTFNOOHJrZHN2VHd0ZTJYZndHX3pXNUxDZFllSkpKT0c3aVpaUmw5NVBoYnNvbnlTM2dVNlIyRHFLSkZLamplRVozSE1JWkMwZFBDWQ?oc=5",
+   "category": "Pricing",
+   "angle": "Moves the value of every Venezuelan barrel",
+   "key_figure": "1.3 million barrels"
   }
  ]
 }
