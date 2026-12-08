@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:34:38Z",
+ "updated": "2026-12-08T04:50:34Z",
  "method": "Voyages from Venezuelan crude terminals to U.S. refining ports by large tankers (Global Fishing Watch port visits + API16 AIS). Volumes are estimates (+-20%) from draught or typical loads, checked each month against EIA and U.S. customs.",
  "attribution": "Port visits: Powered by Global Fishing Watch.",
  "months": [
@@ -221,12 +221,12 @@
   },
   {
    "month": "2026-12",
-   "high_n": 1,
-   "high_kbbl": 428,
+   "high_n": 2,
+   "high_kbbl": 1078,
    "possible_n": 0,
    "possible_kbbl": 0,
-   "high_kbd": 14,
-   "with_possible_kbd": 14,
+   "high_kbd": 35,
+   "with_possible_kbd": 35,
    "eia_monthly_kbd": null,
    "eia_weekly_kbd": null,
    "customs_kbd": null,
@@ -239,6 +239,32 @@
   }
  ],
  "voyages": [
+  {
+   "vessel_id": "8c054e225-5157-f913-4cca-4bf7bae7e24c",
+   "from_ll": [
+    10.2044,
+    -64.826
+   ],
+   "to_ll": [
+    30.1076,
+    -88.5253
+   ],
+   "name": "LEO SUN",
+   "mmsi": "636016127",
+   "imo": "9457608",
+   "length_m": 233.7205333333333,
+   "gt": 59180,
+   "from_port": "JOSE VENEZUELA",
+   "terminal": "Jose / Puerto La Cruz",
+   "left": "2026-11-28T02:54:37.000Z",
+   "to_port": "PASCAGOULA",
+   "arrived": "2026-12-04T17:34:29.000Z",
+   "confidence": "high",
+   "est_kbbl": 650,
+   "est_low": 520,
+   "est_high": 780,
+   "method": "typical full load for the ship size"
+  },
   {
    "vessel_id": "5191c6a85-5584-17d2-f2b9-ea31049fd248",
    "from_ll": [
@@ -330,7 +356,7 @@
    "name": "ADVANTAGE ATOM",
    "mmsi": "538006198",
    "imo": "9472622",
-   "length_m": 232.36035466666664,
+   "length_m": 268.53593333333333,
    "gt": 61336,
    "from_port": "ARUBA",
    "terminal": "Caribbean hub",
@@ -850,7 +876,7 @@
    "name": "ADVANTAGE ATOM",
    "mmsi": "538006198",
    "imo": "9472622",
-   "length_m": 232.36035466666664,
+   "length_m": 268.53593333333333,
    "gt": 61336,
    "from_port": "JOSE",
    "terminal": "Jose / Puerto La Cruz",
@@ -1474,7 +1500,7 @@
    "name": "LUZON SPIRIT",
    "mmsi": "311000467",
    "imo": "9572276",
-   "length_m": 242.55144666666675,
+   "length_m": 244.4422199999999,
    "gt": 60193,
    "from_port": "JOSE VENEZUELA",
    "terminal": "Jose / Puerto La Cruz",
