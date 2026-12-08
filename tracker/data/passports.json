@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:26:44Z",
+ "updated": "2026-12-08T01:52:56Z",
  "method": "Built only from public AIS. Each stage is evidence, not proof: free AIS misses ships near Venezuela, and draught is entered by the crew. Official checks (customs, EIA) are added in the Cargo Ledger.",
  "passports": [
   {
@@ -478,7 +478,7 @@
      "first": "2026-12-04T09:39:53Z"
     }
    ],
-   "last_seen": "2026-12-07T11:26:44Z",
+   "last_seen": "2026-12-08T01:52:56Z",
    "last_zone": "Houston / Galveston / Texas City",
    "stages": [
     {
@@ -1300,7 +1300,7 @@
    "est_cargo": null,
    "partial_load": false,
    "specs": null,
-   "destination_now": "GY GEO",
+   "destination_now": "TT PTP",
    "destinations": [
     {
      "dest": "TT PTP",
@@ -1325,9 +1325,13 @@
     {
      "dest": "GY GEO",
      "first": "2026-11-21T16:50:06Z"
+    },
+    {
+     "dest": "TT PTP",
+     "first": "2026-12-08T01:52:56Z"
     }
    ],
-   "last_seen": "2026-12-05T19:14:02Z",
+   "last_seen": "2026-12-08T01:52:56Z",
    "last_zone": "Trinidad & Tobago",
    "stages": [
     {
@@ -1354,6 +1358,70 @@
      "done": false,
      "time": null,
      "detail": "not seen yet"
+    },
+    {
+     "stage": "Discharged",
+     "done": false,
+     "time": null,
+     "detail": "no draught drop seen yet"
+    }
+   ]
+  },
+  {
+   "id": "AIS-538012456-2026-10-30",
+   "mmsi": 538012456,
+   "imo": 9403475,
+   "name": "ANGERONA",
+   "length_m": 240,
+   "status": "arrived",
+   "stages_done": 1,
+   "stages_total": 5,
+   "est_cargo_kbbl": null,
+   "est_cargo": null,
+   "partial_load": false,
+   "specs": null,
+   "destination_now": "FREEPORT",
+   "destinations": [
+    {
+     "dest": "USCRP",
+     "first": "2026-10-31T18:45:30Z"
+    },
+    {
+     "dest": "USBPT",
+     "first": "2026-11-06T11:58:09Z"
+    },
+    {
+     "dest": "FREEPORT",
+     "first": "2026-11-12T16:03:53Z"
+    }
+   ],
+   "last_seen": "2026-12-08T01:52:56Z",
+   "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
+   "stages": [
+    {
+     "stage": "Venezuelan origin",
+     "done": false,
+     "partial": true,
+     "time": "2026-10-30T12:56:46Z",
+     "detail": "named in the news: Pictured at a Corpus Christi dock on Oct 27, 2026, when the first cargo of the US-Venezuela (NABEP) deal arrived (2 tankers, 1M bbl). Not confirmed by official sources."
+    },
+    {
+     "stage": "Departed loaded",
+     "done": false,
+     "time": null,
+     "detail": "draught 12.1 m vs ~12.5 m laden mark"
+    },
+    {
+     "stage": "Crossed a Caribbean gate",
+     "done": false,
+     "time": null,
+     "detail": "not seen yet"
+    },
+    {
+     "stage": "Arrived at the U.S. Gulf",
+     "done": true,
+     "time": "2026-10-30T12:56:46Z",
+     "detail": "Corpus Christi"
     },
     {
      "stage": "Discharged",
@@ -1606,70 +1674,6 @@
      "done": false,
      "time": null,
      "detail": "not seen yet"
-    },
-    {
-     "stage": "Discharged",
-     "done": false,
-     "time": null,
-     "detail": "no draught drop seen yet"
-    }
-   ]
-  },
-  {
-   "id": "AIS-538012456-2026-10-30",
-   "mmsi": 538012456,
-   "imo": 9403475,
-   "name": "ANGERONA",
-   "length_m": 240,
-   "status": "arrived",
-   "stages_done": 1,
-   "stages_total": 5,
-   "est_cargo_kbbl": null,
-   "est_cargo": null,
-   "partial_load": false,
-   "specs": null,
-   "destination_now": "FREEPORT",
-   "destinations": [
-    {
-     "dest": "USCRP",
-     "first": "2026-10-31T18:45:30Z"
-    },
-    {
-     "dest": "USBPT",
-     "first": "2026-11-06T11:58:09Z"
-    },
-    {
-     "dest": "FREEPORT",
-     "first": "2026-11-12T16:03:53Z"
-    }
-   ],
-   "last_seen": "2026-11-13T02:51:26Z",
-   "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
-   "stages": [
-    {
-     "stage": "Venezuelan origin",
-     "done": false,
-     "partial": true,
-     "time": "2026-10-30T12:56:46Z",
-     "detail": "named in the news: Pictured at a Corpus Christi dock on Oct 27, 2026, when the first cargo of the US-Venezuela (NABEP) deal arrived (2 tankers, 1M bbl). Not confirmed by official sources."
-    },
-    {
-     "stage": "Departed loaded",
-     "done": false,
-     "time": null,
-     "detail": "draught 12.1 m vs ~12.5 m laden mark"
-    },
-    {
-     "stage": "Crossed a Caribbean gate",
-     "done": false,
-     "time": null,
-     "detail": "not seen yet"
-    },
-    {
-     "stage": "Arrived at the U.S. Gulf",
-     "done": true,
-     "time": "2026-10-30T12:56:46Z",
-     "detail": "Corpus Christi"
     },
     {
      "stage": "Discharged",
