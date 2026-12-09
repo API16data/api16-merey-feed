@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:09:22Z",
+ "updated": "2026-12-09T00:17:49Z",
  "source": "U.S. Census Bureau, international trade API: imports by port, HS 2709 (crude petroleum), country Venezuela (3070). Vessel value and shipping weight; barrels estimated at 152.5 kg/bbl (Merey 16).",
  "monthly": [
   {
@@ -141,6 +141,13 @@
    "est_bbl": 17939405,
    "ports": 9,
    "usd_per_bbl": 82.31
+  },
+  {
+   "month": "2026-10",
+   "value_usd": 1385544690,
+   "est_bbl": 15449792,
+   "ports": 11,
+   "usd_per_bbl": 89.68
   }
  ],
  "rows": [
@@ -1382,6 +1389,105 @@
    "port": "2001",
    "port_name": "Morgan City, La",
    "value_usd": 46080934,
+   "weight_kg": 0,
+   "est_bbl": null,
+   "usd_per_bbl": null
+  },
+  {
+   "month": "2026-10",
+   "port": "2002",
+   "port_name": "New Orleans, La",
+   "value_usd": 390642240,
+   "weight_kg": 669184329,
+   "est_bbl": 4388094,
+   "usd_per_bbl": 89.02
+  },
+  {
+   "month": "2026-10",
+   "port": "2101",
+   "port_name": "Port Arthur, Tx",
+   "value_usd": 215376465,
+   "weight_kg": 386618243,
+   "est_bbl": 2535202,
+   "usd_per_bbl": 84.95
+  },
+  {
+   "month": "2026-10",
+   "port": "5312",
+   "port_name": "Corpus Christi, Tx",
+   "value_usd": 157311606,
+   "weight_kg": 328795033,
+   "est_bbl": 2156033,
+   "usd_per_bbl": 72.96
+  },
+  {
+   "month": "2026-10",
+   "port": "2017",
+   "port_name": "Lake Charles, La",
+   "value_usd": 106095687,
+   "weight_kg": 233638118,
+   "est_bbl": 1532053,
+   "usd_per_bbl": 69.25
+  },
+  {
+   "month": "2026-10",
+   "port": "1903",
+   "port_name": "Pascagoula, Ms",
+   "value_usd": 88060532,
+   "weight_kg": 211173364,
+   "est_bbl": 1384743,
+   "usd_per_bbl": 63.59
+  },
+  {
+   "month": "2026-10",
+   "port": "5311",
+   "port_name": "Freeport, Tx",
+   "value_usd": 95562635,
+   "weight_kg": 174453495,
+   "est_bbl": 1143957,
+   "usd_per_bbl": 83.54
+  },
+  {
+   "month": "2026-10",
+   "port": "2104",
+   "port_name": "Beaumont, Tx",
+   "value_usd": 72344719,
+   "weight_kg": 130510285,
+   "est_bbl": 855805,
+   "usd_per_bbl": 84.53
+  },
+  {
+   "month": "2026-10",
+   "port": "1103",
+   "port_name": "Wilmington, De",
+   "value_usd": 68474851,
+   "weight_kg": 113932716,
+   "est_bbl": 747100,
+   "usd_per_bbl": 91.65
+  },
+  {
+   "month": "2026-10",
+   "port": "5301",
+   "port_name": "Houston, Tx",
+   "value_usd": 46381239,
+   "weight_kg": 75450941,
+   "est_bbl": 494760,
+   "usd_per_bbl": 93.74
+  },
+  {
+   "month": "2026-10",
+   "port": "1101",
+   "port_name": "Philadelphia, Pa",
+   "value_usd": 19805496,
+   "weight_kg": 32336815,
+   "est_bbl": 212045,
+   "usd_per_bbl": 93.4
+  },
+  {
+   "month": "2026-10",
+   "port": "2001",
+   "port_name": "Morgan City, La",
+   "value_usd": 125489220,
    "weight_kg": 0,
    "est_bbl": null,
    "usd_per_bbl": null
