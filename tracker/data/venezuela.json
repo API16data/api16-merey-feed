@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:05:46Z",
+ "updated": "2026-12-10T02:55:33Z",
  "note": "Probable links from public AIS, not confirmed cargoes.",
  "tankers": [
   {
@@ -9,12 +9,26 @@
    "length_m": 240,
    "why": "reported in the news, not confirmed",
    "last_zone": "Port Arthur / Beaumont / Sabine",
-   "last_seen": "2026-12-09T00:05:46Z",
+   "last_seen": "2026-12-10T02:55:33Z",
    "destination": "USPOA",
    "arrived_us_gulf": false,
    "us_gulf_port": null,
    "us_gulf_first_seen": null,
    "est_cargo_kbbl": 700
+  },
+  {
+   "mmsi": 229482000,
+   "imo": 9525182,
+   "name": "KENSINGTON LG",
+   "length_m": 99,
+   "why": "seen in Venezuelan / ABC waters",
+   "last_zone": "Trinidad & Tobago",
+   "last_seen": "2026-12-10T02:55:33Z",
+   "destination": "GDSTG",
+   "arrived_us_gulf": false,
+   "us_gulf_port": null,
+   "us_gulf_first_seen": null,
+   "est_cargo_kbbl": 300
   },
   {
    "mmsi": 352001337,
@@ -99,20 +113,6 @@
    "us_gulf_port": null,
    "us_gulf_first_seen": null,
    "est_cargo_kbbl": 700
-  },
-  {
-   "mmsi": 229482000,
-   "imo": 9525182,
-   "name": "KENSINGTON LG",
-   "length_m": 99,
-   "why": "seen in Venezuelan / ABC waters",
-   "last_zone": "Venezuelan waters (other)",
-   "last_seen": "2026-11-30T01:54:25Z",
-   "destination": "GDSTG",
-   "arrived_us_gulf": false,
-   "us_gulf_port": null,
-   "us_gulf_first_seen": null,
-   "est_cargo_kbbl": 300
   },
   {
    "mmsi": 636025667,
