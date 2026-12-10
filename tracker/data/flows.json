@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:33:54Z",
+ "updated": "2026-12-10T06:04:16Z",
  "method": "Voyages from Venezuelan crude terminals to U.S. refining ports by large tankers (Global Fishing Watch port visits + API16 AIS). Volumes are estimates (+-20%) from draught or typical loads, checked each month against EIA and U.S. customs.",
  "attribution": "Port visits: Powered by Global Fishing Watch.",
  "months": [
@@ -221,24 +221,76 @@
   },
   {
    "month": "2026-12",
-   "high_n": 2,
-   "high_kbbl": 1078,
+   "high_n": 4,
+   "high_kbbl": 1897,
    "possible_n": 0,
    "possible_kbbl": 0,
-   "high_kbd": 35,
-   "with_possible_kbd": 35,
+   "high_kbd": 61,
+   "with_possible_kbd": 61,
    "eia_monthly_kbd": null,
-   "eia_weekly_kbd": null,
+   "eia_weekly_kbd": 387,
    "customs_kbd": null,
-   "official_kbd": null,
-   "coverage": null,
-   "coverage_with_possible": null,
+   "official_kbd": 387,
+   "coverage": 0.16,
+   "coverage_with_possible": 0.16,
    "complete": false,
    "usd_per_bbl": null,
    "high_value_usd": null
   }
  ],
  "voyages": [
+  {
+   "vessel_id": "021ad5bd4-4c04-5433-be48-f45f34f0011b",
+   "from_ll": [
+    10.2044,
+    -64.826
+   ],
+   "to_ll": [
+    27.7697,
+    -96.854
+   ],
+   "name": "ADVANTAGE PORTOCERVO",
+   "mmsi": "538010650",
+   "imo": "9794850",
+   "length_m": 225.32198000000005,
+   "gt": 40059.566666666666,
+   "from_port": "JOSE VENEZUELA",
+   "terminal": "Jose / Puerto La Cruz",
+   "left": "2026-11-30T17:08:22.000Z",
+   "to_port": "CORPUS CHRISTI",
+   "arrived": "2026-12-06T20:47:02.000Z",
+   "confidence": "high",
+   "est_kbbl": 450,
+   "est_low": 360,
+   "est_high": 540,
+   "method": "typical full load for the ship size"
+  },
+  {
+   "vessel_id": "fc556a380-023d-92d7-c1dc-0a8fc75def2e",
+   "from_ll": [
+    10.7568,
+    -71.5701
+   ],
+   "to_ll": [
+    29.4602,
+    -89.6243
+   ],
+   "name": "CARIBBEAN VOYAGER",
+   "mmsi": "311000864",
+   "imo": "9857860",
+   "length_m": 238.5973066666665,
+   "gt": 51989.34496743213,
+   "from_port": "PUERTO MIRANDA",
+   "terminal": "Lake Maracaibo",
+   "left": "2026-11-30T11:36:10.000Z",
+   "to_port": "STEUTSPASS",
+   "arrived": "2026-12-06T08:53:18.000Z",
+   "confidence": "high",
+   "est_kbbl": 369,
+   "est_low": 295,
+   "est_high": 443,
+   "method": "typical Lake Maracaibo load (~9.4 m)"
+  },
   {
    "vessel_id": "8c054e225-5157-f913-4cca-4bf7bae7e24c",
    "from_ll": [
@@ -252,7 +304,7 @@
    "name": "LEO SUN",
    "mmsi": "636016127",
    "imo": "9457608",
-   "length_m": 241.63117333333344,
+   "length_m": 233.7205333333333,
    "gt": 59180,
    "from_port": "JOSE VENEZUELA",
    "terminal": "Jose / Puerto La Cruz",
@@ -1292,7 +1344,7 @@
    "name": "PRUDENT WARRIOR",
    "mmsi": "241485000",
    "imo": "9753545",
-   "length_m": 230.54636,
+   "length_m": 274,
    "gt": 81287,
    "from_port": "VE JOT",
    "terminal": "Jose / Puerto La Cruz",
