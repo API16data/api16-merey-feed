@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:59:11Z",
+ "updated": "2026-12-11T09:09:06Z",
  "vessels": [
   {
    "mmsi": 538012456,
@@ -8,12 +8,12 @@
    "source": "Directorio Petrolero (Instagram), White House (X)",
    "added": "2026-10-28",
    "reported_venezuela": true,
-   "seen_this_run": true,
+   "seen_this_run": false,
    "last_seen": "2026-12-10T17:59:11Z",
    "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
-   "lat": 29.3346,
-   "lon": -93.6812,
-   "status": "under way",
+   "lat": null,
+   "lon": null,
+   "status": null,
    "draught_m": 12,
    "destination": "USPOA",
    "visits": [

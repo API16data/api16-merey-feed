@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:59:11Z",
+ "updated": "2026-12-11T09:09:06Z",
  "method": "Built only from public AIS. Each stage is evidence, not proof: free AIS misses ships near Venezuela, and draught is entered by the crew. Official checks (customs, EIA) are added in the Cargo Ledger.",
  "passports": [
   {
@@ -1288,6 +1288,66 @@
    ]
   },
   {
+   "id": "AIS-371880000-2026-11-06",
+   "mmsi": 371880000,
+   "imo": 9568495,
+   "name": "SAKURA ADVANCE",
+   "length_m": 170,
+   "status": "watching",
+   "stages_done": 1,
+   "stages_total": 5,
+   "est_cargo_kbbl": null,
+   "est_cargo": null,
+   "partial_load": false,
+   "specs": null,
+   "destination_now": "VE JOT",
+   "destinations": [
+    {
+     "dest": "TT CHA",
+     "first": "2026-11-06T11:58:09Z"
+    },
+    {
+     "dest": "VE JOT",
+     "first": "2026-11-06T16:54:49Z"
+    }
+   ],
+   "last_seen": "2026-12-11T09:09:06Z",
+   "last_zone": "Trinidad & Tobago",
+   "stages": [
+    {
+     "stage": "Venezuelan origin",
+     "done": true,
+     "partial": false,
+     "time": "2026-11-06T16:54:49Z",
+     "detail": "declared destination VE JOT"
+    },
+    {
+     "stage": "Departed loaded",
+     "done": false,
+     "time": null,
+     "detail": "no draught reported yet"
+    },
+    {
+     "stage": "Crossed a Caribbean gate",
+     "done": false,
+     "time": null,
+     "detail": "not seen yet"
+    },
+    {
+     "stage": "Arrived at the U.S. Gulf",
+     "done": false,
+     "time": null,
+     "detail": "not seen yet"
+    },
+    {
+     "stage": "Discharged",
+     "done": false,
+     "time": null,
+     "detail": "no draught drop seen yet"
+    }
+   ]
+  },
+  {
    "id": "AIS-538012456-2026-10-30",
    "mmsi": 538012456,
    "imo": 9403475,
@@ -1720,66 +1780,6 @@
      "partial": false,
      "time": "2026-11-07T17:39:23Z",
      "detail": "declared destination VE BJV"
-    },
-    {
-     "stage": "Departed loaded",
-     "done": false,
-     "time": null,
-     "detail": "no draught reported yet"
-    },
-    {
-     "stage": "Crossed a Caribbean gate",
-     "done": false,
-     "time": null,
-     "detail": "not seen yet"
-    },
-    {
-     "stage": "Arrived at the U.S. Gulf",
-     "done": false,
-     "time": null,
-     "detail": "not seen yet"
-    },
-    {
-     "stage": "Discharged",
-     "done": false,
-     "time": null,
-     "detail": "no draught drop seen yet"
-    }
-   ]
-  },
-  {
-   "id": "AIS-371880000-2026-11-06",
-   "mmsi": 371880000,
-   "imo": 9568495,
-   "name": "SAKURA ADVANCE",
-   "length_m": 170,
-   "status": "watching",
-   "stages_done": 1,
-   "stages_total": 5,
-   "est_cargo_kbbl": null,
-   "est_cargo": null,
-   "partial_load": false,
-   "specs": null,
-   "destination_now": "VE JOT",
-   "destinations": [
-    {
-     "dest": "TT CHA",
-     "first": "2026-11-06T11:58:09Z"
-    },
-    {
-     "dest": "VE JOT",
-     "first": "2026-11-06T16:54:49Z"
-    }
-   ],
-   "last_seen": "2026-11-07T12:52:06Z",
-   "last_zone": "Trinidad & Tobago",
-   "stages": [
-    {
-     "stage": "Venezuelan origin",
-     "done": true,
-     "partial": false,
-     "time": "2026-11-06T16:54:49Z",
-     "detail": "declared destination VE JOT"
     },
     {
      "stage": "Departed loaded",

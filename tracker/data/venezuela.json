@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-10T17:59:11Z",
+ "updated": "2026-12-11T09:09:06Z",
  "note": "Probable links from public AIS, not confirmed cargoes.",
  "tankers": [
+  {
+   "mmsi": 371880000,
+   "imo": 9568495,
+   "name": "SAKURA ADVANCE",
+   "length_m": 170,
+   "why": "AIS destination is a Venezuelan port",
+   "last_zone": "Trinidad & Tobago",
+   "last_seen": "2026-12-11T09:09:06Z",
+   "destination": "VE JOT",
+   "arrived_us_gulf": false,
+   "us_gulf_port": null,
+   "us_gulf_first_seen": null,
+   "est_cargo_kbbl": 300
+  },
   {
    "mmsi": 538012456,
    "imo": 9403475,
@@ -351,20 +365,6 @@
    "us_gulf_port": null,
    "us_gulf_first_seen": null,
    "est_cargo_kbbl": 700
-  },
-  {
-   "mmsi": 371880000,
-   "imo": 9568495,
-   "name": "SAKURA ADVANCE",
-   "length_m": 170,
-   "why": "AIS destination is a Venezuelan port",
-   "last_zone": "Trinidad & Tobago",
-   "last_seen": "2026-11-07T12:52:06Z",
-   "destination": "VE JOT",
-   "arrived_us_gulf": false,
-   "us_gulf_port": null,
-   "us_gulf_first_seen": null,
-   "est_cargo_kbbl": 300
   },
   {
    "mmsi": 308371000,
