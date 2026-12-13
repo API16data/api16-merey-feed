@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:57:48Z",
+ "updated": "2026-12-13T06:13:27Z",
  "method": "Voyages from Venezuelan crude terminals to U.S. refining ports by large tankers (Global Fishing Watch port visits + API16 AIS). Volumes are estimates (+-20%) from draught or typical loads, checked each month against EIA and U.S. customs.",
  "attribution": "Port visits: Powered by Global Fishing Watch.",
  "months": [
@@ -221,24 +221,50 @@
   },
   {
    "month": "2026-12",
-   "high_n": 5,
-   "high_kbbl": 2547,
+   "high_n": 6,
+   "high_kbbl": 2909,
    "possible_n": 0,
    "possible_kbbl": 0,
-   "high_kbd": 82,
-   "with_possible_kbd": 82,
+   "high_kbd": 94,
+   "with_possible_kbd": 94,
    "eia_monthly_kbd": null,
    "eia_weekly_kbd": 387,
    "customs_kbd": null,
    "official_kbd": 387,
-   "coverage": 0.21,
-   "coverage_with_possible": 0.21,
+   "coverage": 0.24,
+   "coverage_with_possible": 0.24,
    "complete": false,
    "usd_per_bbl": null,
    "high_value_usd": null
   }
  ],
  "voyages": [
+  {
+   "vessel_id": "381970732-20bd-18bf-e97a-c09ef450c2a4",
+   "from_ll": [
+    10.7677,
+    -71.5818
+   ],
+   "to_ll": [
+    30.1023,
+    -88.525
+   ],
+   "name": "IONIC ANASSA",
+   "mmsi": "538006696",
+   "imo": "9779795",
+   "length_m": 236.33045333333337,
+   "gt": 63502,
+   "from_port": "PUERTO MIRANDA",
+   "terminal": "Lake Maracaibo",
+   "left": "2026-12-03T14:13:44.000Z",
+   "to_port": "PASCAGOULA",
+   "arrived": "2026-12-09T11:57:13.000Z",
+   "confidence": "high",
+   "est_kbbl": 362,
+   "est_low": 290,
+   "est_high": 434,
+   "method": "typical Lake Maracaibo load (~9.4 m)"
+  },
   {
    "vessel_id": "d6e1c05b6-6a7b-8c2a-30e9-233be22f71dc",
    "from_ll": [
