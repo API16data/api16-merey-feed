@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:00:48Z",
+ "updated": "2026-12-15T12:19:49Z",
  "method": "Voyages from Venezuelan crude terminals to U.S. refining ports by large tankers (Global Fishing Watch port visits + API16 AIS). Volumes are estimates (+-20%) from draught or typical loads, checked each month against EIA and U.S. customs.",
  "attribution": "Port visits: Powered by Global Fishing Watch.",
  "months": [
@@ -221,24 +221,102 @@
   },
   {
    "month": "2026-12",
-   "high_n": 6,
-   "high_kbbl": 2909,
+   "high_n": 9,
+   "high_kbbl": 4880,
    "possible_n": 0,
    "possible_kbbl": 0,
-   "high_kbd": 94,
-   "with_possible_kbd": 94,
+   "high_kbd": 157,
+   "with_possible_kbd": 157,
    "eia_monthly_kbd": null,
    "eia_weekly_kbd": 387,
    "customs_kbd": null,
    "official_kbd": 387,
-   "coverage": 0.24,
-   "coverage_with_possible": 0.24,
+   "coverage": 0.41,
+   "coverage_with_possible": 0.41,
    "complete": false,
    "usd_per_bbl": null,
    "high_value_usd": null
   }
  ],
  "voyages": [
+  {
+   "vessel_id": "70667b3c4-4ac9-27f1-6e59-97757684cfd1",
+   "from_ll": [
+    10.2073,
+    -64.7959
+   ],
+   "to_ll": [
+    28.8874,
+    -89.9976
+   ],
+   "name": "PRUDENT WARRIOR",
+   "mmsi": "241485000",
+   "imo": "9753545",
+   "length_m": 230.54636,
+   "gt": 81287,
+   "from_port": "JOSE",
+   "terminal": "Jose / Puerto La Cruz",
+   "left": "2026-12-01T17:38:08.000Z",
+   "to_port": "LOOP",
+   "arrived": "2026-12-11T22:09:29.000Z",
+   "confidence": "high",
+   "est_kbbl": 950,
+   "est_low": 760,
+   "est_high": 1140,
+   "method": "typical full load for the ship size"
+  },
+  {
+   "vessel_id": "a264306af-f968-91f6-a618-163739707d5f",
+   "from_ll": [
+    10.7677,
+    -71.5818
+   ],
+   "to_ll": [
+    29.4602,
+    -89.6243
+   ],
+   "name": "ANDROMEDA",
+   "mmsi": "311001308",
+   "imo": "9943061",
+   "length_m": 239.3185533333332,
+   "gt": 73168.48,
+   "from_port": "PUERTO MIRANDA",
+   "terminal": "Lake Maracaibo",
+   "left": "2026-12-05T16:39:46.000Z",
+   "to_port": "STEUTSPASS",
+   "arrived": "2026-12-11T17:10:33.000Z",
+   "confidence": "high",
+   "est_kbbl": 371,
+   "est_low": 297,
+   "est_high": 445,
+   "method": "typical Lake Maracaibo load (~9.4 m)"
+  },
+  {
+   "vessel_id": "105e5ab61-1ec2-c524-89e8-b69a0f298aaf",
+   "from_ll": [
+    10.2072,
+    -64.8081
+   ],
+   "to_ll": [
+    29.4602,
+    -89.6243
+   ],
+   "name": "SEAROVER",
+   "mmsi": "249984000",
+   "imo": "9765017",
+   "length_m": 233.28150000000014,
+   "gt": 63758,
+   "from_port": "JOSE VENEZUELA",
+   "terminal": "Jose / Puerto La Cruz",
+   "left": "2026-12-04T18:54:33.000Z",
+   "to_port": "STEUTSPASS",
+   "arrived": "2026-12-11T05:07:07.000Z",
+   "confidence": "high",
+   "est_kbbl": 650,
+   "est_low": 520,
+   "est_high": 780,
+   "method": "typical full load for the ship size"
+  },
   {
    "vessel_id": "381970732-20bd-18bf-e97a-c09ef450c2a4",
    "from_ll": [
@@ -356,7 +434,7 @@
    "name": "LEO SUN",
    "mmsi": "636016127",
    "imo": "9457608",
-   "length_m": 233.7205333333333,
+   "length_m": 241.63117333333344,
    "gt": 59180,
    "from_port": "JOSE VENEZUELA",
    "terminal": "Jose / Puerto La Cruz",
@@ -1604,7 +1682,7 @@
    "name": "LUZON SPIRIT",
    "mmsi": "311000467",
    "imo": "9572276",
-   "length_m": 242.55144666666675,
+   "length_m": 244.4422199999999,
    "gt": 60193,
    "from_port": "JOSE VENEZUELA",
    "terminal": "Jose / Puerto La Cruz",
