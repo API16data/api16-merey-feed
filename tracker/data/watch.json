@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:30:10Z",
+ "updated": "2026-12-16T17:54:42Z",
  "vessels": [
   {
    "mmsi": 538012456,
@@ -2780,12 +2780,12 @@
     "manager": "Ionic Tankers Mgt Inc (Greece)",
     "class": "ABS"
    },
-   "seen_this_run": false,
-   "last_seen": "2026-11-30T01:54:25Z",
+   "seen_this_run": true,
+   "last_seen": "2026-12-16T17:54:42Z",
    "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
-   "lat": null,
-   "lon": null,
-   "status": null,
+   "lat": 29.3747,
+   "lon": -93.6486,
+   "status": "under way",
    "draught_m": 9,
    "destination": "VEBJV>USPOA",
    "visits": [
@@ -2833,7 +2833,7 @@
      "zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
      "group": "USG",
      "first": "2026-11-30T01:54:25Z",
-     "last": "2026-11-30T01:54:25Z",
+     "last": "2026-12-16T17:54:42Z",
      "draught_m": 9,
      "draught_first": 9
     }
@@ -4084,6 +4084,16 @@
      "lat": 29.2649,
      "lon": -93.6522,
      "kn": 11,
+     "status": "under way",
+     "draught_m": 9,
+     "dest": "VEBJV>USPOA",
+     "zone": "Sabine Pass anchorage (Port Arthur / Beaumont)"
+    },
+    {
+     "t": "2026-12-16T18:39:19Z",
+     "lat": 29.3747,
+     "lon": -93.6486,
+     "kn": 5.6,
      "status": "under way",
      "draught_m": 9,
      "dest": "VEBJV>USPOA",
