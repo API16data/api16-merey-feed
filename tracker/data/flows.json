@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:19:49Z",
+ "updated": "2026-12-16T08:21:24Z",
  "method": "Voyages from Venezuelan crude terminals to U.S. refining ports by large tankers (Global Fishing Watch port visits + API16 AIS). Volumes are estimates (+-20%) from draught or typical loads, checked each month against EIA and U.S. customs.",
  "attribution": "Port visits: Powered by Global Fishing Watch.",
  "months": [
@@ -204,17 +204,17 @@
   {
    "month": "2026-11",
    "high_n": 24,
-   "high_kbbl": 13346,
+   "high_kbbl": 13517,
    "possible_n": 3,
    "possible_kbbl": 1400,
-   "high_kbd": 445,
-   "with_possible_kbd": 492,
+   "high_kbd": 451,
+   "with_possible_kbd": 497,
    "eia_monthly_kbd": null,
    "eia_weekly_kbd": 430,
    "customs_kbd": null,
    "official_kbd": 430,
-   "coverage": 1.03,
-   "coverage_with_possible": 1.14,
+   "coverage": 1.05,
+   "coverage_with_possible": 1.16,
    "complete": true,
    "usd_per_bbl": null,
    "high_value_usd": null
@@ -538,7 +538,7 @@
    "name": "ADVANTAGE ATOM",
    "mmsi": "538006198",
    "imo": "9472622",
-   "length_m": 268.53593333333333,
+   "length_m": 232.36035466666664,
    "gt": 61336,
    "from_port": "ARUBA",
    "terminal": "Caribbean hub",
@@ -650,10 +650,10 @@
    "to_port": "STEUTSPASS",
    "arrived": "2026-11-24T14:03:12.000Z",
    "confidence": "high",
-   "est_kbbl": 406,
-   "est_low": 325,
-   "est_high": 487,
-   "method": "draught 9.4 m (API16 AIS)"
+   "est_kbbl": 650,
+   "est_low": 520,
+   "est_high": 780,
+   "method": "typical full load for the ship size"
   },
   {
    "vessel_id": "9af2deb58-8703-d559-4866-0eb50418c77b",
@@ -676,10 +676,10 @@
    "to_port": "PORT NECHES",
    "arrived": "2026-11-24T08:24:23.000Z",
    "confidence": "high",
-   "est_kbbl": 430,
-   "est_low": 344,
-   "est_high": 516,
-   "method": "draught 9.8 m (API16 AIS)"
+   "est_kbbl": 357,
+   "est_low": 286,
+   "est_high": 428,
+   "method": "typical Lake Maracaibo load (~9.4 m)"
   },
   {
    "vessel_id": "7574a2d6b-b765-f6d1-7e1a-542585fc9c09",
@@ -1058,7 +1058,7 @@
    "name": "ADVANTAGE ATOM",
    "mmsi": "538006198",
    "imo": "9472622",
-   "length_m": 268.53593333333333,
+   "length_m": 232.36035466666664,
    "gt": 61336,
    "from_port": "JOSE",
    "terminal": "Jose / Puerto La Cruz",
@@ -1682,7 +1682,7 @@
    "name": "LUZON SPIRIT",
    "mmsi": "311000467",
    "imo": "9572276",
-   "length_m": 244.4422199999999,
+   "length_m": 242.55144666666675,
    "gt": 60193,
    "from_port": "JOSE VENEZUELA",
    "terminal": "Jose / Puerto La Cruz",
