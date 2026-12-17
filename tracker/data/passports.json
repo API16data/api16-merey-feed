@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:21:52Z",
+ "updated": "2026-12-17T22:45:26Z",
  "method": "Built only from public AIS. Each stage is evidence, not proof: free AIS misses ships near Venezuela, and draught is entered by the crew. Official checks (customs, EIA) are added in the Cargo Ledger.",
  "passports": [
   {
@@ -35,7 +35,7 @@
     "manager": "Ionic Tankers Mgt Inc (Greece)",
     "class": "ABS"
    },
-   "destination_now": "VEBJV>USPOA",
+   "destination_now": "VEBJV>USCPOA",
    "destinations": [
     {
      "dest": "VEBJV<USBPT",
@@ -48,9 +48,13 @@
     {
      "dest": "VEBJV>USPOA",
      "first": "2026-11-24T16:20:41Z"
+    },
+    {
+     "dest": "VEBJV>USCPOA",
+     "first": "2026-12-17T22:45:26Z"
     }
    ],
-   "last_seen": "2026-12-17T18:21:52Z",
+   "last_seen": "2026-12-17T22:45:26Z",
    "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
    "stages": [
     {
@@ -127,7 +131,7 @@
      "first": "2026-12-15T12:36:52Z"
     }
    ],
-   "last_seen": "2026-12-17T18:21:52Z",
+   "last_seen": "2026-12-17T22:45:26Z",
    "last_zone": "Port Arthur / Beaumont / Sabine",
    "stages": [
     {
@@ -555,7 +559,7 @@
      "first": "2026-12-16T23:58:43Z"
     }
    ],
-   "last_seen": "2026-12-17T18:21:52Z",
+   "last_seen": "2026-12-17T22:45:26Z",
    "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
    "stages": [
     {
@@ -1240,6 +1244,82 @@
    ]
   },
   {
+   "id": "AIS-636026194-2026-11-21",
+   "mmsi": 636026194,
+   "imo": 9393096,
+   "name": "MONTE TAMARO",
+   "length_m": 229,
+   "status": "watching",
+   "stages_done": 1,
+   "stages_total": 5,
+   "est_cargo_kbbl": null,
+   "est_cargo": null,
+   "partial_load": false,
+   "specs": null,
+   "destination_now": "USTXT",
+   "destinations": [
+    {
+     "dest": "USFPO",
+     "first": "2026-11-07T08:02:20Z"
+    },
+    {
+     "dest": "GOLA",
+     "first": "2026-11-09T02:53:44Z"
+    },
+    {
+     "dest": "GALVESTON PILOT",
+     "first": "2026-11-15T18:47:52Z"
+    },
+    {
+     "dest": "US HOU",
+     "first": "2026-11-18T01:17:27Z"
+    },
+    {
+     "dest": "VEJOT",
+     "first": "2026-11-21T03:55:11Z"
+    },
+    {
+     "dest": "USTXT",
+     "first": "2026-12-17T22:45:26Z"
+    }
+   ],
+   "last_seen": "2026-12-17T22:45:26Z",
+   "last_zone": "Houston / Galveston / Texas City",
+   "stages": [
+    {
+     "stage": "Venezuelan origin",
+     "done": true,
+     "partial": false,
+     "time": "2026-11-21T03:55:11Z",
+     "detail": "declared destination VEJOT"
+    },
+    {
+     "stage": "Departed loaded",
+     "done": false,
+     "time": null,
+     "detail": "no draught reported yet"
+    },
+    {
+     "stage": "Crossed a Caribbean gate",
+     "done": false,
+     "time": null,
+     "detail": "not seen yet"
+    },
+    {
+     "stage": "Arrived at the U.S. Gulf",
+     "done": false,
+     "time": null,
+     "detail": "not seen yet"
+    },
+    {
+     "stage": "Discharged",
+     "done": false,
+     "time": null,
+     "detail": "no draught drop seen yet"
+    }
+   ]
+  },
+  {
    "id": "AIS-371880000-2026-11-06",
    "mmsi": 371880000,
    "imo": 9568495,
@@ -1544,78 +1624,6 @@
      "partial": false,
      "time": "2026-11-06T11:06:47Z",
      "detail": "declared destination USHOU > VEJOT"
-    },
-    {
-     "stage": "Departed loaded",
-     "done": false,
-     "time": null,
-     "detail": "no draught reported yet"
-    },
-    {
-     "stage": "Crossed a Caribbean gate",
-     "done": false,
-     "time": null,
-     "detail": "not seen yet"
-    },
-    {
-     "stage": "Arrived at the U.S. Gulf",
-     "done": false,
-     "time": null,
-     "detail": "not seen yet"
-    },
-    {
-     "stage": "Discharged",
-     "done": false,
-     "time": null,
-     "detail": "no draught drop seen yet"
-    }
-   ]
-  },
-  {
-   "id": "AIS-636026194-2026-11-21",
-   "mmsi": 636026194,
-   "imo": 9393096,
-   "name": "MONTE TAMARO",
-   "length_m": 229,
-   "status": "watching",
-   "stages_done": 1,
-   "stages_total": 5,
-   "est_cargo_kbbl": null,
-   "est_cargo": null,
-   "partial_load": false,
-   "specs": null,
-   "destination_now": "VEJOT",
-   "destinations": [
-    {
-     "dest": "USFPO",
-     "first": "2026-11-07T08:02:20Z"
-    },
-    {
-     "dest": "GOLA",
-     "first": "2026-11-09T02:53:44Z"
-    },
-    {
-     "dest": "GALVESTON PILOT",
-     "first": "2026-11-15T18:47:52Z"
-    },
-    {
-     "dest": "US HOU",
-     "first": "2026-11-18T01:17:27Z"
-    },
-    {
-     "dest": "VEJOT",
-     "first": "2026-11-21T03:55:11Z"
-    }
-   ],
-   "last_seen": "2026-11-21T07:12:00Z",
-   "last_zone": "Houston / Galveston / Texas City",
-   "stages": [
-    {
-     "stage": "Venezuelan origin",
-     "done": true,
-     "partial": false,
-     "time": "2026-11-21T03:55:11Z",
-     "detail": "declared destination VEJOT"
     },
     {
      "stage": "Departed loaded",
