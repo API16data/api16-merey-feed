@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T23:05:44Z",
+"updated": "2026-12-17T17:15:31Z",
 "source": "EIA spot prices: RBRTE (Brent), RWTC (WTI), USD/bbl",
 "rows": [
 {
@@ -2469,52 +2469,52 @@
 },
 {
 "date": "2026-12-02",
-"brent": null,
+"brent": 101.81,
 "wti": 87.39
 },
 {
 "date": "2026-12-03",
-"brent": null,
+"brent": 99.52,
 "wti": 84.71
 },
 {
 "date": "2026-12-04",
-"brent": null,
+"brent": 96.89,
 "wti": 85.15
 },
 {
 "date": "2026-12-07",
-"brent": null,
+"brent": 95.19,
 "wti": 83.58
 },
 {
 "date": "2026-12-08",
-"brent": null,
+"brent": 101.36,
 "wti": 84.21
 },
 {
 "date": "2026-12-09",
-"brent": null,
+"brent": 95.7,
 "wti": 83.93
 },
 {
 "date": "2026-12-10",
-"brent": null,
+"brent": 90.83,
 "wti": 83.75
 },
 {
 "date": "2026-12-11",
-"brent": null,
+"brent": 84.37,
 "wti": 79.0
 },
 {
 "date": "2026-12-14",
-"brent": null,
+"brent": 84.28,
 "wti": 79.19
 },
 {
 "date": "2026-12-15",
-"brent": null,
+"brent": 83.33,
 "wti": 77.73
 }
 ]
