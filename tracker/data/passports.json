@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:54:42Z",
+ "updated": "2026-12-16T23:58:43Z",
  "method": "Built only from public AIS. Each stage is evidence, not proof: free AIS misses ships near Venezuela, and draught is entered by the crew. Official checks (customs, EIA) are added in the Cargo Ledger.",
  "passports": [
   {
@@ -50,7 +50,7 @@
      "first": "2026-11-24T16:20:41Z"
     }
    ],
-   "last_seen": "2026-12-16T17:54:42Z",
+   "last_seen": "2026-12-16T23:58:43Z",
    "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
    "stages": [
     {
@@ -127,7 +127,7 @@
      "first": "2026-12-15T12:36:52Z"
     }
    ],
-   "last_seen": "2026-12-16T17:54:42Z",
+   "last_seen": "2026-12-16T23:58:43Z",
    "last_zone": "Port Arthur / Beaumont / Sabine",
    "stages": [
     {
@@ -517,6 +517,70 @@
      "stage": "Arrived at the U.S. Gulf",
      "done": true,
      "time": "2026-10-30T04:50:27Z",
+     "detail": "Sabine Pass anchorage (Port Arthur / Beaumont)"
+    },
+    {
+     "stage": "Discharged",
+     "done": false,
+     "time": null,
+     "detail": "no draught drop seen yet"
+    }
+   ]
+  },
+  {
+   "id": "AIS-240834000-2026-11-23",
+   "mmsi": 240834000,
+   "imo": 9412103,
+   "name": "PEGASUS",
+   "length_m": 274,
+   "status": "arrived",
+   "stages_done": 2,
+   "stages_total": 5,
+   "est_cargo_kbbl": null,
+   "est_cargo": null,
+   "partial_load": false,
+   "specs": null,
+   "destination_now": "USGLS GOLA",
+   "destinations": [
+    {
+     "dest": "US POA",
+     "first": "2026-11-09T16:04:35Z"
+    },
+    {
+     "dest": "VEJOT",
+     "first": "2026-11-23T08:40:54Z"
+    },
+    {
+     "dest": "USGLS GOLA",
+     "first": "2026-12-16T23:58:43Z"
+    }
+   ],
+   "last_seen": "2026-12-16T23:58:43Z",
+   "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
+   "stages": [
+    {
+     "stage": "Venezuelan origin",
+     "done": true,
+     "partial": false,
+     "time": "2026-11-23T08:40:54Z",
+     "detail": "declared destination VEJOT"
+    },
+    {
+     "stage": "Departed loaded",
+     "done": false,
+     "time": null,
+     "detail": "draught 9.5 m vs ~14.2 m laden mark"
+    },
+    {
+     "stage": "Crossed a Caribbean gate",
+     "done": false,
+     "time": null,
+     "detail": "not seen yet"
+    },
+    {
+     "stage": "Arrived at the U.S. Gulf",
+     "done": true,
+     "time": "2026-11-23T08:40:54Z",
      "detail": "Sabine Pass anchorage (Port Arthur / Beaumont)"
     },
     {
@@ -926,66 +990,6 @@
      "done": false,
      "time": null,
      "detail": "not seen yet"
-    },
-    {
-     "stage": "Discharged",
-     "done": false,
-     "time": null,
-     "detail": "no draught drop seen yet"
-    }
-   ]
-  },
-  {
-   "id": "AIS-240834000-2026-11-23",
-   "mmsi": 240834000,
-   "imo": 9412103,
-   "name": "PEGASUS",
-   "length_m": 274,
-   "status": "arrived",
-   "stages_done": 2,
-   "stages_total": 5,
-   "est_cargo_kbbl": null,
-   "est_cargo": null,
-   "partial_load": false,
-   "specs": null,
-   "destination_now": "VEJOT",
-   "destinations": [
-    {
-     "dest": "US POA",
-     "first": "2026-11-09T16:04:35Z"
-    },
-    {
-     "dest": "VEJOT",
-     "first": "2026-11-23T08:40:54Z"
-    }
-   ],
-   "last_seen": "2026-11-23T13:23:00Z",
-   "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
-   "stages": [
-    {
-     "stage": "Venezuelan origin",
-     "done": true,
-     "partial": false,
-     "time": "2026-11-23T08:40:54Z",
-     "detail": "declared destination VEJOT"
-    },
-    {
-     "stage": "Departed loaded",
-     "done": false,
-     "time": null,
-     "detail": "draught 9.5 m vs ~14.2 m laden mark"
-    },
-    {
-     "stage": "Crossed a Caribbean gate",
-     "done": false,
-     "time": null,
-     "detail": "not seen yet"
-    },
-    {
-     "stage": "Arrived at the U.S. Gulf",
-     "done": true,
-     "time": "2026-11-23T08:40:54Z",
-     "detail": "Sabine Pass anchorage (Port Arthur / Beaumont)"
     },
     {
      "stage": "Discharged",
