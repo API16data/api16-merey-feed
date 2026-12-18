@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T02:11:33Z",
+ "updated": "2026-12-18T09:27:05Z",
  "note": "Probable links from public AIS, not confirmed cargoes.",
  "tankers": [
+  {
+   "mmsi": 352005358,
+   "imo": 9733686,
+   "name": "GRANDE RIVIERE",
+   "length_m": 175,
+   "why": "seen in Venezuelan / ABC waters",
+   "last_zone": "Venezuelan waters (other)",
+   "last_seen": "2026-12-18T09:27:05Z",
+   "destination": "ESBIO",
+   "arrived_us_gulf": false,
+   "us_gulf_port": null,
+   "us_gulf_first_seen": null,
+   "est_cargo_kbbl": 300
+  },
   {
    "mmsi": 538007411,
    "imo": 9802152,
@@ -9,7 +23,7 @@
    "length_m": 250,
    "why": "AIS destination is a Venezuelan port",
    "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
-   "last_seen": "2026-12-18T02:11:33Z",
+   "last_seen": "2026-12-18T09:27:05Z",
    "destination": "VEBJV>USCPOA",
    "arrived_us_gulf": false,
    "us_gulf_port": null,
@@ -23,11 +37,53 @@
    "length_m": 189,
    "why": "seen in Venezuelan / ABC waters",
    "last_zone": "Port Arthur / Beaumont / Sabine",
-   "last_seen": "2026-12-18T02:11:33Z",
+   "last_seen": "2026-12-18T09:27:05Z",
    "destination": "USPOA",
    "arrived_us_gulf": true,
    "us_gulf_port": "Port Arthur / Beaumont / Sabine",
    "us_gulf_first_seen": "2026-12-15T12:36:52Z",
+   "est_cargo_kbbl": 300
+  },
+  {
+   "mmsi": 215460000,
+   "imo": 9395745,
+   "name": "WISBY BARBADOS",
+   "length_m": 122,
+   "why": "seen in Venezuelan / ABC waters",
+   "last_zone": "Venezuelan waters (other)",
+   "last_seen": "2026-12-18T09:27:05Z",
+   "destination": "TT PTP",
+   "arrived_us_gulf": false,
+   "us_gulf_port": null,
+   "us_gulf_first_seen": null,
+   "est_cargo_kbbl": 300
+  },
+  {
+   "mmsi": 240834000,
+   "imo": 9412103,
+   "name": "PEGASUS",
+   "length_m": 274,
+   "why": "AIS destination is a Venezuelan port",
+   "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
+   "last_seen": "2026-12-18T09:27:05Z",
+   "destination": "USGLS GOLA",
+   "arrived_us_gulf": false,
+   "us_gulf_port": null,
+   "us_gulf_first_seen": null,
+   "est_cargo_kbbl": 1000
+  },
+  {
+   "mmsi": 563096600,
+   "imo": 9688415,
+   "name": "HAFNIA ANDREA",
+   "length_m": 183,
+   "why": "seen in Venezuelan / ABC waters",
+   "last_zone": "Venezuelan waters (other)",
+   "last_seen": "2026-12-18T09:27:05Z",
+   "destination": "TGLFW> USMSY",
+   "arrived_us_gulf": false,
+   "us_gulf_port": null,
+   "us_gulf_first_seen": null,
    "est_cargo_kbbl": 300
   },
   {
@@ -43,20 +99,6 @@
    "us_gulf_port": null,
    "us_gulf_first_seen": null,
    "est_cargo_kbbl": 500
-  },
-  {
-   "mmsi": 240834000,
-   "imo": 9412103,
-   "name": "PEGASUS",
-   "length_m": 274,
-   "why": "AIS destination is a Venezuelan port",
-   "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
-   "last_seen": "2026-12-17T22:45:26Z",
-   "destination": "USGLS GOLA",
-   "arrived_us_gulf": false,
-   "us_gulf_port": null,
-   "us_gulf_first_seen": null,
-   "est_cargo_kbbl": 1000
   },
   {
    "mmsi": 352003298,

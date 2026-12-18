@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:11:33Z",
+ "updated": "2026-12-18T09:27:05Z",
  "method": "Built only from public AIS. Each stage is evidence, not proof: free AIS misses ships near Venezuela, and draught is entered by the crew. Official checks (customs, EIA) are added in the Cargo Ledger.",
  "passports": [
   {
@@ -54,7 +54,7 @@
      "first": "2026-12-17T22:45:26Z"
     }
    ],
-   "last_seen": "2026-12-18T02:11:33Z",
+   "last_seen": "2026-12-18T09:27:05Z",
    "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
    "stages": [
     {
@@ -131,7 +131,7 @@
      "first": "2026-12-15T12:36:52Z"
     }
    ],
-   "last_seen": "2026-12-18T02:11:33Z",
+   "last_seen": "2026-12-18T09:27:05Z",
    "last_zone": "Port Arthur / Beaumont / Sabine",
    "stages": [
     {
@@ -532,6 +532,75 @@
    ]
   },
   {
+   "id": "AIS-352005358-2026-12-18",
+   "mmsi": 352005358,
+   "imo": 9733686,
+   "name": "GRANDE RIVIERE",
+   "length_m": 175,
+   "status": "at origin",
+   "stages_done": 2,
+   "stages_total": 5,
+   "est_cargo_kbbl": 224,
+   "est_cargo": {
+    "kbbl": 224,
+    "kbbl_low": 189,
+    "kbbl_high": 262,
+    "tonnes": 33000.0,
+    "draught_m": 10.3,
+    "loa_m": 175,
+    "beam_m": 30.7,
+    "beam_estimated": true
+   },
+   "partial_load": false,
+   "specs": null,
+   "destination_now": "ESBIO",
+   "destinations": [
+    {
+     "dest": "USBPT",
+     "first": "2026-10-29T08:03:44Z"
+    },
+    {
+     "dest": "ESBIO",
+     "first": "2026-11-02T17:06:01Z"
+    }
+   ],
+   "last_seen": "2026-12-18T09:27:05Z",
+   "last_zone": "Venezuelan waters (other)",
+   "stages": [
+    {
+     "stage": "Venezuelan origin",
+     "done": true,
+     "partial": false,
+     "time": "2026-12-18T09:27:05Z",
+     "detail": "seen at Venezuelan waters (other)"
+    },
+    {
+     "stage": "Departed loaded",
+     "done": true,
+     "time": "2026-12-18T09:27:05Z",
+     "detail": "draught 10.3 m vs ~9.1 m laden mark"
+    },
+    {
+     "stage": "Crossed a Caribbean gate",
+     "done": false,
+     "time": null,
+     "detail": "not seen yet"
+    },
+    {
+     "stage": "Arrived at the U.S. Gulf",
+     "done": false,
+     "time": null,
+     "detail": "not seen yet"
+    },
+    {
+     "stage": "Discharged",
+     "done": false,
+     "time": null,
+     "detail": "no draught drop seen yet"
+    }
+   ]
+  },
+  {
    "id": "AIS-240834000-2026-11-23",
    "mmsi": 240834000,
    "imo": 9412103,
@@ -559,7 +628,7 @@
      "first": "2026-12-16T23:58:43Z"
     }
    ],
-   "last_seen": "2026-12-17T22:45:26Z",
+   "last_seen": "2026-12-18T09:27:05Z",
    "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
    "stages": [
     {
@@ -1234,6 +1303,130 @@
      "done": true,
      "time": "2026-11-14T01:01:38Z",
      "detail": "Corpus Christi"
+    },
+    {
+     "stage": "Discharged",
+     "done": false,
+     "time": null,
+     "detail": "no draught drop seen yet"
+    }
+   ]
+  },
+  {
+   "id": "AIS-215460000-2026-12-18",
+   "mmsi": 215460000,
+   "imo": 9395745,
+   "name": "WISBY BARBADOS",
+   "length_m": 122,
+   "status": "at origin",
+   "stages_done": 1,
+   "stages_total": 5,
+   "est_cargo_kbbl": null,
+   "est_cargo": null,
+   "partial_load": false,
+   "specs": null,
+   "destination_now": "TT PTP",
+   "destinations": [
+    {
+     "dest": "TT PTP",
+     "first": "2026-11-02T18:57:30Z"
+    },
+    {
+     "dest": "TT POS",
+     "first": "2026-11-05T22:51:05Z"
+    },
+    {
+     "dest": "VC KTN",
+     "first": "2026-11-07T11:42:34Z"
+    },
+    {
+     "dest": "TT PTP",
+     "first": "2026-11-15T09:49:50Z"
+    }
+   ],
+   "last_seen": "2026-12-18T09:27:05Z",
+   "last_zone": "Venezuelan waters (other)",
+   "stages": [
+    {
+     "stage": "Venezuelan origin",
+     "done": true,
+     "partial": false,
+     "time": "2026-12-18T09:27:05Z",
+     "detail": "seen at Venezuelan waters (other)"
+    },
+    {
+     "stage": "Departed loaded",
+     "done": false,
+     "time": "2026-12-18T09:27:05Z",
+     "detail": "draught 5 m vs ~6.3 m laden mark"
+    },
+    {
+     "stage": "Crossed a Caribbean gate",
+     "done": false,
+     "time": null,
+     "detail": "not seen yet"
+    },
+    {
+     "stage": "Arrived at the U.S. Gulf",
+     "done": false,
+     "time": null,
+     "detail": "not seen yet"
+    },
+    {
+     "stage": "Discharged",
+     "done": false,
+     "time": null,
+     "detail": "no draught drop seen yet"
+    }
+   ]
+  },
+  {
+   "id": "AIS-563096600-2026-12-18",
+   "mmsi": 563096600,
+   "imo": 9688415,
+   "name": "HAFNIA ANDREA",
+   "length_m": 183,
+   "status": "at origin",
+   "stages_done": 1,
+   "stages_total": 5,
+   "est_cargo_kbbl": null,
+   "est_cargo": null,
+   "partial_load": false,
+   "specs": null,
+   "destination_now": "TGLFW> USMSY",
+   "destinations": [
+    {
+     "dest": "TGLFW> USMSY",
+     "first": "2026-12-18T09:27:05Z"
+    }
+   ],
+   "last_seen": "2026-12-18T09:27:05Z",
+   "last_zone": "Venezuelan waters (other)",
+   "stages": [
+    {
+     "stage": "Venezuelan origin",
+     "done": true,
+     "partial": false,
+     "time": "2026-12-18T09:27:05Z",
+     "detail": "seen at Venezuelan waters (other)"
+    },
+    {
+     "stage": "Departed loaded",
+     "done": false,
+     "time": "2026-12-18T09:27:05Z",
+     "detail": "draught 9.2 m vs ~9.5 m laden mark"
+    },
+    {
+     "stage": "Crossed a Caribbean gate",
+     "done": false,
+     "time": null,
+     "detail": "not seen yet"
+    },
+    {
+     "stage": "Arrived at the U.S. Gulf",
+     "done": false,
+     "time": null,
+     "detail": "not seen yet"
     },
     {
      "stage": "Discharged",
