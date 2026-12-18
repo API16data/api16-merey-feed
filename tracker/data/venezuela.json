@@ -1,21 +1,7 @@
 {
- "updated": "2026-12-18T16:12:09Z",
+ "updated": "2026-12-18T21:06:27Z",
  "note": "Probable links from public AIS, not confirmed cargoes.",
  "tankers": [
-  {
-   "mmsi": 352005358,
-   "imo": 9733686,
-   "name": "GRANDE RIVIERE",
-   "length_m": 175,
-   "why": "seen in Venezuelan / ABC waters",
-   "last_zone": "Trinidad & Tobago",
-   "last_seen": "2026-12-18T16:12:09Z",
-   "destination": "ESBIO",
-   "arrived_us_gulf": false,
-   "us_gulf_port": null,
-   "us_gulf_first_seen": null,
-   "est_cargo_kbbl": 300
-  },
   {
    "mmsi": 538007411,
    "imo": 9802152,
@@ -23,7 +9,7 @@
    "length_m": 250,
    "why": "AIS destination is a Venezuelan port",
    "last_zone": "Port Arthur / Beaumont / Sabine",
-   "last_seen": "2026-12-18T16:12:09Z",
+   "last_seen": "2026-12-18T21:06:27Z",
    "destination": "VEBJV>USCPOA",
    "arrived_us_gulf": false,
    "us_gulf_port": null,
@@ -37,11 +23,39 @@
    "length_m": 189,
    "why": "seen in Venezuelan / ABC waters",
    "last_zone": "Port Arthur / Beaumont / Sabine",
-   "last_seen": "2026-12-18T16:12:09Z",
+   "last_seen": "2026-12-18T21:06:27Z",
    "destination": "USPOA",
    "arrived_us_gulf": true,
    "us_gulf_port": "Port Arthur / Beaumont / Sabine",
    "us_gulf_first_seen": "2026-12-15T12:36:52Z",
+   "est_cargo_kbbl": 300
+  },
+  {
+   "mmsi": 215460000,
+   "imo": 9395745,
+   "name": "WISBY BARBADOS",
+   "length_m": 122,
+   "why": "seen in Venezuelan / ABC waters",
+   "last_zone": "Venezuelan waters (other)",
+   "last_seen": "2026-12-18T21:06:27Z",
+   "destination": "TT PTP",
+   "arrived_us_gulf": false,
+   "us_gulf_port": null,
+   "us_gulf_first_seen": null,
+   "est_cargo_kbbl": 300
+  },
+  {
+   "mmsi": 352005358,
+   "imo": 9733686,
+   "name": "GRANDE RIVIERE",
+   "length_m": 175,
+   "why": "seen in Venezuelan / ABC waters",
+   "last_zone": "Trinidad & Tobago",
+   "last_seen": "2026-12-18T16:12:09Z",
+   "destination": "ESBIO",
+   "arrived_us_gulf": false,
+   "us_gulf_port": null,
+   "us_gulf_first_seen": null,
    "est_cargo_kbbl": 300
   },
   {
@@ -71,20 +85,6 @@
    "us_gulf_port": null,
    "us_gulf_first_seen": null,
    "est_cargo_kbbl": 1000
-  },
-  {
-   "mmsi": 215460000,
-   "imo": 9395745,
-   "name": "WISBY BARBADOS",
-   "length_m": 122,
-   "why": "seen in Venezuelan / ABC waters",
-   "last_zone": "Venezuelan waters (other)",
-   "last_seen": "2026-12-18T09:27:05Z",
-   "destination": "TT PTP",
-   "arrived_us_gulf": false,
-   "us_gulf_port": null,
-   "us_gulf_first_seen": null,
-   "est_cargo_kbbl": 300
   },
   {
    "mmsi": 563096600,
