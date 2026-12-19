@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:13:08Z",
+ "updated": "2026-12-19T19:25:38Z",
  "method": "Voyages from Venezuelan crude terminals to U.S. refining ports by large tankers (Global Fishing Watch port visits + API16 AIS). Volumes are estimates (+-20%) from draught or typical loads, checked each month against EIA and U.S. customs.",
  "attribution": "Port visits: Powered by Global Fishing Watch.",
  "months": [
@@ -252,7 +252,7 @@
    "name": "PRUDENT WARRIOR",
    "mmsi": "241485000",
    "imo": "9753545",
-   "length_m": 274,
+   "length_m": 230.54636,
    "gt": 81287,
    "from_port": "JOSE",
    "terminal": "Jose / Puerto La Cruz",
@@ -434,7 +434,7 @@
    "name": "LEO SUN",
    "mmsi": "636016127",
    "imo": "9457608",
-   "length_m": 233.7205333333333,
+   "length_m": 241.63117333333344,
    "gt": 59180,
    "from_port": "JOSE VENEZUELA",
    "terminal": "Jose / Puerto La Cruz",
@@ -1474,7 +1474,7 @@
    "name": "PRUDENT WARRIOR",
    "mmsi": "241485000",
    "imo": "9753545",
-   "length_m": 274,
+   "length_m": 230.54636,
    "gt": 81287,
    "from_port": "VE JOT",
    "terminal": "Jose / Puerto La Cruz",
