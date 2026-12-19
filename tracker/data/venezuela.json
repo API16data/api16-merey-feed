@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:07:37Z",
+ "updated": "2026-12-19T13:09:21Z",
  "note": "Probable links from public AIS, not confirmed cargoes.",
  "tankers": [
   {
@@ -9,12 +9,26 @@
    "length_m": 250,
    "why": "AIS destination is a Venezuelan port",
    "last_zone": "Port Arthur / Beaumont / Sabine",
-   "last_seen": "2026-12-19T06:07:37Z",
+   "last_seen": "2026-12-19T13:09:21Z",
    "destination": "VEBJV>USCPOA",
    "arrived_us_gulf": false,
    "us_gulf_port": null,
    "us_gulf_first_seen": null,
    "est_cargo_kbbl": 700
+  },
+  {
+   "mmsi": 240834000,
+   "imo": 9412103,
+   "name": "PEGASUS",
+   "length_m": 274,
+   "why": "AIS destination is a Venezuelan port",
+   "last_zone": "Port Arthur / Beaumont / Sabine",
+   "last_seen": "2026-12-19T13:09:21Z",
+   "destination": "USGLS GOLA",
+   "arrived_us_gulf": false,
+   "us_gulf_port": null,
+   "us_gulf_first_seen": null,
+   "est_cargo_kbbl": 1000
   },
   {
    "mmsi": 636016725,
@@ -43,20 +57,6 @@
    "us_gulf_port": null,
    "us_gulf_first_seen": null,
    "est_cargo_kbbl": 300
-  },
-  {
-   "mmsi": 240834000,
-   "imo": 9412103,
-   "name": "PEGASUS",
-   "length_m": 274,
-   "why": "AIS destination is a Venezuelan port",
-   "last_zone": "Port Arthur / Beaumont / Sabine",
-   "last_seen": "2026-12-19T00:27:51Z",
-   "destination": "USGLS GOLA",
-   "arrived_us_gulf": false,
-   "us_gulf_port": null,
-   "us_gulf_first_seen": null,
-   "est_cargo_kbbl": 1000
   },
   {
    "mmsi": 352005358,
