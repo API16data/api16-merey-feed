@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:27:51Z",
+ "updated": "2026-12-19T06:07:37Z",
  "method": "Built only from public AIS. Each stage is evidence, not proof: free AIS misses ships near Venezuela, and draught is entered by the crew. Official checks (customs, EIA) are added in the Cargo Ledger.",
  "passports": [
   {
@@ -54,7 +54,7 @@
      "first": "2026-12-17T22:45:26Z"
     }
    ],
-   "last_seen": "2026-12-19T00:27:51Z",
+   "last_seen": "2026-12-19T06:07:37Z",
    "last_zone": "Port Arthur / Beaumont / Sabine",
    "stages": [
     {
@@ -131,7 +131,7 @@
      "first": "2026-12-15T12:36:52Z"
     }
    ],
-   "last_seen": "2026-12-19T00:27:51Z",
+   "last_seen": "2026-12-19T06:07:37Z",
    "last_zone": "Port Arthur / Beaumont / Sabine",
    "stages": [
     {
@@ -1318,7 +1318,7 @@
    "imo": 9395745,
    "name": "WISBY BARBADOS",
    "length_m": 122,
-   "status": "at origin",
+   "status": "watching",
    "stages_done": 1,
    "stages_total": 5,
    "est_cargo_kbbl": null,
@@ -1344,8 +1344,8 @@
      "first": "2026-11-15T09:49:50Z"
     }
    ],
-   "last_seen": "2026-12-18T21:06:27Z",
-   "last_zone": "Venezuelan waters (other)",
+   "last_seen": "2026-12-19T06:07:37Z",
+   "last_zone": "Open sea / other",
    "stages": [
     {
      "stage": "Venezuelan origin",
