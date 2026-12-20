@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:16:42Z",
+ "updated": "2026-12-20T22:18:40Z",
  "note": "Probable links from public AIS, not confirmed cargoes.",
  "tankers": [
   {
@@ -9,12 +9,26 @@
    "length_m": 250,
    "why": "AIS destination is a Venezuelan port",
    "last_zone": "Port Arthur / Beaumont / Sabine",
-   "last_seen": "2026-12-20T18:16:42Z",
+   "last_seen": "2026-12-20T22:18:40Z",
    "destination": "USPOA>VEBJV",
    "arrived_us_gulf": false,
    "us_gulf_port": null,
    "us_gulf_first_seen": null,
    "est_cargo_kbbl": 700
+  },
+  {
+   "mmsi": 240834000,
+   "imo": 9412103,
+   "name": "PEGASUS",
+   "length_m": 274,
+   "why": "AIS destination is a Venezuelan port",
+   "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
+   "last_seen": "2026-12-20T22:18:40Z",
+   "destination": "USGLS GOLA",
+   "arrived_us_gulf": false,
+   "us_gulf_port": null,
+   "us_gulf_first_seen": null,
+   "est_cargo_kbbl": 1000
   },
   {
    "mmsi": 636026194,
@@ -29,20 +43,6 @@
    "us_gulf_port": null,
    "us_gulf_first_seen": null,
    "est_cargo_kbbl": 500
-  },
-  {
-   "mmsi": 240834000,
-   "imo": 9412103,
-   "name": "PEGASUS",
-   "length_m": 274,
-   "why": "AIS destination is a Venezuelan port",
-   "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
-   "last_seen": "2026-12-20T18:16:42Z",
-   "destination": "USGLS GOLA",
-   "arrived_us_gulf": false,
-   "us_gulf_port": null,
-   "us_gulf_first_seen": null,
-   "est_cargo_kbbl": 1000
   },
   {
    "mmsi": 636016725,

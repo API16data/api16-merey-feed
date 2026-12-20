@@ -437,7 +437,7 @@
     "zone": "Port Arthur / Beaumont / Sabine",
     "group": "USG",
     "first": "2026-12-20T18:16:42Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 11,
     "draught_first": 11
    }
@@ -448,7 +448,7 @@
   "name": "PENNSYLVANIA",
   "destination": "PORT EVERGLADES",
   "draught_m": 11,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Port Arthur / Beaumont / Sabine",
   "last_group": "USG",
   "beam_m": 32,
@@ -647,17 +647,25 @@
     "last": "2026-12-20T18:16:42Z",
     "draught_m": 11,
     "draught_first": 11
+   },
+   {
+    "zone": "Open sea / other",
+    "group": null,
+    "first": "2026-12-20T22:18:40Z",
+    "last": "2026-12-20T22:18:40Z",
+    "draught_m": 7.8,
+    "draught_first": 7.8
    }
   ],
   "imo": 9353553,
   "type": 80,
   "length_m": 183,
   "name": "SEAKAY SKY",
-  "destination": "PORT EVERGLADES FL",
-  "draught_m": 11,
-  "last_seen": "2026-12-20T18:16:42Z",
-  "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
-  "last_group": "USG",
+  "destination": "SABINE PASS TX",
+  "draught_m": 7.8,
+  "last_seen": "2026-12-20T22:18:40Z",
+  "last_zone": "Open sea / other",
+  "last_group": null,
   "beam_m": 32,
   "destinations": [
    {
@@ -691,6 +699,10 @@
    {
     "dest": "PORT EVERGLADES FL",
     "first": "2026-12-10T17:59:11Z"
+   },
+   {
+    "dest": "SABINE PASS TX",
+    "first": "2026-12-20T22:18:40Z"
    }
   ]
  },
@@ -2173,13 +2185,13 @@
     "zone": "Trinidad & Tobago",
     "group": "TT",
     "first": "2026-10-27T15:48:44Z",
-    "last": "2026-12-06T01:39:03Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 7.2,
     "draught_first": 7.4
    }
   ],
   "name": "LORENA B",
-  "last_seen": "2026-12-06T01:39:03Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Trinidad & Tobago",
   "last_group": "TT",
   "imo": 9438212,
@@ -3913,20 +3925,20 @@
     "zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
     "group": "USG",
     "first": "2026-11-01T05:48:00Z",
-    "last": "2026-11-01T07:59:45Z",
-    "draught_m": 12.2,
+    "last": "2026-12-20T22:18:40Z",
+    "draught_m": 7.4,
     "draught_first": 12.2
    }
   ],
   "name": "GAS JUSTESEN",
-  "last_seen": "2026-11-01T07:59:45Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
   "last_group": "USG",
   "imo": 9940992,
   "type": 80,
   "length_m": 230,
-  "destination": "MAMOH",
-  "draught_m": 12.2,
+  "destination": "USNDX",
+  "draught_m": 7.4,
   "destinations": [
    {
     "dest": "USNDX",
@@ -3935,8 +3947,13 @@
    {
     "dest": "MAMOH",
     "first": "2026-10-31T23:38:17Z"
+   },
+   {
+    "dest": "USNDX",
+    "first": "2026-12-20T22:18:40Z"
    }
-  ]
+  ],
+  "beam_m": 32
  },
  "215889000": {
   "mmsi": 215889000,
@@ -4949,7 +4966,7 @@
     "zone": "Trinidad & Tobago",
     "group": "TT",
     "first": "2026-10-28T11:46:41Z",
-    "last": "2026-12-17T22:45:26Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 5.6,
     "draught_first": 5.5
    }
@@ -4960,7 +4977,7 @@
   "name": "OCEAN SUN",
   "destination": "PORT OF SPAIN",
   "draught_m": 5.6,
-  "last_seen": "2026-12-17T22:45:26Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Trinidad & Tobago",
   "last_group": "TT",
   "destinations": [
@@ -8482,7 +8499,7 @@
     "zone": "Houston / Galveston / Texas City",
     "group": "USG",
     "first": "2026-10-29T11:46:37Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 7.8,
     "draught_first": 7.8
    }
@@ -8499,7 +8516,7 @@
    }
   ],
   "draught_m": 7.8,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Houston / Galveston / Texas City",
   "last_group": "USG"
  },
@@ -8915,7 +8932,7 @@
     "zone": "Port Arthur / Beaumont / Sabine",
     "group": "USG",
     "first": "2026-12-19T00:27:51Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 9.5,
     "draught_first": 11.6
    }
@@ -8940,7 +8957,7 @@
    }
   ],
   "draught_m": 9.5,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Port Arthur / Beaumont / Sabine",
   "last_group": "USG",
   "beam_m": 46
@@ -10657,6 +10674,14 @@
     "last": "2026-11-01T02:08:05Z",
     "draught_m": 12.1,
     "draught_first": 8.3
+   },
+   {
+    "zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
+    "group": "USG",
+    "first": "2026-12-20T22:18:40Z",
+    "last": "2026-12-20T22:18:40Z",
+    "draught_m": 12.1,
+    "draught_first": 12.1
    }
   ],
   "imo": 9938066,
@@ -10675,8 +10700,8 @@
    }
   ],
   "draught_m": 12.1,
-  "last_seen": "2026-11-01T02:08:05Z",
-  "last_zone": "Houston / Galveston / Texas City",
+  "last_seen": "2026-12-20T22:18:40Z",
+  "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
   "last_group": "USG"
  },
  "303520000": {
@@ -11077,7 +11102,7 @@
     "zone": "Port Arthur / Beaumont / Sabine",
     "group": "USG",
     "first": "2026-12-17T12:52:46Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 7.5,
     "draught_first": 8.4
    }
@@ -11094,7 +11119,7 @@
    }
   ],
   "draught_m": 7.5,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Port Arthur / Beaumont / Sabine",
   "last_group": "USG",
   "beam_m": 28
@@ -11155,7 +11180,7 @@
     "zone": "Port Arthur / Beaumont / Sabine",
     "group": "USG",
     "first": "2026-12-17T18:21:52Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 12,
     "draught_first": 8.5
    }
@@ -11200,7 +11225,7 @@
    }
   ],
   "draught_m": 12,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Port Arthur / Beaumont / Sabine",
   "last_group": "USG",
   "beam_m": 33
@@ -11595,7 +11620,7 @@
     "zone": "Port Arthur / Beaumont / Sabine",
     "group": "USG",
     "first": "2026-12-18T16:12:09Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 8.4,
     "draught_first": 9
    }
@@ -11628,7 +11653,7 @@
    }
   ],
   "draught_m": 8.4,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Port Arthur / Beaumont / Sabine",
   "last_group": "USG",
   "destination_venezuela": true,
@@ -13022,6 +13047,16 @@
     "draught_m": 8.4,
     "dest": "USPOA>VEBJV",
     "zone": "Port Arthur / Beaumont / Sabine"
+   },
+   {
+    "t": "2026-12-20T22:38:52Z",
+    "lat": 29.8224,
+    "lon": -93.956,
+    "kn": 0,
+    "status": "moored",
+    "draught_m": 8.4,
+    "dest": "USPOA>VEBJV",
+    "zone": "Port Arthur / Beaumont / Sabine"
    }
   ],
   "specs": {
@@ -13526,7 +13561,7 @@
     "zone": "Houston / Galveston / Texas City",
     "group": "USG",
     "first": "2026-12-19T06:07:37Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 8.6,
     "draught_first": 10.4
    }
@@ -13551,7 +13586,7 @@
    }
   ],
   "draught_m": 8.6,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Houston / Galveston / Texas City",
   "last_group": "USG",
   "beam_m": 32
@@ -15197,7 +15232,7 @@
     "zone": "Houston / Galveston / Texas City",
     "group": "USG",
     "first": "2026-10-30T18:49:32Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 6,
     "draught_first": 5.7
    }
@@ -15214,7 +15249,7 @@
    }
   ],
   "draught_m": 6,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Houston / Galveston / Texas City",
   "last_group": "USG",
   "beam_m": 21
@@ -19892,13 +19927,13 @@
     "zone": "Houston / Galveston / Texas City",
     "group": "USG",
     "first": "2026-12-19T00:27:51Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 12.1,
     "draught_first": 12.1
    }
   ],
   "name": "OCEANUS AURORA",
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Houston / Galveston / Texas City",
   "last_group": "USG",
   "imo": 9555008,
@@ -21622,13 +21657,13 @@
     "zone": "Houston / Galveston / Texas City",
     "group": "USG",
     "first": "2026-12-18T02:11:33Z",
-    "last": "2026-12-18T02:11:33Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 11.9,
     "draught_first": 11.9
    }
   ],
   "name": "ITHACA GAS",
-  "last_seen": "2026-12-18T02:11:33Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Houston / Galveston / Texas City",
   "last_group": "USG",
   "imo": 9987550,
@@ -27948,20 +27983,20 @@
     "zone": "Houston / Galveston / Texas City",
     "group": "USG",
     "first": "2026-11-06T15:52:47Z",
-    "last": "2026-12-19T00:27:51Z",
-    "draught_m": 7.9,
+    "last": "2026-12-20T22:18:40Z",
+    "draught_m": 11.9,
     "draught_first": null
    }
   ],
   "name": "ALBERT II",
-  "last_seen": "2026-12-19T00:27:51Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Houston / Galveston / Texas City",
   "last_group": "USG",
   "imo": 9780732,
   "type": 80,
   "length_m": 225,
   "beam_m": 36,
-  "destination": "MXTUX > USHOU",
+  "destination": "USHOU>HNOMO",
   "destinations": [
    {
     "dest": "MXTUX>USHOU",
@@ -27974,9 +28009,13 @@
    {
     "dest": "MXTUX > USHOU",
     "first": "2026-12-19T00:27:51Z"
+   },
+   {
+    "dest": "USHOU>HNOMO",
+    "first": "2026-12-20T22:18:40Z"
    }
   ],
-  "draught_m": 7.9
+  "draught_m": 11.9
  },
  "371880000": {
   "mmsi": 371880000,
@@ -31483,7 +31522,7 @@
     "zone": "Houston / Galveston / Texas City",
     "group": "USG",
     "first": "2026-11-08T13:52:35Z",
-    "last": "2026-12-08T13:07:00Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 8.8,
     "draught_first": 7.4
    }
@@ -31513,7 +31552,7 @@
    }
   ],
   "draught_m": 8.8,
-  "last_seen": "2026-12-08T13:07:00Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Houston / Galveston / Texas City",
   "last_group": "USG"
  },
@@ -33149,7 +33188,7 @@
     "zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
     "group": "USG",
     "first": "2026-12-20T18:16:42Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 11.3,
     "draught_first": 11.3
    }
@@ -33175,7 +33214,7 @@
    }
   ],
   "draught_m": 11.3,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
   "last_group": "USG",
   "destination_venezuela": true
@@ -34770,8 +34809,8 @@
     "zone": "Trinidad & Tobago",
     "group": "TT",
     "first": "2026-11-10T11:53:24Z",
-    "last": "2026-12-19T06:07:37Z",
-    "draught_m": 7.5,
+    "last": "2026-12-20T22:18:40Z",
+    "draught_m": 10.4,
     "draught_first": 7.5
    }
   ],
@@ -34780,7 +34819,7 @@
   "length_m": 180,
   "beam_m": 29,
   "name": "GREEN ONE",
-  "destination": "TTPTS",
+  "destination": "FOR ORDER",
   "destinations": [
    {
     "dest": "TTPTS",
@@ -34793,10 +34832,14 @@
    {
     "dest": "TTPTS",
     "first": "2026-12-17T22:45:26Z"
+   },
+   {
+    "dest": "FOR ORDER",
+    "first": "2026-12-20T22:18:40Z"
    }
   ],
-  "draught_m": 7.5,
-  "last_seen": "2026-12-19T06:07:37Z",
+  "draught_m": 10.4,
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Trinidad & Tobago",
   "last_group": "TT"
  },
@@ -36671,6 +36714,14 @@
     "last": "2026-11-13T13:10:11Z",
     "draught_m": 9.4,
     "draught_first": 9.4
+   },
+   {
+    "zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
+    "group": "USG",
+    "first": "2026-12-20T22:18:40Z",
+    "last": "2026-12-20T22:18:40Z",
+    "draught_m": 9.4,
+    "draught_first": 9.4
    }
   ],
   "imo": 9770945,
@@ -36686,8 +36737,8 @@
    }
   ],
   "draught_m": 9.4,
-  "last_seen": "2026-11-13T13:10:11Z",
-  "last_zone": "Gulf of Mexico offshore (lightering)",
+  "last_seen": "2026-12-20T22:18:40Z",
+  "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
   "last_group": "USG"
  },
  "636021206": {
@@ -38528,7 +38579,7 @@
     "zone": "Houston / Galveston / Texas City",
     "group": "USG",
     "first": "2026-11-13T14:55:22Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 8.6,
     "draught_first": 8.4
    }
@@ -38554,7 +38605,7 @@
    }
   ],
   "draught_m": 8.6,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Houston / Galveston / Texas City",
   "last_group": "USG"
  },
@@ -39726,6 +39777,14 @@
     "last": "2026-12-17T12:52:46Z",
     "draught_m": 6.9,
     "draught_first": 6.2
+   },
+   {
+    "zone": "Corpus Christi",
+    "group": "USG",
+    "first": "2026-12-20T22:18:40Z",
+    "last": "2026-12-20T22:18:40Z",
+    "draught_m": 8.9,
+    "draught_first": 8.9
    }
   ],
   "imo": 9432969,
@@ -39733,7 +39792,7 @@
   "length_m": 122,
   "beam_m": 21,
   "name": "STOLT SAKURA",
-  "destination": "US CRP",
+  "destination": "MX ALTAMIRA",
   "destinations": [
    {
     "dest": "US HOU",
@@ -39742,11 +39801,15 @@
    {
     "dest": "US CRP",
     "first": "2026-12-17T12:52:46Z"
+   },
+   {
+    "dest": "MX ALTAMIRA",
+    "first": "2026-12-20T22:18:40Z"
    }
   ],
-  "draught_m": 6.9,
-  "last_seen": "2026-12-17T12:52:46Z",
-  "last_zone": "Houston / Galveston / Texas City",
+  "draught_m": 8.9,
+  "last_seen": "2026-12-20T22:18:40Z",
+  "last_zone": "Corpus Christi",
   "last_group": "USG"
  },
  "352001501": {
@@ -39943,8 +40006,8 @@
     "zone": "Port Arthur / Beaumont / Sabine",
     "group": "USG",
     "first": "2026-12-19T06:07:37Z",
-    "last": "2026-12-20T06:12:11Z",
-    "draught_m": 9.5,
+    "last": "2026-12-20T22:18:40Z",
+    "draught_m": 11.1,
     "draught_first": 9.5
    }
   ],
@@ -39953,7 +40016,7 @@
   "length_m": 290,
   "beam_m": 46,
   "name": "UMM AL SHUBRUM",
-  "destination": "USNSS",
+  "destination": "FOR ORDERS",
   "destinations": [
    {
     "dest": "CALCASIEU PASS",
@@ -39962,10 +40025,14 @@
    {
     "dest": "USNSS",
     "first": "2026-12-18T21:06:27Z"
+   },
+   {
+    "dest": "FOR ORDERS",
+    "first": "2026-12-20T22:18:40Z"
    }
   ],
-  "draught_m": 9.5,
-  "last_seen": "2026-12-20T06:12:11Z",
+  "draught_m": 11.1,
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Port Arthur / Beaumont / Sabine",
   "last_group": "USG"
  },
@@ -44408,7 +44475,7 @@
     "zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
     "group": "USG",
     "first": "2026-12-20T18:16:42Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 10,
     "draught_first": 10
    }
@@ -44426,7 +44493,7 @@
    }
   ],
   "draught_m": 10,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
   "last_group": "USG"
  },
@@ -45134,7 +45201,7 @@
     "zone": "Port Arthur / Beaumont / Sabine",
     "group": "USG",
     "first": "2026-12-16T23:58:43Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 12.2,
     "draught_first": 7.6
    }
@@ -45160,7 +45227,7 @@
    }
   ],
   "draught_m": 12.2,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Port Arthur / Beaumont / Sabine",
   "last_group": "USG"
  },
@@ -51824,7 +51891,7 @@
     "zone": "Port Arthur / Beaumont / Sabine",
     "group": "USG",
     "first": "2026-12-15T12:36:52Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 6.6,
     "draught_first": 11.4
    }
@@ -51842,7 +51909,7 @@
    }
   ],
   "draught_m": 6.6,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Port Arthur / Beaumont / Sabine",
   "last_group": "USG"
  },
@@ -52708,7 +52775,7 @@
     "zone": "Houston / Galveston / Texas City",
     "group": "USG",
     "first": "2026-12-17T05:42:03Z",
-    "last": "2026-12-18T21:06:27Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 8.5,
     "draught_first": 8.3
    }
@@ -52730,7 +52797,7 @@
    }
   ],
   "draught_m": 8.5,
-  "last_seen": "2026-12-18T21:06:27Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Houston / Galveston / Texas City",
   "last_group": "USG"
  },
@@ -53266,13 +53333,13 @@
     "zone": "Port Arthur / Beaumont / Sabine",
     "group": "USG",
     "first": "2026-12-20T06:12:11Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 8.4,
     "draught_first": 8.4
    }
   ],
   "name": "STI MIRACLE",
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Port Arthur / Beaumont / Sabine",
   "last_group": "USG",
   "imo": 9833591,
@@ -55060,8 +55127,8 @@
     "zone": "Houston / Galveston / Texas City",
     "group": "USG",
     "first": "2026-12-15T12:36:52Z",
-    "last": "2026-12-16T06:30:10Z",
-    "draught_m": 11.8,
+    "last": "2026-12-20T22:18:40Z",
+    "draught_m": 7.9,
     "draught_first": 12
    }
   ],
@@ -55070,15 +55137,19 @@
   "length_m": 183,
   "beam_m": 32,
   "name": "BOW OLYMPUS",
-  "destination": "USHOU",
+  "destination": "USCRP",
   "destinations": [
    {
     "dest": "USHOU",
     "first": "2026-12-15T12:36:52Z"
+   },
+   {
+    "dest": "USCRP",
+    "first": "2026-12-20T22:18:40Z"
    }
   ],
-  "draught_m": 11.8,
-  "last_seen": "2026-12-16T06:30:10Z",
+  "draught_m": 7.9,
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Houston / Galveston / Texas City",
   "last_group": "USG"
  },
@@ -55474,8 +55545,8 @@
     "zone": "Houston / Galveston / Texas City",
     "group": "USG",
     "first": "2026-12-16T17:54:42Z",
-    "last": "2026-12-17T22:45:26Z",
-    "draught_m": 9,
+    "last": "2026-12-20T22:18:40Z",
+    "draught_m": 9.2,
     "draught_first": 7.7
    }
   ],
@@ -55484,7 +55555,7 @@
   "length_m": 179,
   "beam_m": 28,
   "name": "SFL BONAIRE",
-  "destination": "HOUSTON STOLT3",
+  "destination": "HOUSTON ITC",
   "destinations": [
    {
     "dest": "HOUSTON LBC3",
@@ -55493,10 +55564,14 @@
    {
     "dest": "HOUSTON STOLT3",
     "first": "2026-12-17T22:45:26Z"
+   },
+   {
+    "dest": "HOUSTON ITC",
+    "first": "2026-12-20T22:18:40Z"
    }
   ],
-  "draught_m": 9,
-  "last_seen": "2026-12-17T22:45:26Z",
+  "draught_m": 9.2,
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Houston / Galveston / Texas City",
   "last_group": "USG"
  },
@@ -55508,13 +55583,13 @@
     "zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
     "group": "USG",
     "first": "2026-12-16T17:54:42Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 11.9,
     "draught_first": null
    }
   ],
   "name": "BATANGAS STAR",
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
   "last_group": "USG",
   "imo": 9346433,
@@ -55626,13 +55701,13 @@
     "zone": "Port Arthur / Beaumont / Sabine",
     "group": "USG",
     "first": "2026-12-20T06:12:11Z",
-    "last": "2026-12-20T06:12:11Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 7.3,
     "draught_first": 7.3
    }
   ],
   "name": "VIRGEN DE LA AURORA",
-  "last_seen": "2026-12-20T06:12:11Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Port Arthur / Beaumont / Sabine",
   "last_group": "USG",
   "imo": 9667930,
@@ -55910,7 +55985,7 @@
     "zone": "Port Arthur / Beaumont / Sabine",
     "group": "USG",
     "first": "2026-12-17T12:52:46Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 8.6,
     "draught_first": 8.5
    }
@@ -55928,7 +56003,7 @@
    }
   ],
   "draught_m": 8.6,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Port Arthur / Beaumont / Sabine",
   "last_group": "USG"
  },
@@ -56024,7 +56099,7 @@
     "zone": "Port Arthur / Beaumont / Sabine",
     "group": "USG",
     "first": "2026-12-20T18:16:42Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 11.6,
     "draught_first": 11.6
    }
@@ -56046,7 +56121,7 @@
    }
   ],
   "draught_m": 11.6,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Port Arthur / Beaumont / Sabine",
   "last_group": "USG"
  },
@@ -56276,8 +56351,8 @@
     "zone": "Port Arthur / Beaumont / Sabine",
     "group": "USG",
     "first": "2026-12-17T22:45:26Z",
-    "last": "2026-12-20T18:16:42Z",
-    "draught_m": 8.1,
+    "last": "2026-12-20T22:18:40Z",
+    "draught_m": 12,
     "draught_first": 8.1
    }
   ],
@@ -56286,15 +56361,19 @@
   "length_m": 225,
   "beam_m": 36,
   "name": "SHAAMIT",
-  "destination": "USNDX",
+  "destination": "IDBLL",
   "destinations": [
    {
     "dest": "USNDX",
     "first": "2026-12-17T22:45:26Z"
+   },
+   {
+    "dest": "IDBLL",
+    "first": "2026-12-20T22:18:40Z"
    }
   ],
-  "draught_m": 8.1,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "draught_m": 12,
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Port Arthur / Beaumont / Sabine",
   "last_group": "USG"
  },
@@ -56306,7 +56385,7 @@
     "zone": "Houston / Galveston / Texas City",
     "group": "USG",
     "first": "2026-12-18T02:11:33Z",
-    "last": "2026-12-20T06:12:11Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 8.8,
     "draught_first": 8.8
    }
@@ -56324,7 +56403,7 @@
    }
   ],
   "draught_m": 8.8,
-  "last_seen": "2026-12-20T06:12:11Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Houston / Galveston / Texas City",
   "last_group": "USG"
  },
@@ -56366,7 +56445,7 @@
     "zone": "Port Arthur / Beaumont / Sabine",
     "group": "USG",
     "first": "2026-12-18T02:11:33Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 12.1,
     "draught_first": 9.3
    }
@@ -56388,7 +56467,7 @@
    }
   ],
   "draught_m": 12.1,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Port Arthur / Beaumont / Sabine",
   "last_group": "USG"
  },
@@ -56499,7 +56578,7 @@
     "zone": "Trinidad & Tobago",
     "group": "TT",
     "first": "2026-12-18T16:12:09Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 10,
     "draught_first": 9.8
    }
@@ -56517,7 +56596,7 @@
    }
   ],
   "draught_m": 10,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Trinidad & Tobago",
   "last_group": "TT"
  },
@@ -56545,13 +56624,13 @@
     "zone": "Port Arthur / Beaumont / Sabine",
     "group": "USG",
     "first": "2026-12-20T18:16:42Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 9.2,
     "draught_first": 9.2
    }
   ],
   "name": "ALICANTE",
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Port Arthur / Beaumont / Sabine",
   "last_group": "USG",
   "imo": 9527855,
@@ -56673,13 +56752,13 @@
     "zone": "Houston / Galveston / Texas City",
     "group": "USG",
     "first": "2026-12-19T13:09:21Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 8.5,
     "draught_first": 8.5
    }
   ],
   "name": "KOURION",
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Houston / Galveston / Texas City",
   "last_group": "USG",
   "imo": 9516258,
@@ -56741,7 +56820,7 @@
     "zone": "Port Arthur / Beaumont / Sabine",
     "group": "USG",
     "first": "2026-12-20T06:12:11Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 10,
     "draught_first": 10
    }
@@ -56763,7 +56842,7 @@
    }
   ],
   "draught_m": 10,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Port Arthur / Beaumont / Sabine",
   "last_group": "USG"
  },
@@ -56805,7 +56884,7 @@
     "zone": "Houston / Galveston / Texas City",
     "group": "USG",
     "first": "2026-12-19T00:27:51Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 13.4,
     "draught_first": 9.5
    }
@@ -56827,7 +56906,7 @@
    }
   ],
   "draught_m": 13.4,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Houston / Galveston / Texas City",
   "last_group": "USG"
  },
@@ -56839,7 +56918,7 @@
     "zone": "Houston / Galveston / Texas City",
     "group": "USG",
     "first": "2026-12-19T00:27:51Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 5.3,
     "draught_first": 5.3
    }
@@ -56857,7 +56936,7 @@
    }
   ],
   "draught_m": 5.3,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Houston / Galveston / Texas City",
   "last_group": "USG"
  },
@@ -56869,7 +56948,7 @@
     "zone": "Corpus Christi",
     "group": "USG",
     "first": "2026-12-19T00:27:51Z",
-    "last": "2026-12-19T00:27:51Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 12,
     "draught_first": 12
    }
@@ -56887,7 +56966,7 @@
    }
   ],
   "draught_m": 12,
-  "last_seen": "2026-12-19T00:27:51Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Corpus Christi",
   "last_group": "USG"
  },
@@ -56899,7 +56978,7 @@
     "zone": "Port Arthur / Beaumont / Sabine",
     "group": "USG",
     "first": "2026-12-19T00:27:51Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 8.9,
     "draught_first": 8.9
    }
@@ -56917,7 +56996,7 @@
    }
   ],
   "draught_m": 8.9,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Port Arthur / Beaumont / Sabine",
   "last_group": "USG"
  },
@@ -56975,7 +57054,7 @@
     "zone": "Port Arthur / Beaumont / Sabine",
     "group": "USG",
     "first": "2026-12-20T18:16:42Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 11.8,
     "draught_first": 11.8
    }
@@ -56997,7 +57076,7 @@
    }
   ],
   "draught_m": 11.8,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Port Arthur / Beaumont / Sabine",
   "last_group": "USG"
  },
@@ -57017,7 +57096,7 @@
     "zone": "Port Arthur / Beaumont / Sabine",
     "group": "USG",
     "first": "2026-12-19T13:09:21Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 9.1,
     "draught_first": 9.2
    }
@@ -57035,7 +57114,7 @@
    }
   ],
   "draught_m": 9.1,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Port Arthur / Beaumont / Sabine",
   "last_group": "USG"
  },
@@ -57239,7 +57318,7 @@
     "zone": "Port Arthur / Beaumont / Sabine",
     "group": "USG",
     "first": "2026-12-20T18:16:42Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 11.5,
     "draught_first": 11.5
    }
@@ -57257,7 +57336,7 @@
    }
   ],
   "draught_m": 11.5,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Port Arthur / Beaumont / Sabine",
   "last_group": "USG"
  },
@@ -57269,7 +57348,7 @@
     "zone": "Port Arthur / Beaumont / Sabine",
     "group": "USG",
     "first": "2026-12-20T06:12:11Z",
-    "last": "2026-12-20T06:12:11Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 8.8,
     "draught_first": 8.8
    }
@@ -57287,7 +57366,7 @@
    }
   ],
   "draught_m": 8.8,
-  "last_seen": "2026-12-20T06:12:11Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Port Arthur / Beaumont / Sabine",
   "last_group": "USG"
  },
@@ -57359,7 +57438,7 @@
     "zone": "Houston / Galveston / Texas City",
     "group": "USG",
     "first": "2026-12-20T18:16:42Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 7.5,
     "draught_first": 7.5
    }
@@ -57377,7 +57456,7 @@
    }
   ],
   "draught_m": 7.5,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Houston / Galveston / Texas City",
   "last_group": "USG"
  },
@@ -57389,7 +57468,7 @@
     "zone": "Houston / Galveston / Texas City",
     "group": "USG",
     "first": "2026-12-20T18:16:42Z",
-    "last": "2026-12-20T18:16:42Z",
+    "last": "2026-12-20T22:18:40Z",
     "draught_m": 6.8,
     "draught_first": 6.8
    }
@@ -57407,8 +57486,169 @@
    }
   ],
   "draught_m": 6.8,
-  "last_seen": "2026-12-20T18:16:42Z",
+  "last_seen": "2026-12-20T22:18:40Z",
   "last_zone": "Houston / Galveston / Texas City",
+  "last_group": "USG"
+ },
+ "538004150": {
+  "mmsi": 538004150,
+  "first_seen": "2026-12-20T22:18:40Z",
+  "visits": [
+   {
+    "zone": "Corpus Christi",
+    "group": "USG",
+    "first": "2026-12-20T22:18:40Z",
+    "last": "2026-12-20T22:18:40Z",
+    "draught_m": 7,
+    "draught_first": 7
+   }
+  ],
+  "imo": 9425564,
+  "type": 80,
+  "length_m": 183,
+  "beam_m": 32,
+  "name": "EMERALD EXPRESS",
+  "destination": "USCRP",
+  "destinations": [
+   {
+    "dest": "USCRP",
+    "first": "2026-12-20T22:18:40Z"
+   }
+  ],
+  "draught_m": 7,
+  "last_seen": "2026-12-20T22:18:40Z",
+  "last_zone": "Corpus Christi",
+  "last_group": "USG"
+ },
+ "249256000": {
+  "mmsi": 249256000,
+  "first_seen": "2026-12-20T22:18:40Z",
+  "visits": [
+   {
+    "zone": "Houston / Galveston / Texas City",
+    "group": "USG",
+    "first": "2026-12-20T22:18:40Z",
+    "last": "2026-12-20T22:18:40Z",
+    "draught_m": 7.5,
+    "draught_first": 7.5
+   }
+  ],
+  "imo": 9738246,
+  "type": 80,
+  "length_m": 180,
+  "beam_m": 28,
+  "name": "LUIGI GALVANI",
+  "draught_m": 7.5,
+  "last_seen": "2026-12-20T22:18:40Z",
+  "last_zone": "Houston / Galveston / Texas City",
+  "last_group": "USG"
+ },
+ "538006975": {
+  "mmsi": 538006975,
+  "first_seen": "2026-12-20T22:18:40Z",
+  "visits": [
+   {
+    "zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
+    "group": "USG",
+    "first": "2026-12-20T22:18:40Z",
+    "last": "2026-12-20T22:18:40Z",
+    "draught_m": null,
+    "draught_first": null
+   }
+  ],
+  "name": "ETHANE EMERALD",
+  "last_seen": "2026-12-20T22:18:40Z",
+  "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
+  "last_group": "USG"
+ },
+ "235007440": {
+  "mmsi": 235007440,
+  "first_seen": "2026-12-20T22:18:40Z",
+  "visits": [
+   {
+    "zone": "Trinidad & Tobago",
+    "group": "TT",
+    "first": "2026-12-20T22:18:40Z",
+    "last": "2026-12-20T22:18:40Z",
+    "draught_m": 4.7,
+    "draught_first": 4.7
+   }
+  ],
+  "imo": 9285328,
+  "type": 89,
+  "length_m": 127,
+  "beam_m": 20,
+  "name": "VERONICA PG",
+  "destination": "TT CHA",
+  "destinations": [
+   {
+    "dest": "TT CHA",
+    "first": "2026-12-20T22:18:40Z"
+   }
+  ],
+  "draught_m": 4.7,
+  "last_seen": "2026-12-20T22:18:40Z",
+  "last_zone": "Trinidad & Tobago",
+  "last_group": "TT"
+ },
+ "477100500": {
+  "mmsi": 477100500,
+  "first_seen": "2026-12-20T22:18:40Z",
+  "visits": [
+   {
+    "zone": "Houston / Galveston / Texas City",
+    "group": "USG",
+    "first": "2026-12-20T22:18:40Z",
+    "last": "2026-12-20T22:18:40Z",
+    "draught_m": 8,
+    "draught_first": 8
+   }
+  ],
+  "imo": 9752723,
+  "type": 80,
+  "length_m": 230,
+  "beam_m": 36,
+  "name": "GAS SCORPIO",
+  "destination": "US HOU",
+  "destinations": [
+   {
+    "dest": "US HOU",
+    "first": "2026-12-20T22:18:40Z"
+   }
+  ],
+  "draught_m": 8,
+  "last_seen": "2026-12-20T22:18:40Z",
+  "last_zone": "Houston / Galveston / Texas City",
+  "last_group": "USG"
+ },
+ "538012269": {
+  "mmsi": 538012269,
+  "first_seen": "2026-12-20T22:18:40Z",
+  "visits": [
+   {
+    "zone": "Lake Charles",
+    "group": "USG",
+    "first": "2026-12-20T22:18:40Z",
+    "last": "2026-12-20T22:18:40Z",
+    "draught_m": 9.4,
+    "draught_first": 9.4
+   }
+  ],
+  "imo": 9997634,
+  "type": 80,
+  "length_m": 295,
+  "beam_m": 46,
+  "name": "VENTURE MANATEE",
+  "destination": "FOR ORDERS",
+  "destinations": [
+   {
+    "dest": "FOR ORDERS",
+    "first": "2026-12-20T22:18:40Z"
+   }
+  ],
+  "draught_m": 9.4,
+  "last_seen": "2026-12-20T22:18:40Z",
+  "last_zone": "Lake Charles",
   "last_group": "USG"
  }
 }
