@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:52:30Z",
+ "updated": "2026-12-20T06:12:11Z",
  "method": "Built only from public AIS. Each stage is evidence, not proof: free AIS misses ships near Venezuela, and draught is entered by the crew. Official checks (customs, EIA) are added in the Cargo Ledger.",
  "passports": [
   {
@@ -35,7 +35,7 @@
     "manager": "Ionic Tankers Mgt Inc (Greece)",
     "class": "ABS"
    },
-   "destination_now": "VEBJV>USCPOA",
+   "destination_now": "USPOA>VEBJV",
    "destinations": [
     {
      "dest": "VEBJV<USBPT",
@@ -52,9 +52,13 @@
     {
      "dest": "VEBJV>USCPOA",
      "first": "2026-12-17T22:45:26Z"
+    },
+    {
+     "dest": "USPOA>VEBJV",
+     "first": "2026-12-20T06:12:11Z"
     }
    ],
-   "last_seen": "2026-12-19T13:09:21Z",
+   "last_seen": "2026-12-20T06:12:11Z",
    "last_zone": "Port Arthur / Beaumont / Sabine",
    "stages": [
     {

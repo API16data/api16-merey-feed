@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:52:30Z",
+ "updated": "2026-12-20T06:12:11Z",
  "note": "Probable links from public AIS, not confirmed cargoes.",
  "tankers": [
   {
@@ -9,8 +9,8 @@
    "length_m": 250,
    "why": "AIS destination is a Venezuelan port",
    "last_zone": "Port Arthur / Beaumont / Sabine",
-   "last_seen": "2026-12-19T13:09:21Z",
-   "destination": "VEBJV>USCPOA",
+   "last_seen": "2026-12-20T06:12:11Z",
+   "destination": "USPOA>VEBJV",
    "arrived_us_gulf": false,
    "us_gulf_port": null,
    "us_gulf_first_seen": null,
