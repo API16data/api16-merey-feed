@@ -1,12 +1,20 @@
 {
- "updated": "2026-12-21T08:46:32Z",
+ "updated": "2026-12-21T18:52:43Z",
  "window_days": 30,
- "arrivals": 1,
- "est_kbbl": 300,
- "est_kbd": 10,
+ "arrivals": 2,
+ "est_kbbl": 600,
+ "est_kbd": 20,
  "tracking_since": "2026-10-27T04:04:40Z",
  "method": "Tankers seen in Venezuelan or ABC waters that later reach a US Gulf zone, times a cargo size estimated from vessel length. Free AIS misses many ships near Venezuela, so this is a lower bound.",
  "list": [
+  {
+   "name": "STENA PROMISE",
+   "imo": 9923748,
+   "us_gulf_port": "Port Arthur / Beaumont / Sabine",
+   "us_gulf_first_seen": "2026-12-21T18:52:43Z",
+   "est_cargo_kbbl": 300,
+   "length_m": 186
+  },
   {
    "name": "ELKA DELPHI",
    "imo": 9705902,

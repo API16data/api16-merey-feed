@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:46:32Z",
+ "updated": "2026-12-21T18:52:43Z",
  "method": "Built only from public AIS. Each stage is evidence, not proof: free AIS misses ships near Venezuela, and draught is entered by the crew. Official checks (customs, EIA) are added in the Cargo Ledger.",
  "passports": [
   {
@@ -536,6 +536,74 @@
    ]
   },
   {
+   "id": "AIS-210144000-2026-10-27",
+   "mmsi": 210144000,
+   "imo": 9923748,
+   "name": "STENA PROMISE",
+   "length_m": 186,
+   "status": "arrived",
+   "stages_done": 2,
+   "stages_total": 5,
+   "est_cargo_kbbl": null,
+   "est_cargo": null,
+   "partial_load": false,
+   "specs": null,
+   "destination_now": "FRBOD>USBPT",
+   "destinations": [
+    {
+     "dest": "NLRTM>TTCHA",
+     "first": "2026-10-29T05:22:32Z"
+    },
+    {
+     "dest": "TTCHA>TTPTS",
+     "first": "2026-10-29T09:54:39Z"
+    },
+    {
+     "dest": "TTPTS-BEGNE",
+     "first": "2026-10-30T19:50:22Z"
+    },
+    {
+     "dest": "FRBOD>USBPT",
+     "first": "2026-12-21T18:52:43Z"
+    }
+   ],
+   "last_seen": "2026-12-21T18:52:43Z",
+   "last_zone": "Port Arthur / Beaumont / Sabine",
+   "stages": [
+    {
+     "stage": "Venezuelan origin",
+     "done": true,
+     "partial": false,
+     "time": "2026-10-27T12:50:55Z",
+     "detail": "seen at Venezuelan waters (other)"
+    },
+    {
+     "stage": "Departed loaded",
+     "done": false,
+     "time": "2026-10-27T12:50:55Z",
+     "detail": "draught 8.2 m vs ~9.7 m laden mark"
+    },
+    {
+     "stage": "Crossed a Caribbean gate",
+     "done": false,
+     "time": null,
+     "detail": "not seen yet"
+    },
+    {
+     "stage": "Arrived at the U.S. Gulf",
+     "done": true,
+     "time": "2026-12-21T18:52:43Z",
+     "detail": "Port Arthur / Beaumont / Sabine"
+    },
+    {
+     "stage": "Discharged",
+     "done": false,
+     "time": null,
+     "detail": "no draught drop seen yet"
+    }
+   ]
+  },
+  {
    "id": "AIS-240834000-2026-11-23",
    "mmsi": 240834000,
    "imo": 9412103,
@@ -563,8 +631,8 @@
      "first": "2026-12-16T23:58:43Z"
     }
    ],
-   "last_seen": "2026-12-21T08:46:32Z",
-   "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
+   "last_seen": "2026-12-21T18:52:43Z",
+   "last_zone": "Port Arthur / Beaumont / Sabine",
    "stages": [
     {
      "stage": "Venezuelan origin",
