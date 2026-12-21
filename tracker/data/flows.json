@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:42:10Z",
+ "updated": "2026-12-21T22:50:25Z",
  "method": "Voyages from Venezuelan crude terminals to U.S. refining ports by large tankers (Global Fishing Watch port visits + API16 AIS). Volumes are estimates (+-20%) from draught or typical loads, checked each month against EIA and U.S. customs.",
  "attribution": "Port visits: Powered by Global Fishing Watch.",
  "months": [
@@ -221,24 +221,76 @@
   },
   {
    "month": "2026-12",
-   "high_n": 11,
-   "high_kbbl": 6260,
+   "high_n": 13,
+   "high_kbbl": 7570,
    "possible_n": 0,
    "possible_kbbl": 0,
-   "high_kbd": 202,
-   "with_possible_kbd": 202,
+   "high_kbd": 244,
+   "with_possible_kbd": 244,
    "eia_monthly_kbd": null,
    "eia_weekly_kbd": 310,
    "customs_kbd": null,
    "official_kbd": 310,
-   "coverage": 0.65,
-   "coverage_with_possible": 0.65,
+   "coverage": 0.79,
+   "coverage_with_possible": 0.79,
    "complete": false,
    "usd_per_bbl": null,
    "high_value_usd": null
   }
  ],
  "voyages": [
+  {
+   "vessel_id": "bcc71696c-cc89-ee07-3cc4-7b9d69bbb4c5",
+   "from_ll": [
+    10.7677,
+    -71.5818
+   ],
+   "to_ll": [
+    29.4602,
+    -89.6243
+   ],
+   "name": "MEDITERRANEANVOYAGER",
+   "mmsi": "311000863",
+   "imo": "9857858",
+   "length_m": 235.72412060606067,
+   "gt": 56098.71333518232,
+   "from_port": "PUERTO MIRANDA",
+   "terminal": "Lake Maracaibo",
+   "left": "2026-12-11T19:53:20.000Z",
+   "to_port": "STEUTSPASS",
+   "arrived": "2026-12-17T18:46:46.000Z",
+   "confidence": "high",
+   "est_kbbl": 360,
+   "est_low": 288,
+   "est_high": 432,
+   "method": "typical Lake Maracaibo load (~9.4 m)"
+  },
+  {
+   "vessel_id": "c9fc04b1d-d0af-3e0a-02d4-e7a060ef42db",
+   "from_ll": [
+    10.2072,
+    -64.8081
+   ],
+   "to_ll": [
+    29.243,
+    -93.6906
+   ],
+   "name": "PEGASUS",
+   "mmsi": "240834000",
+   "imo": "9412103",
+   "length_m": 252.05977333333328,
+   "gt": 79890,
+   "from_port": "JOSE VENEZUELA",
+   "terminal": "Jose / Puerto La Cruz",
+   "left": "2026-12-04T21:35:38.000Z",
+   "to_port": "PORT ARTHUR",
+   "arrived": "2026-12-17T00:24:59.000Z",
+   "confidence": "high",
+   "est_kbbl": 950,
+   "est_low": 760,
+   "est_high": 1140,
+   "method": "typical full load for the ship size"
+  },
   {
    "vessel_id": "9af2deb58-8703-d559-4866-0eb50418c77b",
    "from_ll": [
@@ -304,7 +356,7 @@
    "name": "PRUDENT WARRIOR",
    "mmsi": "241485000",
    "imo": "9753545",
-   "length_m": 230.54636,
+   "length_m": 274,
    "gt": 81287,
    "from_port": "JOSE",
    "terminal": "Jose / Puerto La Cruz",
@@ -486,7 +538,7 @@
    "name": "LEO SUN",
    "mmsi": "636016127",
    "imo": "9457608",
-   "length_m": 241.63117333333344,
+   "length_m": 233.7205333333333,
    "gt": 59180,
    "from_port": "JOSE VENEZUELA",
    "terminal": "Jose / Puerto La Cruz",
@@ -590,7 +642,7 @@
    "name": "ADVANTAGE ATOM",
    "mmsi": "538006198",
    "imo": "9472622",
-   "length_m": 268.53593333333333,
+   "length_m": 232.36035466666664,
    "gt": 61336,
    "from_port": "ARUBA",
    "terminal": "Caribbean hub",
@@ -1110,7 +1162,7 @@
    "name": "ADVANTAGE ATOM",
    "mmsi": "538006198",
    "imo": "9472622",
-   "length_m": 268.53593333333333,
+   "length_m": 232.36035466666664,
    "gt": 61336,
    "from_port": "JOSE",
    "terminal": "Jose / Puerto La Cruz",
@@ -1526,7 +1578,7 @@
    "name": "PRUDENT WARRIOR",
    "mmsi": "241485000",
    "imo": "9753545",
-   "length_m": 230.54636,
+   "length_m": 274,
    "gt": 81287,
    "from_port": "VE JOT",
    "terminal": "Jose / Puerto La Cruz",
@@ -1578,7 +1630,7 @@
    "name": "NISSOS CHRISTIANA",
    "mmsi": "241359000",
    "imo": "9694658",
-   "length_m": 227.73910000000012,
+   "length_m": 291.6476400000001,
    "gt": 62832,
    "from_port": "BULLENBAY",
    "terminal": "Caribbean hub",
