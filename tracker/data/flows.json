@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:50:25Z",
+ "updated": "2026-12-22T21:10:34Z",
  "method": "Voyages from Venezuelan crude terminals to U.S. refining ports by large tankers (Global Fishing Watch port visits + API16 AIS). Volumes are estimates (+-20%) from draught or typical loads, checked each month against EIA and U.S. customs.",
  "attribution": "Port visits: Powered by Global Fishing Watch.",
  "months": [
@@ -221,24 +221,50 @@
   },
   {
    "month": "2026-12",
-   "high_n": 13,
-   "high_kbbl": 7570,
+   "high_n": 14,
+   "high_kbbl": 8220,
    "possible_n": 0,
    "possible_kbbl": 0,
-   "high_kbd": 244,
-   "with_possible_kbd": 244,
+   "high_kbd": 265,
+   "with_possible_kbd": 265,
    "eia_monthly_kbd": null,
    "eia_weekly_kbd": 310,
    "customs_kbd": null,
    "official_kbd": 310,
-   "coverage": 0.79,
-   "coverage_with_possible": 0.79,
+   "coverage": 0.85,
+   "coverage_with_possible": 0.85,
    "complete": false,
    "usd_per_bbl": null,
    "high_value_usd": null
   }
  ],
  "voyages": [
+  {
+   "vessel_id": "ef0666b3e-e810-164f-946e-a4a48eeb249b",
+   "from_ll": [
+    10.2044,
+    -64.826
+   ],
+   "to_ll": [
+    29.4602,
+    -89.6243
+   ],
+   "name": "COBALT SUN",
+   "mmsi": "636019387",
+   "imo": "9814428",
+   "length_m": 229.75805599999993,
+   "gt": 60138.734932929714,
+   "from_port": "JOSE VENEZUELA",
+   "terminal": "Jose / Puerto La Cruz",
+   "left": "2026-12-10T18:40:41.000Z",
+   "to_port": "STEUTSPASS",
+   "arrived": "2026-12-17T19:07:36.000Z",
+   "confidence": "high",
+   "est_kbbl": 650,
+   "est_low": 520,
+   "est_high": 780,
+   "method": "typical full load for the ship size"
+  },
   {
    "vessel_id": "bcc71696c-cc89-ee07-3cc4-7b9d69bbb4c5",
    "from_ll": [
@@ -538,7 +564,7 @@
    "name": "LEO SUN",
    "mmsi": "636016127",
    "imo": "9457608",
-   "length_m": 233.7205333333333,
+   "length_m": 241.63117333333344,
    "gt": 59180,
    "from_port": "JOSE VENEZUELA",
    "terminal": "Jose / Puerto La Cruz",
@@ -1630,7 +1656,7 @@
    "name": "NISSOS CHRISTIANA",
    "mmsi": "241359000",
    "imo": "9694658",
-   "length_m": 291.6476400000001,
+   "length_m": 227.73910000000012,
    "gt": 62832,
    "from_port": "BULLENBAY",
    "terminal": "Caribbean hub",
