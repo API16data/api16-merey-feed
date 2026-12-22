@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:52:43Z",
+ "updated": "2026-12-22T01:20:50Z",
  "method": "Built only from public AIS. Each stage is evidence, not proof: free AIS misses ships near Venezuela, and draught is entered by the crew. Official checks (customs, EIA) are added in the Cargo Ledger.",
  "passports": [
   {
@@ -567,7 +567,7 @@
      "first": "2026-12-21T18:52:43Z"
     }
    ],
-   "last_seen": "2026-12-21T18:52:43Z",
+   "last_seen": "2026-12-22T01:20:50Z",
    "last_zone": "Port Arthur / Beaumont / Sabine",
    "stages": [
     {
@@ -631,7 +631,7 @@
      "first": "2026-12-16T23:58:43Z"
     }
    ],
-   "last_seen": "2026-12-21T18:52:43Z",
+   "last_seen": "2026-12-22T01:20:50Z",
    "last_zone": "Port Arthur / Beaumont / Sabine",
    "stages": [
     {
@@ -1385,6 +1385,74 @@
    ]
   },
   {
+   "id": "AIS-215460000-2026-12-18",
+   "mmsi": 215460000,
+   "imo": 9395745,
+   "name": "WISBY BARBADOS",
+   "length_m": 122,
+   "status": "watching",
+   "stages_done": 1,
+   "stages_total": 5,
+   "est_cargo_kbbl": null,
+   "est_cargo": null,
+   "partial_load": false,
+   "specs": null,
+   "destination_now": "TT PTP",
+   "destinations": [
+    {
+     "dest": "TT PTP",
+     "first": "2026-11-02T18:57:30Z"
+    },
+    {
+     "dest": "TT POS",
+     "first": "2026-11-05T22:51:05Z"
+    },
+    {
+     "dest": "VC KTN",
+     "first": "2026-11-07T11:42:34Z"
+    },
+    {
+     "dest": "TT PTP",
+     "first": "2026-11-15T09:49:50Z"
+    }
+   ],
+   "last_seen": "2026-12-22T01:20:50Z",
+   "last_zone": "Trinidad & Tobago",
+   "stages": [
+    {
+     "stage": "Venezuelan origin",
+     "done": true,
+     "partial": false,
+     "time": "2026-12-18T09:27:05Z",
+     "detail": "seen at Venezuelan waters (other)"
+    },
+    {
+     "stage": "Departed loaded",
+     "done": false,
+     "time": "2026-12-18T21:06:27Z",
+     "detail": "draught 5 m vs ~6.3 m laden mark"
+    },
+    {
+     "stage": "Crossed a Caribbean gate",
+     "done": false,
+     "time": null,
+     "detail": "not seen yet"
+    },
+    {
+     "stage": "Arrived at the U.S. Gulf",
+     "done": false,
+     "time": null,
+     "detail": "not seen yet"
+    },
+    {
+     "stage": "Discharged",
+     "done": false,
+     "time": null,
+     "detail": "no draught drop seen yet"
+    }
+   ]
+  },
+  {
    "id": "AIS-352001337-2026-10-27",
    "mmsi": 352001337,
    "imo": 9567764,
@@ -1519,74 +1587,6 @@
      "done": false,
      "time": null,
      "detail": "no draught reported yet"
-    },
-    {
-     "stage": "Crossed a Caribbean gate",
-     "done": false,
-     "time": null,
-     "detail": "not seen yet"
-    },
-    {
-     "stage": "Arrived at the U.S. Gulf",
-     "done": false,
-     "time": null,
-     "detail": "not seen yet"
-    },
-    {
-     "stage": "Discharged",
-     "done": false,
-     "time": null,
-     "detail": "no draught drop seen yet"
-    }
-   ]
-  },
-  {
-   "id": "AIS-215460000-2026-12-18",
-   "mmsi": 215460000,
-   "imo": 9395745,
-   "name": "WISBY BARBADOS",
-   "length_m": 122,
-   "status": "watching",
-   "stages_done": 1,
-   "stages_total": 5,
-   "est_cargo_kbbl": null,
-   "est_cargo": null,
-   "partial_load": false,
-   "specs": null,
-   "destination_now": "TT PTP",
-   "destinations": [
-    {
-     "dest": "TT PTP",
-     "first": "2026-11-02T18:57:30Z"
-    },
-    {
-     "dest": "TT POS",
-     "first": "2026-11-05T22:51:05Z"
-    },
-    {
-     "dest": "VC KTN",
-     "first": "2026-11-07T11:42:34Z"
-    },
-    {
-     "dest": "TT PTP",
-     "first": "2026-11-15T09:49:50Z"
-    }
-   ],
-   "last_seen": "2026-12-19T06:07:37Z",
-   "last_zone": "Open sea / other",
-   "stages": [
-    {
-     "stage": "Venezuelan origin",
-     "done": true,
-     "partial": false,
-     "time": "2026-12-18T09:27:05Z",
-     "detail": "seen at Venezuelan waters (other)"
-    },
-    {
-     "stage": "Departed loaded",
-     "done": false,
-     "time": "2026-12-18T21:06:27Z",
-     "detail": "draught 5 m vs ~6.3 m laden mark"
     },
     {
      "stage": "Crossed a Caribbean gate",
@@ -2065,66 +2065,6 @@
      "partial": false,
      "time": "2026-11-07T17:39:23Z",
      "detail": "declared destination VE BJV"
-    },
-    {
-     "stage": "Departed loaded",
-     "done": false,
-     "time": null,
-     "detail": "no draught reported yet"
-    },
-    {
-     "stage": "Crossed a Caribbean gate",
-     "done": false,
-     "time": null,
-     "detail": "not seen yet"
-    },
-    {
-     "stage": "Arrived at the U.S. Gulf",
-     "done": false,
-     "time": null,
-     "detail": "not seen yet"
-    },
-    {
-     "stage": "Discharged",
-     "done": false,
-     "time": null,
-     "detail": "no draught drop seen yet"
-    }
-   ]
-  },
-  {
-   "id": "AIS-308371000-2026-11-06",
-   "mmsi": 308371000,
-   "imo": 9307346,
-   "name": "LARVIK",
-   "length_m": 214,
-   "status": "watching",
-   "stages_done": 1,
-   "stages_total": 5,
-   "est_cargo_kbbl": null,
-   "est_cargo": null,
-   "partial_load": false,
-   "specs": null,
-   "destination_now": "VE PCN",
-   "destinations": [
-    {
-     "dest": "USCRP",
-     "first": "2026-11-03T19:55:32Z"
-    },
-    {
-     "dest": "VE PCN",
-     "first": "2026-11-06T23:41:09Z"
-    }
-   ],
-   "last_seen": "2026-11-06T23:41:09Z",
-   "last_zone": "Corpus Christi",
-   "stages": [
-    {
-     "stage": "Venezuelan origin",
-     "done": true,
-     "partial": false,
-     "time": "2026-11-06T23:41:09Z",
-     "detail": "declared destination VE PCN"
     },
     {
      "stage": "Departed loaded",
