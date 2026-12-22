@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:40:31Z",
+ "updated": "2026-12-22T21:54:13Z",
  "method": "Built only from public AIS. Each stage is evidence, not proof: free AIS misses ships near Venezuela, and draught is entered by the crew. Official checks (customs, EIA) are added in the Cargo Ledger.",
  "passports": [
   {
@@ -487,7 +487,7 @@
      "first": "2026-12-21T18:52:43Z"
     }
    ],
-   "last_seen": "2026-12-22T16:40:31Z",
+   "last_seen": "2026-12-22T21:54:13Z",
    "last_zone": "Port Arthur / Beaumont / Sabine",
    "stages": [
     {
@@ -514,6 +514,66 @@
      "done": true,
      "time": "2026-12-21T18:52:43Z",
      "detail": "Port Arthur / Beaumont / Sabine"
+    },
+    {
+     "stage": "Discharged",
+     "done": false,
+     "time": null,
+     "detail": "no draught drop seen yet"
+    }
+   ]
+  },
+  {
+   "id": "AIS-352004479-2026-11-07",
+   "mmsi": 352004479,
+   "imo": 9971721,
+   "name": "NAVE PHOTON",
+   "length_m": 250,
+   "status": "arrived",
+   "stages_done": 2,
+   "stages_total": 5,
+   "est_cargo_kbbl": null,
+   "est_cargo": null,
+   "partial_load": false,
+   "specs": null,
+   "destination_now": "VE BJV",
+   "destinations": [
+    {
+     "dest": "US CRP",
+     "first": "2026-11-05T18:56:52Z"
+    },
+    {
+     "dest": "VE BJV",
+     "first": "2026-11-07T17:39:23Z"
+    }
+   ],
+   "last_seen": "2026-12-22T21:54:13Z",
+   "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
+   "stages": [
+    {
+     "stage": "Venezuelan origin",
+     "done": true,
+     "partial": false,
+     "time": "2026-11-07T17:39:23Z",
+     "detail": "declared destination VE BJV"
+    },
+    {
+     "stage": "Departed loaded",
+     "done": false,
+     "time": null,
+     "detail": "draught 8.5 m vs ~13.0 m laden mark"
+    },
+    {
+     "stage": "Crossed a Caribbean gate",
+     "done": false,
+     "time": null,
+     "detail": "not seen yet"
+    },
+    {
+     "stage": "Arrived at the U.S. Gulf",
+     "done": true,
+     "time": "2026-12-22T21:54:13Z",
+     "detail": "Sabine Pass anchorage (Port Arthur / Beaumont)"
     },
     {
      "stage": "Discharged",
@@ -551,7 +611,7 @@
      "first": "2026-12-16T23:58:43Z"
     }
    ],
-   "last_seen": "2026-12-22T16:40:31Z",
+   "last_seen": "2026-12-22T21:54:13Z",
    "last_zone": "Port Arthur / Beaumont / Sabine",
    "stages": [
     {
@@ -1931,66 +1991,6 @@
      "done": false,
      "time": "2026-10-27T12:50:55Z",
      "detail": "draught 11.3 m vs ~15.1 m laden mark"
-    },
-    {
-     "stage": "Crossed a Caribbean gate",
-     "done": false,
-     "time": null,
-     "detail": "not seen yet"
-    },
-    {
-     "stage": "Arrived at the U.S. Gulf",
-     "done": false,
-     "time": null,
-     "detail": "not seen yet"
-    },
-    {
-     "stage": "Discharged",
-     "done": false,
-     "time": null,
-     "detail": "no draught drop seen yet"
-    }
-   ]
-  },
-  {
-   "id": "AIS-352004479-2026-11-07",
-   "mmsi": 352004479,
-   "imo": 9971721,
-   "name": "NAVE PHOTON",
-   "length_m": 250,
-   "status": "watching",
-   "stages_done": 1,
-   "stages_total": 5,
-   "est_cargo_kbbl": null,
-   "est_cargo": null,
-   "partial_load": false,
-   "specs": null,
-   "destination_now": "VE BJV",
-   "destinations": [
-    {
-     "dest": "US CRP",
-     "first": "2026-11-05T18:56:52Z"
-    },
-    {
-     "dest": "VE BJV",
-     "first": "2026-11-07T17:39:23Z"
-    }
-   ],
-   "last_seen": "2026-11-07T19:44:41Z",
-   "last_zone": "Corpus Christi",
-   "stages": [
-    {
-     "stage": "Venezuelan origin",
-     "done": true,
-     "partial": false,
-     "time": "2026-11-07T17:39:23Z",
-     "detail": "declared destination VE BJV"
-    },
-    {
-     "stage": "Departed loaded",
-     "done": false,
-     "time": null,
-     "detail": "no draught reported yet"
     },
     {
      "stage": "Crossed a Caribbean gate",
