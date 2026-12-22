@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:46:12Z",
+ "updated": "2026-12-22T16:40:31Z",
  "method": "Built only from public AIS. Each stage is evidence, not proof: free AIS misses ships near Venezuela, and draught is entered by the crew. Official checks (customs, EIA) are added in the Cargo Ledger.",
  "passports": [
   {
@@ -456,86 +456,6 @@
    ]
   },
   {
-   "id": "AIS-352004839-2026-10-29",
-   "mmsi": 352004839,
-   "imo": 9971733,
-   "name": "NAVE NEUTRINO",
-   "length_m": 250,
-   "status": "arrived",
-   "stages_done": 3,
-   "stages_total": 5,
-   "est_cargo_kbbl": 406,
-   "est_cargo": {
-    "kbbl": 406,
-    "kbbl_low": 342,
-    "kbbl_high": 475,
-    "tonnes": 59700.0,
-    "draught_m": 9.4,
-    "loa_m": 250,
-    "beam_m": 44,
-    "beam_estimated": false
-   },
-   "partial_load": true,
-   "specs": {
-    "type": "Crude/oil products tanker (LR2/Aframax size)",
-    "built": 2025,
-    "flag": "Panama",
-    "dwt_t": 115807,
-    "gt": 63398,
-    "loa_m": 250,
-    "beam_m": 44,
-    "owner": "Ithaki Shipping Corp",
-    "manager": "Genel Denizcilik Nakliyati AS (Geden Lines), Istanbul",
-    "class": "ABS"
-   },
-   "destination_now": "USPOA=>VEJOT",
-   "destinations": [
-    {
-     "dest": "VEBJV=>USPOA",
-     "first": "2026-10-29T15:56:49Z"
-    },
-    {
-     "dest": "USPOA=>VEJOT",
-     "first": "2026-11-07T00:59:15Z"
-    }
-   ],
-   "last_seen": "2026-11-07T12:52:06Z",
-   "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
-   "stages": [
-    {
-     "stage": "Venezuelan origin",
-     "done": true,
-     "partial": false,
-     "time": "2026-10-29T15:56:49Z",
-     "detail": "declared destination VEBJV=>USPOA"
-    },
-    {
-     "stage": "Departed loaded",
-     "done": true,
-     "time": null,
-     "detail": "draught 9.4 m vs ~8.5 m laden mark (Lake Maracaibo, partial load)"
-    },
-    {
-     "stage": "Crossed a Caribbean gate",
-     "done": false,
-     "time": null,
-     "detail": "not seen yet"
-    },
-    {
-     "stage": "Arrived at the U.S. Gulf",
-     "done": true,
-     "time": "2026-10-30T04:50:27Z",
-     "detail": "Sabine Pass anchorage (Port Arthur / Beaumont)"
-    },
-    {
-     "stage": "Discharged",
-     "done": false,
-     "time": null,
-     "detail": "no draught drop seen yet"
-    }
-   ]
-  },
-  {
    "id": "AIS-210144000-2026-10-27",
    "mmsi": 210144000,
    "imo": 9923748,
@@ -567,7 +487,7 @@
      "first": "2026-12-21T18:52:43Z"
     }
    ],
-   "last_seen": "2026-12-22T01:20:50Z",
+   "last_seen": "2026-12-22T16:40:31Z",
    "last_zone": "Port Arthur / Beaumont / Sabine",
    "stages": [
     {
@@ -631,7 +551,7 @@
      "first": "2026-12-16T23:58:43Z"
     }
    ],
-   "last_seen": "2026-12-22T01:20:50Z",
+   "last_seen": "2026-12-22T16:40:31Z",
    "last_zone": "Port Arthur / Beaumont / Sabine",
    "stages": [
     {
