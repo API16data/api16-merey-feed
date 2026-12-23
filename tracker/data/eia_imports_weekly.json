@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T17:58:51Z",
+"updated": "2026-12-23T21:21:58Z",
 "source": "EIA Weekly Petroleum Status Report, preliminary crude imports from Venezuela (W_EPC0_IM0_NUS-NVE_MBBLD), thousand b/d",
 "rows": [
 {
@@ -511,6 +511,11 @@
 "week_ending": "2026-12-11",
 "kbd": 234.0,
 "kbd_4wk": 370
+},
+{
+"week_ending": "2026-12-18",
+"kbd": 588.0,
+"kbd_4wk": 333
 }
 ]
 }
