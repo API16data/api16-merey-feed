@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:54:13Z",
+ "updated": "2026-12-23T02:13:14Z",
  "note": "Probable links from public AIS, not confirmed cargoes.",
  "tankers": [
   {
@@ -9,7 +9,7 @@
    "length_m": 186,
    "why": "seen in Venezuelan / ABC waters",
    "last_zone": "Port Arthur / Beaumont / Sabine",
-   "last_seen": "2026-12-22T21:54:13Z",
+   "last_seen": "2026-12-23T02:13:14Z",
    "destination": "FRBOD>USBPT",
    "arrived_us_gulf": true,
    "us_gulf_port": "Port Arthur / Beaumont / Sabine",
@@ -23,8 +23,8 @@
    "length_m": 250,
    "why": "AIS destination is a Venezuelan port",
    "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
-   "last_seen": "2026-12-22T21:54:13Z",
-   "destination": "VE BJV",
+   "last_seen": "2026-12-23T02:13:14Z",
+   "destination": "VEBJV-USPOA",
    "arrived_us_gulf": false,
    "us_gulf_port": null,
    "us_gulf_first_seen": null,
@@ -37,7 +37,7 @@
    "length_m": 274,
    "why": "AIS destination is a Venezuelan port",
    "last_zone": "Port Arthur / Beaumont / Sabine",
-   "last_seen": "2026-12-22T21:54:13Z",
+   "last_seen": "2026-12-23T02:13:14Z",
    "destination": "USGLS GOLA",
    "arrived_us_gulf": false,
    "us_gulf_port": null,

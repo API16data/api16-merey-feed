@@ -1,7 +1,80 @@
 {
- "updated": "2026-12-22T21:54:13Z",
+ "updated": "2026-12-23T02:13:14Z",
  "method": "Built only from public AIS. Each stage is evidence, not proof: free AIS misses ships near Venezuela, and draught is entered by the crew. Official checks (customs, EIA) are added in the Cargo Ledger.",
  "passports": [
+  {
+   "id": "AIS-352004479-2026-11-07",
+   "mmsi": 352004479,
+   "imo": 9971721,
+   "name": "NAVE PHOTON",
+   "length_m": 250,
+   "status": "arrived",
+   "stages_done": 3,
+   "stages_total": 5,
+   "est_cargo_kbbl": 353,
+   "est_cargo": {
+    "kbbl": 353,
+    "kbbl_low": 297,
+    "kbbl_high": 413,
+    "tonnes": 52000.0,
+    "draught_m": 8.5,
+    "loa_m": 250,
+    "beam_m": 44,
+    "beam_estimated": false
+   },
+   "partial_load": true,
+   "specs": null,
+   "destination_now": "VEBJV-USPOA",
+   "destinations": [
+    {
+     "dest": "US CRP",
+     "first": "2026-11-05T18:56:52Z"
+    },
+    {
+     "dest": "VE BJV",
+     "first": "2026-11-07T17:39:23Z"
+    },
+    {
+     "dest": "VEBJV-USPOA",
+     "first": "2026-12-23T02:13:14Z"
+    }
+   ],
+   "last_seen": "2026-12-23T02:13:14Z",
+   "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
+   "stages": [
+    {
+     "stage": "Venezuelan origin",
+     "done": true,
+     "partial": false,
+     "time": "2026-11-07T17:39:23Z",
+     "detail": "declared destination VE BJV"
+    },
+    {
+     "stage": "Departed loaded",
+     "done": true,
+     "time": null,
+     "detail": "draught 8.5 m vs ~8.5 m laden mark (Lake Maracaibo, partial load)"
+    },
+    {
+     "stage": "Crossed a Caribbean gate",
+     "done": false,
+     "time": null,
+     "detail": "not seen yet"
+    },
+    {
+     "stage": "Arrived at the U.S. Gulf",
+     "done": true,
+     "time": "2026-12-22T21:54:13Z",
+     "detail": "Sabine Pass anchorage (Port Arthur / Beaumont)"
+    },
+    {
+     "stage": "Discharged",
+     "done": false,
+     "time": null,
+     "detail": "no draught drop seen yet"
+    }
+   ]
+  },
   {
    "id": "AIS-538007411-2026-10-30",
    "mmsi": 538007411,
@@ -487,7 +560,7 @@
      "first": "2026-12-21T18:52:43Z"
     }
    ],
-   "last_seen": "2026-12-22T21:54:13Z",
+   "last_seen": "2026-12-23T02:13:14Z",
    "last_zone": "Port Arthur / Beaumont / Sabine",
    "stages": [
     {
@@ -514,66 +587,6 @@
      "done": true,
      "time": "2026-12-21T18:52:43Z",
      "detail": "Port Arthur / Beaumont / Sabine"
-    },
-    {
-     "stage": "Discharged",
-     "done": false,
-     "time": null,
-     "detail": "no draught drop seen yet"
-    }
-   ]
-  },
-  {
-   "id": "AIS-352004479-2026-11-07",
-   "mmsi": 352004479,
-   "imo": 9971721,
-   "name": "NAVE PHOTON",
-   "length_m": 250,
-   "status": "arrived",
-   "stages_done": 2,
-   "stages_total": 5,
-   "est_cargo_kbbl": null,
-   "est_cargo": null,
-   "partial_load": false,
-   "specs": null,
-   "destination_now": "VE BJV",
-   "destinations": [
-    {
-     "dest": "US CRP",
-     "first": "2026-11-05T18:56:52Z"
-    },
-    {
-     "dest": "VE BJV",
-     "first": "2026-11-07T17:39:23Z"
-    }
-   ],
-   "last_seen": "2026-12-22T21:54:13Z",
-   "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
-   "stages": [
-    {
-     "stage": "Venezuelan origin",
-     "done": true,
-     "partial": false,
-     "time": "2026-11-07T17:39:23Z",
-     "detail": "declared destination VE BJV"
-    },
-    {
-     "stage": "Departed loaded",
-     "done": false,
-     "time": null,
-     "detail": "draught 8.5 m vs ~13.0 m laden mark"
-    },
-    {
-     "stage": "Crossed a Caribbean gate",
-     "done": false,
-     "time": null,
-     "detail": "not seen yet"
-    },
-    {
-     "stage": "Arrived at the U.S. Gulf",
-     "done": true,
-     "time": "2026-12-22T21:54:13Z",
-     "detail": "Sabine Pass anchorage (Port Arthur / Beaumont)"
     },
     {
      "stage": "Discharged",
@@ -611,7 +624,7 @@
      "first": "2026-12-16T23:58:43Z"
     }
    ],
-   "last_seen": "2026-12-22T21:54:13Z",
+   "last_seen": "2026-12-23T02:13:14Z",
    "last_zone": "Port Arthur / Beaumont / Sabine",
    "stages": [
     {
