@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:29:03Z",
+ "updated": "2026-12-29T23:32:02Z",
  "method": "Voyages from Venezuelan crude terminals to U.S. refining ports by large tankers (Global Fishing Watch port visits + API16 AIS). Volumes are estimates (+-20%) from draught or typical loads, checked each month against EIA and U.S. customs.",
  "attribution": "Port visits: Powered by Global Fishing Watch.",
  "months": [
@@ -221,24 +221,76 @@
   },
   {
    "month": "2026-12",
-   "high_n": 17,
-   "high_kbbl": 9795,
+   "high_n": 19,
+   "high_kbbl": 10814,
    "possible_n": 1,
    "possible_kbbl": 450,
-   "high_kbd": 316,
-   "with_possible_kbd": 330,
+   "high_kbd": 349,
+   "with_possible_kbd": 363,
    "eia_monthly_kbd": null,
    "eia_weekly_kbd": 403,
    "customs_kbd": null,
    "official_kbd": 403,
-   "coverage": 0.78,
-   "coverage_with_possible": 0.82,
+   "coverage": 0.87,
+   "coverage_with_possible": 0.9,
    "complete": false,
    "usd_per_bbl": null,
    "high_value_usd": null
   }
  ],
  "voyages": [
+  {
+   "vessel_id": "fc556a380-023d-92d7-c1dc-0a8fc75def2e",
+   "from_ll": [
+    10.7677,
+    -71.5818
+   ],
+   "to_ll": [
+    30.1076,
+    -88.5253
+   ],
+   "name": "CARIBBEAN VOYAGER",
+   "mmsi": "311000864",
+   "imo": "9857860",
+   "length_m": 238.5973066666665,
+   "gt": 51989.34496743213,
+   "from_port": "PUERTO MIRANDA",
+   "terminal": "Lake Maracaibo",
+   "left": "2026-12-19T13:03:31.000Z",
+   "to_port": "PASCAGOULA",
+   "arrived": "2026-12-25T14:21:10.000Z",
+   "confidence": "high",
+   "est_kbbl": 369,
+   "est_low": 295,
+   "est_high": 443,
+   "method": "typical Lake Maracaibo load (~9.4 m)"
+  },
+  {
+   "vessel_id": "11e16e1b4-4a5a-4831-3cfb-22f9ff4979b5",
+   "from_ll": [
+    10.2044,
+    -64.826
+   ],
+   "to_ll": [
+    29.254,
+    -93.2563
+   ],
+   "name": "PACIFIC SAPPHIRE",
+   "mmsi": "538009200",
+   "imo": "9893058",
+   "length_m": 249.9,
+   "gt": 63555,
+   "from_port": "JOSE VENEZUELA",
+   "terminal": "Jose / Puerto La Cruz",
+   "left": "2026-12-17T22:11:56.000Z",
+   "to_port": "LAKE CHARLES",
+   "arrived": "2026-12-24T23:11:27.000Z",
+   "confidence": "high",
+   "est_kbbl": 650,
+   "est_low": 520,
+   "est_high": 780,
+   "method": "typical full load for the ship size"
+  },
   {
    "vessel_id": "f0cca7353-35ac-0506-4e48-81e368f8c72b",
    "from_ll": [
@@ -1916,7 +1968,7 @@
    "name": "LUZON SPIRIT",
    "mmsi": "311000467",
    "imo": "9572276",
-   "length_m": 242.55144666666675,
+   "length_m": 244.4422199999999,
    "gt": 60193,
    "from_port": "JOSE VENEZUELA",
    "terminal": "Jose / Puerto La Cruz",
