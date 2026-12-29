@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:55:44Z",
+ "updated": "2026-12-29T02:20:41Z",
  "method": "Built only from public AIS. Each stage is evidence, not proof: free AIS misses ships near Venezuela, and draught is entered by the crew. Official checks (customs, EIA) are added in the Cargo Ledger.",
  "passports": [
   {
@@ -450,75 +450,6 @@
      "done": true,
      "time": "2026-11-13T21:50:36Z",
      "detail": "Freeport"
-    },
-    {
-     "stage": "Discharged",
-     "done": false,
-     "time": null,
-     "detail": "no draught drop seen yet"
-    }
-   ]
-  },
-  {
-   "id": "AIS-538005808-2026-11-13",
-   "mmsi": 538005808,
-   "imo": 9721918,
-   "name": "MARLIN AVENTURINE",
-   "length_m": 183,
-   "status": "arrived",
-   "stages_done": 3,
-   "stages_total": 5,
-   "est_cargo_kbbl": 263,
-   "est_cargo": {
-    "kbbl": 263,
-    "kbbl_low": 221,
-    "kbbl_high": 308,
-    "tonnes": 38700.0,
-    "draught_m": 10.9,
-    "loa_m": 183,
-    "beam_m": 32,
-    "beam_estimated": false
-   },
-   "partial_load": false,
-   "specs": null,
-   "destination_now": "VE AMY",
-   "destinations": [
-    {
-     "dest": "US BPT",
-     "first": "2026-11-11T10:01:36Z"
-    },
-    {
-     "dest": "VE AMY",
-     "first": "2026-11-13T18:56:00Z"
-    }
-   ],
-   "last_seen": "2026-11-14T01:01:38Z",
-   "last_zone": "Sabine Pass anchorage (Port Arthur / Beaumont)",
-   "stages": [
-    {
-     "stage": "Venezuelan origin",
-     "done": true,
-     "partial": false,
-     "time": "2026-11-13T18:56:00Z",
-     "detail": "declared destination VE AMY"
-    },
-    {
-     "stage": "Departed loaded",
-     "done": true,
-     "time": null,
-     "detail": "draught 10.9 m vs ~9.5 m laden mark"
-    },
-    {
-     "stage": "Crossed a Caribbean gate",
-     "done": false,
-     "time": null,
-     "detail": "not seen yet"
-    },
-    {
-     "stage": "Arrived at the U.S. Gulf",
-     "done": true,
-     "time": "2026-11-13T23:43:52Z",
-     "detail": "Sabine Pass anchorage (Port Arthur / Beaumont)"
     },
     {
      "stage": "Discharged",
